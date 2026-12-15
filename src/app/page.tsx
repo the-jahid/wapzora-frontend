@@ -1,12 +1,11 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Bot, BookOpen, Plus, Smartphone } from "lucide-react";
-import { BrandMark } from "@/components/brand/BrandMark";
-import { SUPPORT_WHATSAPP_URL } from "@/components/nav/supportWhatsApp";
 import { siteConfig } from "@/lib/site";
 import { LandingHero } from "./LandingHero";
 import { BusinessExamples, TimeCalculator } from "./LandingTools";
 import { landingDescription, landingTitle, questions } from "./landing-content";
+import { SiteFooter } from "./SiteFooter";
 import styles from "./landing.module.css";
 
 const { name, url } = siteConfig;
@@ -154,37 +153,7 @@ export default function Home() {
           </Link>
         </section>
       </main>
-      <footer className={styles.footer}>
-        <div>
-          <a href="#top" className={`${styles.brand} notranslate`}>
-            <span>
-              <BrandMark />
-            </span>
-            Wapzora
-          </a>
-          <span>© {new Date().getFullYear()} Wapzora</span>
-        </div>
-        <nav aria-label="Product">
-          <h3>Product</h3>
-          <a href="#demo">Interactive demo</a>
-          <a href="#features">Features</a>
-          <a href="#how-it-works">How it works</a>
-        </nav>
-        <nav aria-label="Resources">
-          <h3>Resources</h3>
-          <a href="#use-cases">Starter prompts</a>
-          <a href="#calculator">Time calculator</a>
-          <a href="#faq">FAQ</a>
-        </nav>
-        <nav aria-label="Get started">
-          <h3>Get started</h3>
-          <Link href="/dashboard" prefetch={false}>Log in</Link>
-          <Link href="/dashboard/chat" prefetch={false}>Create an agent</Link>
-          <a href={SUPPORT_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-            WhatsApp support <ArrowUpRight size={15} />
-          </a>
-        </nav>
-      </footer>
+      <SiteFooter onLanding />
     </div>
   );
 }

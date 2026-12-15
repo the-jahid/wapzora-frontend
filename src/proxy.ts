@@ -18,16 +18,21 @@ function visitorCountryResponse(request: NextRequest) {
 
 const withClerk = clerkMiddleware((_auth, request) => visitorCountryResponse(request));
 
+// The homepage and the blog have no session state. Serving them without a
+// sign-in handshake keeps them fast and lets crawlers read them directly.
+function isPublicPage(pathname: string) {
+  return pathname === "/" || pathname === "/blog" || pathname.startsWith("/blog/");
+}
+
 export default function proxy(request: NextRequest, event: NextFetchEvent) {
-  // The public homepage has no session state. Serve it without a sign-in handshake.
-  if (request.nextUrl.pathname === "/") return visitorCountryResponse(request);
+  if (isPublicPage(request.nextUrl.pathname)) return visitorCountryResponse(request);
   return withClerk(request, event);
 }
 
 export const config = {
   matcher: [
     // Skip Next.js internals and all static files, unless found in search params
-    "/((?!_next|robots\\.txt$|sitemap\\.xml$|llms\\.txt$|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)",
+    "/((?!_next|robots\\.txt$|sitemap\\.xml$|llms\\.txt$|llms-full\\.txt$|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)",
     // Always run for API routes
     "/(api|trpc)(.*)",
   ],

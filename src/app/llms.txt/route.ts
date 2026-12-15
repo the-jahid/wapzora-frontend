@@ -1,3 +1,4 @@
+import { plainText, postPath, posts } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { landingDescription, questions } from "../landing-content";
 
@@ -23,6 +24,16 @@ The interactive demo and shop conversations use fictional customers, products an
 ## Frequently asked questions
 
 ${questions.map(({ id, question }) => `- [${question}](${url}#${id})`).join("\n")}
+
+## Guides
+
+${posts
+  .map((post) => `- [${plainText(post.title)}](${new URL(postPath(post.slug), url).href}): ${plainText(post.description)}`)
+  .join("\n")}
+
+## Optional
+
+- [Full text of every guide, in Markdown](${new URL("/llms-full.txt", url).href})
 `;
   return new Response(guide, {
     headers: { "Content-Type": "text/plain; charset=utf-8" },
