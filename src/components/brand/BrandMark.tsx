@@ -1,18 +1,16 @@
 import Image from "next/image";
 
-// The Wapzora "W" mark (green, transparent background). It is decorative:
-// every place it appears sits inside a link or next to text that already
-// names the brand, so the alt text stays empty.
+// The adjacent wordmark or link label already names Wapzora.
 export function BrandMark({ className, priority }: { className?: string; priority?: boolean }) {
   return (
     <Image
       alt=""
       className={className}
-      height={199}
-      priority={priority}
-      src="/brand/wapzora-mark.png"
+      height={108}
+      preload={priority}
+      src="/brand/wapzora-mark.svg"
       style={{ height: "auto", width: "100%" }}
-      width={256}
+      width={108}
     />
   );
 }

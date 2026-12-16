@@ -35,7 +35,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
         <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
           {/* next/og renders plain <img>; next/image doesn't apply here. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`data:image/png;base64,${mark.toString("base64")}`} width={54} height={42} alt="" />
+          <img src={`data:image/png;base64,${mark.toString("base64")}`} width={48} height={48} alt="" />
           <span style={{ fontSize: 36, letterSpacing: "-0.05em" }}>Wapzora</span>
           <span
             style={{
