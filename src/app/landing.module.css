@@ -79,7 +79,7 @@
 .nav .dropdown a { display: flex; align-items: center; justify-content: space-between; grid-column: 1 / -1; gap: 10px; padding: 10px 12px 14px; margin-bottom: 6px; border-bottom: 1px solid var(--line); font-weight: 600; }
 .dropdown button { padding: 10px 12px; gap: 10px; font-size: 14px; border-radius: 10px; }
 .dropdown button:hover { background: var(--mint); }
-.nav a:hover, .features > button:hover, .account > a:first-child:hover, .footer a:hover { color: var(--green); }
+.nav a:hover, .features > button:hover, .account > a:first-child:not(.primary):hover, .footer a:hover { color: var(--green); }
 .account { gap: 26px; }
 .hamburger { display: none; }
 .primary, .secondary {
@@ -295,14 +295,54 @@
   .account { font-size: 14px; gap: 12px; }
   .account .primary { min-height: 36px; padding: 0 14px; font-size: 13px; }
   .account .primary svg { display: none; }
+  .account .dashboard svg { display: block; }
   .dropdown button { padding: 10px 5px; font-size: 13px; gap: 6px; }
 }
 @media (max-width: 375px) {
   .account .primary { display: none; }
+  /* Signed in there is no Log in link beside it, so the Dashboard button stays. */
+  .account .dashboard { display: flex; }
   .actions > * { font-size: 13px; padding: 0 12px; }
   .actions .primary svg { display: none; }
   .dropdown { grid-template-columns: 1fr; }
 }
+/* "Chat on WhatsApp" tab pinned to the right edge of the landing page. The green
+   is darker than WhatsApp's #25D366 so the white label stays readable (5:1). */
+.whatsappTab {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 11px;
+  border-radius: 14px 0 0 14px;
+  background: #15803d;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgb(0 0 0 / .18);
+  transform: translateY(-50%);
+  transition: background .18s ease, padding-right .18s ease;
+}
+.whatsappTab span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}
+.whatsappTab:hover { background: #116b32; padding-right: 15px; }
+.page .whatsappTab:focus-visible { outline-color: #0b2e1a; }
+@media (max-width: 780px) {
+  .whatsappTab { padding: 12px 9px; border-radius: 12px 0 0 12px; }
+  .whatsappTab span { display: none; }
+}
+@media print {
+  .whatsappTab { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .primary, .secondary { transition: none; }
+  .primary, .secondary, .whatsappTab { transition: none; }
 }

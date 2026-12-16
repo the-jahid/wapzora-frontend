@@ -3,7 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, ArrowUpRight, ChevronDown, Menu, Play, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ChevronDown, LayoutDashboard, Menu, Play, X } from "lucide-react";
+import { LogInLink } from "@/components/auth/LogInLink";
+import { useSignedInHint } from "@/components/auth/useSignedInHint";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { FeatureShowcase } from "./FeatureShowcase";
 import { WorkspacePreview, features, type Feature } from "./WorkspacePreview";
@@ -38,6 +40,7 @@ export function LandingHero() {
   const [selected, setSelected] = useState<Feature>("Conversations");
   const [menu, setMenu] = useState<"features" | "mobile" | null>(null);
   const [step, setStep] = useState<number | null>(null);
+  const signedIn = useSignedInHint();
   const section = step === null ? selected : tour[step].name;
   const header = useRef<HTMLElement>(null);
   const preview = useRef<HTMLElement>(null);
@@ -130,10 +133,18 @@ export function LandingHero() {
             </a>
           </nav>
           <div className={styles.account}>
-            <Link href="/dashboard" prefetch={false}>Log in</Link>
-            <Link href="/dashboard/chat" prefetch={false} className={styles.primary}>
-              Get started <ArrowUpRight size={17} />
-            </Link>
+            {signedIn ? (
+              <Link href="/dashboard" prefetch={false} className={`${styles.primary} ${styles.dashboard}`}>
+                <LayoutDashboard size={17} /> Dashboard
+              </Link>
+            ) : (
+              <>
+                <LogInLink>Log in</LogInLink>
+                <Link href="/dashboard/chat" prefetch={false} className={styles.primary}>
+                  Get started <ArrowUpRight size={17} />
+                </Link>
+              </>
+            )}
             <button
               className={styles.hamburger}
               aria-label="Navigation"

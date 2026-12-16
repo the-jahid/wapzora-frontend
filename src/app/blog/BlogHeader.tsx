@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { LogInLink } from "@/components/auth/LogInLink";
 import { BrandMark } from "@/components/brand/BrandMark";
 import type { Lang } from "@/content/blog";
 import landing from "../landing.module.css";
@@ -45,9 +46,7 @@ export function BlogHeader({ onIndex = false, lang = "en" }: { onIndex?: boolean
         <Link href="/#faq">{text.faq}</Link>
       </nav>
       <div className={styles.account}>
-        <Link href="/dashboard" prefetch={false}>
-          {text.logIn}
-        </Link>
+        <LogInLink>{text.logIn}</LogInLink>
         <Link href="/dashboard/chat" prefetch={false} className={`${landing.primary} ${styles.headerCta}`}>
           {text.start} <ArrowUpRight size={17} />
         </Link>

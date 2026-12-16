@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Bot, BookOpen, Plus, Smartphone } from "lucide-react";
+import { SALES_WHATSAPP_URL, WhatsAppGlyph } from "@/components/nav/supportWhatsApp";
 import { siteConfig } from "@/lib/site";
 import { LandingHero } from "./LandingHero";
 import { BusinessExamples, TimeCalculator } from "./LandingTools";
@@ -156,6 +157,16 @@ export default function Home() {
         </section>
       </main>
       <SiteFooter onLanding />
+      <a
+        className={styles.whatsappTab}
+        href={SALES_WHATSAPP_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp: +880 1639-726992"
+      >
+        <WhatsAppGlyph size={22} />
+        <span>Chat on WhatsApp</span>
+      </a>
     </div>
   );
 }

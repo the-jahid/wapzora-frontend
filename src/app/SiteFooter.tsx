@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { LogInLink } from "@/components/auth/LogInLink";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { SUPPORT_WHATSAPP_URL } from "@/components/nav/supportWhatsApp";
 import type { Lang } from "@/content/blog";
@@ -83,9 +84,7 @@ export function SiteFooter({ onLanding = false, lang = "en" }: { onLanding?: boo
       </nav>
       <nav aria-label={text.getStarted}>
         <h3>{text.getStarted}</h3>
-        <Link href="/dashboard" prefetch={false}>
-          {text.logIn}
-        </Link>
+        <LogInLink>{text.logIn}</LogInLink>
         <Link href="/dashboard/chat" prefetch={false}>
           {text.createAgent}
         </Link>
