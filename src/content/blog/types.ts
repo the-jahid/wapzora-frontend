@@ -15,8 +15,13 @@ export type Block =
   | { type: "templates"; items: { label: string; text: string }[] }
   | { type: "note"; title: string; text: string };
 
+/** A post's language. The page's labels, dates and structured data follow it. */
+export type Lang = "en" | "pt-BR";
+
 export type Post = {
   slug: string;
+  /** Omit for English. */
+  lang?: Lang;
   /** The page's h1 and the article headline. */
   title: string;
   /** The <title> before " | Wapzora" is added: 50 characters or fewer, so the full title fits in 60. */

@@ -1,4 +1,4 @@
-import { postToMarkdown, posts } from "@/content/blog";
+import { portugueseGuides, postToMarkdown, posts } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { landingDescription } from "../landing-content";
 
@@ -12,7 +12,9 @@ export function GET() {
 
 > ${landingDescription}
 
-The full text of the guides at ${new URL("/blog", url).href}. Each guide ends with its sources.`;
+The full text of the guides at ${new URL("/blog", url).href}. Each guide states its language and ends with its sources. The guides for Brazilian businesses are written in Portuguese.
+
+Em português: ${portugueseGuides.about}`;
   const body = [intro, ...posts.map((post) => postToMarkdown(post, url))].join("\n\n---\n\n");
   return new Response(`${body}\n`, {
     headers: { "Content-Type": "text/plain; charset=utf-8" },

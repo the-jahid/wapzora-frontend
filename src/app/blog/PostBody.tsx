@@ -1,13 +1,13 @@
-import { smart, type Block } from "@/content/blog";
+import { labelsFor, smart, type Block, type Lang } from "@/content/blog";
 import { CopyButton } from "./CopyButton";
 import { Inline } from "./Inline";
 import styles from "./blog.module.css";
 
-export function PostBody({ blocks }: { blocks: Block[] }) {
-  return blocks.map((block, index) => <BlockView key={index} block={block} />);
+export function PostBody({ blocks, lang = "en" }: { blocks: Block[]; lang?: Lang }) {
+  return blocks.map((block, index) => <BlockView key={index} block={block} lang={lang} />);
 }
 
-function BlockView({ block }: { block: Block }) {
+function BlockView({ block, lang }: { block: Block; lang: Lang }) {
   switch (block.type) {
     case "h2":
       return (
@@ -69,20 +69,22 @@ function BlockView({ block }: { block: Block }) {
           </table>
         </div>
       );
-    case "templates":
+    case "templates": {
+      const { copy, copied } = labelsFor(lang);
       return (
         <div className={styles.templates}>
           {block.items.map((item) => (
             <figure key={item.label} className={styles.template}>
               <figcaption className={styles.templateHead}>
                 <span>{smart(item.label)}</span>
-                <CopyButton text={smart(item.text)} label={smart(item.label)} />
+                <CopyButton text={smart(item.text)} label={smart(item.label)} copyText={copy} copiedText={copied} />
               </figcaption>
               <p>{smart(item.text)}</p>
             </figure>
           ))}
         </div>
       );
+    }
     case "note":
       return (
         <aside className={styles.note}>

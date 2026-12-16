@@ -7,7 +7,9 @@ import {
   displayDate,
   getPost,
   isoDate,
+  labelsFor,
   plainText,
+  postLang,
   postPath,
   posts,
   readingMinutes,
@@ -43,6 +45,7 @@ function postUrls(post: Post) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return {};
+  const text = labelsFor(postLang(post));
   const { page, cover } = postUrls(post);
   const title = smart(post.seoTitle);
   const description = plainText(post.description);
@@ -51,11 +54,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: page },
-    authors: [{ name: `The ${name} team`, url }],
+    authors: [{ name: text.author(name), url }],
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
     openGraph: {
       type: "article",
       siteName: name,
+      locale: text.ogLocale,
       url: page,
       title,
       description,
@@ -70,6 +74,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 function structuredData(post: Post) {
   const { page, cover } = postUrls(post);
+  const text = labelsFor(postLang(post));
   const organization = { "@id": `${url}#organization` };
   return {
     "@context": "https://schema.org",
@@ -88,7 +93,7 @@ function structuredData(post: Post) {
         url: page,
         name: smart(post.seoTitle),
         description: plainText(post.description),
-        inLanguage: "en",
+        inLanguage: text.htmlLang,
         isPartOf: { "@id": `${url}#website` },
         primaryImageOfPage: { "@type": "ImageObject", url: cover, width: 1200, height: 630 },
         breadcrumb: { "@id": `${page}#breadcrumb` },
@@ -108,7 +113,7 @@ function structuredData(post: Post) {
         articleSection: post.section,
         keywords: post.keywords.join(", "),
         wordCount: wordCount(post),
-        inLanguage: "en",
+        inLanguage: text.htmlLang,
         about: post.about.map((topic) => ({ "@type": "Thing", ...topic })),
         citation: post.sources.map((source) => ({
           "@type": "CreativeWork",
@@ -121,8 +126,8 @@ function structuredData(post: Post) {
         "@type": "BreadcrumbList",
         "@id": `${page}#breadcrumb`,
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: url },
-          { "@type": "ListItem", position: 2, name: "Blog", item: blogUrl },
+          { "@type": "ListItem", position: 1, name: text.home, item: url },
+          { "@type": "ListItem", position: 2, name: text.blog, item: blogUrl },
           { "@type": "ListItem", position: 3, name: plainText(post.title), item: page },
         ],
       },
@@ -130,6 +135,7 @@ function structuredData(post: Post) {
         "@type": "FAQPage",
         "@id": `${page}#faq`,
         isPartOf: { "@id": page },
+        inLanguage: text.htmlLang,
         mainEntity: post.faqs.map((faq) => ({
           "@type": "Question",
           name: plainText(faq.question),
@@ -143,25 +149,31 @@ function structuredData(post: Post) {
 export default async function PostPage({ params }: Props) {
   const post = getPost((await params).slug);
   if (!post) notFound();
+  const lang = postLang(post);
+  const text = labelsFor(lang);
   const sections = post.body.filter((block): block is Extract<Block, { type: "h2" }> => block.type === "h2");
   const related = post.related.map(getPost).filter((item): item is Post => item !== undefined);
+  // A post in another language marks its whole page with that language and
+  // translate="no": the site translator only turns English into the visitor's
+  // language, so it skips these pages (see AutoTranslate).
+  const ownLanguage = lang === "en" ? {} : { lang: text.htmlLang, translate: "no" as const };
 
   return (
-    <div className={styles.page}>
+    <div className={styles.page} {...ownLanguage}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData(post)).replace(/</g, "\\u003c") }}
       />
-      <BlogHeader />
+      <BlogHeader lang={lang} />
       <main>
         <article className={styles.article}>
-          <nav className={styles.breadcrumb} aria-label="Breadcrumb">
+          <nav className={styles.breadcrumb} aria-label={text.breadcrumb}>
             <ol>
               <li>
-                <Link href="/">Home</Link>
+                <Link href="/">{text.home}</Link>
               </li>
               <li>
-                <Link href="/blog">Blog</Link>
+                <Link href="/blog">{text.blog}</Link>
               </li>
             </ol>
           </nav>
@@ -170,17 +182,17 @@ export default async function PostPage({ params }: Props) {
             <h1>{smart(post.title)}</h1>
             <p className={styles.dek}>{smart(post.description)}</p>
             <p className={styles.meta}>
-              <span>By the {name} team</span>
+              <span>{text.byline(name)}</span>
               <span>
-                Updated <time dateTime={isoDate(post.updated)}>{displayDate(post.updated)}</time>
+                {text.updated} <time dateTime={isoDate(post.updated)}>{displayDate(post.updated, lang)}</time>
               </span>
-              <span>{readingMinutes(post)} min read</span>
+              <span>{text.minRead(readingMinutes(post))}</span>
             </p>
           </header>
 
           <section className={styles.answer} aria-labelledby="short-answer">
             <h2 id="short-answer" className={styles.answerLabel}>
-              Short answer
+              {text.shortAnswer}
             </h2>
             <p>
               <Inline text={post.answer} />
@@ -189,7 +201,7 @@ export default async function PostPage({ params }: Props) {
 
           <section className={`${styles.box} ${styles.takeaways}`} aria-labelledby="key-takeaways">
             <h2 id="key-takeaways" className={styles.boxTitle}>
-              Key takeaways
+              {text.keyTakeaways}
             </h2>
             <ul>
               {post.takeaways.map((takeaway) => (
@@ -205,7 +217,7 @@ export default async function PostPage({ params }: Props) {
 
           <nav className={`${styles.box} ${styles.toc}`} aria-labelledby="on-this-page">
             <h2 id="on-this-page" className={styles.boxTitle}>
-              On this page
+              {text.onThisPage}
             </h2>
             <ol>
               {sections.map((section) => (
@@ -214,32 +226,29 @@ export default async function PostPage({ params }: Props) {
                 </li>
               ))}
               <li>
-                <a href="#faq">Frequently asked questions</a>
+                <a href="#faq">{text.faq}</a>
               </li>
             </ol>
           </nav>
 
           <div className={styles.prose}>
-            <PostBody blocks={post.body} />
+            <PostBody blocks={post.body} lang={lang} />
           </div>
 
           <aside className={styles.cta} aria-labelledby="try-wapzora">
-            <h2 id="try-wapzora">Put an AI agent on your WhatsApp number</h2>
-            <p>
-              {name} answers customer questions from your catalog, takes orders in chat and follows up, using the
-              WhatsApp number you already have.
-            </p>
+            <h2 id="try-wapzora">{text.ctaTitle}</h2>
+            <p>{text.ctaText(name)}</p>
             <div className={styles.ctaActions}>
               <Link href="/dashboard/chat" prefetch={false}>
-                Get started free <ArrowRight size={17} aria-hidden="true" />
+                {text.ctaStart} <ArrowRight size={17} aria-hidden="true" />
               </Link>
-              <Link href="/#demo">Try the demo</Link>
+              <Link href="/#demo">{text.ctaDemo}</Link>
             </div>
           </aside>
 
           <div className={styles.prose}>
             <section className={styles.faq} aria-labelledby="faq">
-              <h2 id="faq">Frequently asked questions</h2>
+              <h2 id="faq">{text.faq}</h2>
               {post.faqs.map((faq) => (
                 <Fragment key={faq.question}>
                   <h3>{smart(faq.question)}</h3>
@@ -250,7 +259,7 @@ export default async function PostPage({ params }: Props) {
               ))}
             </section>
             <section className={styles.sources} aria-labelledby="sources">
-              <h2 id="sources">Sources</h2>
+              <h2 id="sources">{text.sources}</h2>
               <ol>
                 {post.sources.map((source) => (
                   <li key={source.url}>
@@ -268,7 +277,8 @@ export default async function PostPage({ params }: Props) {
         {related.length > 0 && (
           <section className={styles.related} aria-labelledby="keep-reading">
             <h2 id="keep-reading">
-              Keep <em>reading</em>
+              {text.keepReading[0]}
+              <em>{text.keepReading[1]}</em>
             </h2>
             <ul className={styles.relatedCards}>
               {related.map((item) => (
@@ -278,7 +288,7 @@ export default async function PostPage({ params }: Props) {
                     <Link href={postPath(item.slug)}>{smart(item.title)}</Link>
                   </h3>
                   <p className={styles.cardMeta}>
-                    <span>{readingMinutes(item)} min read</span>
+                    <span>{labelsFor(postLang(item)).minRead(readingMinutes(item))}</span>
                     <ArrowRight size={16} aria-hidden="true" />
                   </p>
                 </li>
@@ -288,7 +298,7 @@ export default async function PostPage({ params }: Props) {
         )}
       </main>
       <div className={styles.footerSpace}>
-        <SiteFooter />
+        <SiteFooter lang={lang} />
       </div>
     </div>
   );

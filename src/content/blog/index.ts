@@ -1,3 +1,8 @@
+import { chatbotWhatsappParaAdvogados } from "./chatbot-whatsapp-para-advogados";
+import { chatbotWhatsappParaContabilidade } from "./chatbot-whatsapp-para-contabilidade";
+import { chatbotWhatsappParaDelivery } from "./chatbot-whatsapp-para-delivery";
+import { chatbotWhatsappParaImobiliaria } from "./chatbot-whatsapp-para-imobiliaria";
+import { chatbotWhatsappParaLojaDeRoupas } from "./chatbot-whatsapp-para-loja-de-roupas";
 import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
@@ -8,9 +13,11 @@ import { whatsappChatbotForRealEstate } from "./whatsapp-chatbot-for-real-estate
 import { whatsappChatbotForRestaurants } from "./whatsapp-chatbot-for-restaurants";
 import { whatsappChatbotForTravelAgency } from "./whatsapp-chatbot-for-travel-agency";
 import { whatsappFollowUpMessages } from "./whatsapp-follow-up-messages";
-import type { Block, Post } from "./types";
+import { labelsFor, postLang } from "./locale";
+import type { Block, Lang, Post } from "./types";
 
-export type { Block, Post } from "./types";
+export type { Block, Lang, Post } from "./types";
+export { labelsFor, portugueseGuides, postLang } from "./locale";
 
 // Listed in this order on /blog, the sitemap and /llms.txt.
 export const posts: Post[] = [
@@ -25,7 +32,19 @@ export const posts: Post[] = [
   whatsappChatbotForEcommerce,
   whatsappChatbotForTravelAgency,
   whatsappChatbotForEducation,
+  // Brazilian playbooks, in Portuguese: each targets "chatbot para <setor>",
+  // the way Brazilians search. /blog lists them in their own section.
+  chatbotWhatsappParaDelivery,
+  chatbotWhatsappParaAdvogados,
+  chatbotWhatsappParaImobiliaria,
+  chatbotWhatsappParaLojaDeRoupas,
+  chatbotWhatsappParaContabilidade,
 ];
+
+/** The posts written in one language, in list order. */
+export function postsIn(lang: Lang): Post[] {
+  return posts.filter((post) => postLang(post) === lang);
+}
 
 export const blogTitle = "WhatsApp Guides for Small Businesses";
 export const blogDescription =
@@ -49,8 +68,8 @@ export function isoDate(date: string) {
   return `${date}T00:00:00.000Z`;
 }
 
-export function displayDate(date: string) {
-  return new Date(isoDate(date)).toLocaleDateString("en-US", {
+export function displayDate(date: string, lang: Lang = "en") {
+  return new Date(isoDate(date)).toLocaleDateString(labelsFor(lang).dateLocale, {
     month: "long",
     day: "numeric",
     year: "numeric",
@@ -143,19 +162,21 @@ function blockMarkdown(block: Block): string {
   }
 }
 
-/** The whole post as Markdown, for /llms-full.txt. */
+/** The whole post as Markdown, for /llms-full.txt, labelled in the post's language. */
 export function postToMarkdown(post: Post, siteUrl: string) {
   const url = new URL(postPath(post.slug), siteUrl).href;
+  const lang = postLang(post);
+  const text = labelsFor(lang);
   const parts = [
     `# ${post.title}`,
-    `URL: ${url}\nUpdated: ${displayDate(post.updated)}`,
+    `URL: ${url}\n${text.updated}: ${displayDate(post.updated, lang)}\nLanguage: ${text.htmlLang}`,
     `> ${post.description}`,
-    `**Short answer:** ${post.answer}`,
-    `**Key takeaways**\n\n${post.takeaways.map((item) => `- ${item}`).join("\n")}`,
+    `**${text.shortAnswer}:** ${post.answer}`,
+    `**${text.keyTakeaways}**\n\n${post.takeaways.map((item) => `- ${item}`).join("\n")}`,
     ...post.body.map(blockMarkdown),
-    "## Frequently asked questions",
+    `## ${text.faq}`,
     ...post.faqs.map((faq) => `### ${faq.question}\n\n${faq.answer}`),
-    "## Sources",
+    `## ${text.sources}`,
     post.sources.map((source) => `- [${source.title}](${source.url}) (${source.publisher})`).join("\n"),
   ];
   return absoluteLinks(parts.join("\n\n"), siteUrl);

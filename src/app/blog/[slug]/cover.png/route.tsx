@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import { getPost, posts, smart } from "@/content/blog";
+import { getPost, labelsFor, postLang, posts, smart } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 
 // Each post's share image, generated at build time and served at
@@ -15,6 +15,7 @@ export function generateStaticParams() {
 export async function GET(_request: Request, { params }: { params: Promise<{ slug: string }> }) {
   const post = getPost((await params).slug);
   if (!post) return new Response("Not found", { status: 404 });
+  const text = labelsFor(postLang(post));
   const mark = await readFile(join(process.cwd(), "public/brand/wapzora-mark.png"));
 
   return new ImageResponse(
@@ -48,14 +49,14 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
               background: "#ffffffb3",
             }}
           >
-            {post.section} guide
+            {text.coverBadge(post.section)}
           </span>
         </div>
         <div style={{ display: "flex", maxWidth: 1020, fontSize: 64, lineHeight: 1.08, letterSpacing: "-0.045em" }}>
           {smart(post.title)}
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 24, color: "#526169" }}>
-          <span>WhatsApp AI chatbot for sales and support</span>
+          <span>{text.coverTagline}</span>
           <span>{new URL(siteConfig.url).host}/blog</span>
         </div>
       </div>

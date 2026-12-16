@@ -1,4 +1,4 @@
-import { plainText, postPath, posts } from "@/content/blog";
+import { plainText, portugueseGuides, postPath, postsIn, type Post } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { landingDescription, questions } from "../landing-content";
 
@@ -6,11 +6,17 @@ export const dynamic = "force-static";
 
 export function GET() {
   const { name, url } = siteConfig;
+  const links = (list: Post[]) =>
+    list
+      .map((post) => `- [${plainText(post.title)}](${new URL(postPath(post.slug), url).href}): ${plainText(post.description)}`)
+      .join("\n");
   const guide = `# ${name}
 
 > ${landingDescription}
 
 The interactive demo and shop conversations use fictional customers, products and prices.
+
+Em português: ${portugueseGuides.about}
 
 ## Product
 
@@ -27,9 +33,13 @@ ${questions.map(({ id, question }) => `- [${question}](${url}#${id})`).join("\n"
 
 ## Guides
 
-${posts
-  .map((post) => `- [${plainText(post.title)}](${new URL(postPath(post.slug), url).href}): ${plainText(post.description)}`)
-  .join("\n")}
+${links(postsIn("en"))}
+
+## ${portugueseGuides.heading}
+
+${portugueseGuides.intro}
+
+${links(postsIn("pt-BR"))}
 
 ## Optional
 

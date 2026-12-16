@@ -5,11 +5,17 @@ import {
   blogDescription,
   blogTitle,
   isoDate,
+  labelsFor,
   plainText,
+  portugueseGuides,
+  postLang,
   postPath,
   posts,
+  postsIn,
   readingMinutes,
   smart,
+  type Lang,
+  type Post,
 } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { SiteFooter } from "../SiteFooter";
@@ -64,7 +70,7 @@ const structuredData = {
       name: blogTitle,
       description: blogDescription,
       url: blogUrl,
-      inLanguage: "en",
+      inLanguage: ["en", "pt-BR"],
       isPartOf: { "@id": `${url}#website` },
       publisher: organization,
       breadcrumb: { "@id": `${blogUrl}#breadcrumb` },
@@ -77,6 +83,7 @@ const structuredData = {
           description: plainText(post.description),
           url: postUrl,
           image: `${postUrl}/cover.png`,
+          inLanguage: labelsFor(postLang(post)).htmlLang,
           datePublished: isoDate(post.published),
           dateModified: isoDate(post.updated),
         };
@@ -93,7 +100,31 @@ const structuredData = {
   ],
 };
 
+function PostCards({ list, lang, heading: Heading }: { list: Post[]; lang: Lang; heading: "h2" | "h3" }) {
+  const text = labelsFor(lang);
+  return (
+    <ul className={styles.postList}>
+      {list.map((post) => (
+        <li key={post.slug} className={styles.card}>
+          <span className={styles.kicker}>{post.section}</span>
+          <Heading>
+            <Link href={postPath(post.slug)}>{smart(post.title)}</Link>
+          </Heading>
+          <p className={styles.cardText}>{smart(post.description)}</p>
+          <p className={styles.cardMeta}>
+            <span>{text.minRead(readingMinutes(post))}</span>
+            <span aria-hidden="true">·</span>
+            <span>{text.readGuide}</span>
+            <ArrowRight size={16} aria-hidden="true" />
+          </p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function BlogIndex() {
+  const portuguese = postsIn("pt-BR");
   return (
     <div className={styles.page}>
       <script
@@ -108,23 +139,24 @@ export default function BlogIndex() {
           </h1>
           <p>{blogDescription}</p>
         </header>
-        <ul className={styles.postList}>
-          {posts.map((post) => (
-            <li key={post.slug} className={styles.card}>
-              <span className={styles.kicker}>{post.section}</span>
-              <h2>
-                <Link href={postPath(post.slug)}>{smart(post.title)}</Link>
-              </h2>
-              <p className={styles.cardText}>{smart(post.description)}</p>
-              <p className={styles.cardMeta}>
-                <span>{readingMinutes(post)} min read</span>
-                <span aria-hidden="true">·</span>
-                <span>Read the guide</span>
-                <ArrowRight size={16} aria-hidden="true" />
-              </p>
-            </li>
-          ))}
-        </ul>
+        <PostCards list={postsIn("en")} lang="en" heading="h2" />
+        {portuguese.length > 0 && (
+          // A <section>, not a <div>: the site translator skips whole pages
+          // that contain div[lang][translate="no"], and this page is English.
+          <section
+            id="pt-br"
+            className={`${styles.related} ${styles.languageSection}`}
+            lang="pt-BR"
+            translate="no"
+            aria-labelledby="guias-em-portugues"
+          >
+            <h2 id="guias-em-portugues">
+              Guias em <em>português</em>
+            </h2>
+            <p>{portugueseGuides.intro}</p>
+            <PostCards list={portuguese} lang="pt-BR" heading="h3" />
+          </section>
+        )}
       </main>
       <div className={styles.footerSpace}>
         <SiteFooter />

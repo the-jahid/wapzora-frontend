@@ -32,6 +32,48 @@ SEOData’s anonymous API returned no volume for any industry phrase in the US o
 
 Healthcare was left out despite its autocomplete: clinics mostly need appointment booking, which Wapzora no longer offers, and patient data needs privacy rules a short guide can’t cover.
 
+## Brazilian guides, in Portuguese
+
+Research date: 16 December 2026. Brazil searches for WhatsApp chatbots far more than the US: [SEOData](https://www.seodata.dev/keyword/chatbot-whatsapp) gives “chatbot whatsapp” 9,900 monthly searches in Brazil against 320 in the US. Five playbooks in Brazilian Portuguese target the sectors that Google’s Brazilian autocomplete (`hl=pt-BR`, `gl=br`) kept naming for “chatbot whatsapp para”, “automação de whatsapp para”, “robô de atendimento whatsapp” and “ia para whatsapp”.
+
+| Brazilian search | Monthly searches |
+| --- | --- |
+| chatbot whatsapp | 9,900 |
+| automação whatsapp | 4,400 |
+| mensagem automática whatsapp business | 3,600 |
+| ia para advogado | 2,400 |
+| robô whatsapp | 1,900 |
+| crm imobiliário | 1,900 |
+| inteligência artificial para advogados | 1,600 |
+| chatbot whatsapp gratuito | 1,300 |
+| vendas pelo whatsapp | 1,000 |
+| chatbot whatsapp grátis | 880 |
+| atendimento automático whatsapp | 590 |
+| ia para contabilidade | 320 |
+| pedidos pelo whatsapp | 170 |
+| mensagem de saudação para clientes whatsapp loja de roupas | 170 |
+
+Volumes are SEOData’s Brazil estimates. As in English, the “chatbot para [setor]” phrases fall below its reporting threshold; autocomplete shows people search them. Autocomplete also suggested “melhor ia para [setor]”, “ia para [setor] grátis” and “whatsapp vai proibir chatbots”, so every post answers those in its FAQ, the way people ask AI assistants.
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/chatbot-whatsapp-para-delivery](../src/content/blog/chatbot-whatsapp-para-delivery.ts) | chatbot para delivery | chatbot whatsapp para delivery, robô whatsapp para delivery, chatbot para restaurante, pedidos pelo whatsapp, chatbot delivery whatsapp grátis |
+| [/blog/chatbot-whatsapp-para-advogados](../src/content/blog/chatbot-whatsapp-para-advogados.ts) | chatbot para advogados | chatbot whatsapp para advogados, ia para advogados, whatsapp para advogados, chatbot oab, mensagem automática whatsapp advogado |
+| [/blog/chatbot-whatsapp-para-imobiliaria](../src/content/blog/chatbot-whatsapp-para-imobiliaria.ts) | chatbot para imobiliária | whatsapp para corretor de imóveis, ia para corretor de imóveis, crm imobiliário, mensagem para whatsapp corretor de imóveis |
+| [/blog/chatbot-whatsapp-para-loja-de-roupas](../src/content/blog/chatbot-whatsapp-para-loja-de-roupas.ts) | chatbot para loja de roupas | como vender roupas pelo whatsapp, vendas pelo whatsapp, mensagem de saudação whatsapp loja de roupas, ia para loja de roupas |
+| [/blog/chatbot-whatsapp-para-contabilidade](../src/content/blog/chatbot-whatsapp-para-contabilidade.ts) | chatbot para contabilidade | ia para contabilidade, whatsapp para contabilidade, chatbot para escritório de contabilidade, automação contábil |
+
+Clinics had the most autocomplete suggestions but were left out for the same reason as healthcare above. No page owns the head terms “chatbot whatsapp grátis” and “chatbot whatsapp gratuito” yet: a Portuguese landing page would.
+
+Every Portuguese post describes Wapzora in the same words: “um criador de chatbots com IA para WhatsApp, grátis e sem código” that takes “cerca de um minuto” to set up. Dashboard labels stay in English, in bold, with a Portuguese gloss on first use, such as **Knowledge Base** (base de conhecimento), because the site translator shows the dashboard in Portuguese with its own wording.
+
+### How the Portuguese pages are marked
+
+- A post sets `lang: "pt-BR"`. Its labels, dates (“16 de dezembro de 2026”), share image, header, footer, `og:locale` and the structured data’s `inLanguage` follow it. The labels live in `src/content/blog/locale.ts`, and the header and footer keep their own.
+- The page is wrapped in `<div lang="pt-BR" translate="no">`. `AutoTranslate` skips any page with that wrapper, so Brazilian visitors never get Portuguese “translated” from English. The `<html lang="en">` in the root layout stays: changing it per page needs a root layout per language.
+- `/blog` lists the Portuguese posts in a `<section lang="pt-BR" translate="no">` under the English list. It’s a section, not a div, so the translator still handles the English index.
+- `/llms.txt` has a “Guias em português (Brasil)” list and a Portuguese description of Wapzora. `/llms-full.txt` labels each post in its own language.
+
 ## How the posts are built for search and AI answers
 
 - Every post opens with a short answer, key takeaways and a table of contents, then uses question-style headings, tables and numbered steps.
@@ -61,12 +103,22 @@ These change often. Recheck them, then update the post’s `updated` date.
 | Average documented cart abandonment 70.22% (50 studies, 2006–2025) | Ecommerce | [Baymard Institute](https://baymard.com/blog/cart-abandonment-rate) |
 | EU Entry/Exit System fully operational since 10 April 2026; ETIAS not in operation, no start date | Travel | [European Commission](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en) |
 | India’s CCPA bars coaching centres’ false claims about results, rankings, selection and jobs (13 November 2024) | Education | [PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2073013) |
+| iFood commission 12% (Plano Básico) and 23% (Plano Entrega), plus fees | Delivery | [Saipos](https://saipos.com/integracoes/ifood/planos-ifood), dated June 2025; 2026 articles agree on the percentages, not on the fees |
+| WhatsApp 26% of bar and restaurant delivery revenue, marketplaces 54% (Abrasel) | Delivery | [Mobile Time](https://www.mobiletime.com.br/noticias/14/03/2025/whatsapp-bar-restaurante/) |
+| 82% of small businesses use WhatsApp as their main channel (Sebrae Pulso, 12th edition, April 2026) | All Brazilian posts | [Agência Sebrae](https://agenciasebrae.com.br/dados/whatsapp-se-consolida-nas-vendas-on-line-enquanto-facebook-e-lojas-proprias-perdem-folego/) |
+| Meta’s “IA para Empresas” launched in Brazil in February 2026; free for now; turning it on disconnects linked devices | All Brazilian posts | [Canaltech](https://canaltech.com.br/apps/whatsapp-business-ganha-agente-de-ia-para-responder-mensagens-de-clientes/), [WhatsApp Help Center](https://faq.whatsapp.com/291930066973116) |
+| Cade suspended WhatsApp’s AI-provider terms in Brazil and kept the suspension in March 2026 while it investigates | Delivery, fashion, accounting | [CNN Brasil](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) |
+| OAB Provimento 205/2021 allows chatbots for first questions; a revision was being prepared in 2026 | Lawyers | [OAB](https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021) |
+| 77% of legal professionals use AI often (OAB SP, March 2026); about 1.5 million lawyers | Lawyers | [OAB SP](https://www.oabsp.org.br/jornaldaadvocacia/2026/03/26/tres-em-cada-quatro-advogados-usam-inteligencia-artificial-no-trabalho), [OAB](https://www.oab.org.br/institucionalconselhofederal/quadroAdvogados) |
+| 62% of shoppers gave up a WhatsApp purchase (Opinion Box, July 2026) | Fashion | [ABC da Comunicação](https://www.abcdacomunicacao.com.br/seis-em-cada-dez-brasileiros-ja-desistiram-de-comprar-pelo-whatsapp-mas-o-canal-segue-sendo-o-de-maior-potencial-de-retorno-no-crm-do-varejo/) |
+| Over 550,000 accounting professionals and 107,000 firms (CFC, November 2026) | Accounting | [CFC](https://cfc.org.br/noticias/contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-com-salarios-de-ate-r-935-mil-em-2027/) |
+| Tax reform: 2026 test year (CBS 0.9%, IBS 0.1%, not collected); CBS collected from 2027, IBS from 2029 | Accounting | [Agência Senado](https://www12.senado.leg.br/noticias/materias/2026/01/02/ano-de-2026-marca-implementacao-da-reforma-tributaria), [LC 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) |
 
 The posts describe Wapzora as connecting through Linked devices. Keep it that way: Wapzora isn’t part of Meta’s WhatsApp Business Platform, so don’t describe it as an official API or Meta partner.
 
 ## Adding a post
 
-1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`.
+1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese, set `lang: "pt-BR"` and give it a Portuguese slug.
 2. Keep `seoTitle` to 50 characters or fewer, so the title with “ | Wapzora” fits in 60, and keep `description` between 120 and 160 characters.
 3. Give every `h2` block a unique `id`. Internal links start with `/`.
 4. Run `npm run build`. The new post, its share image, the sitemap and both llms files are generated.
@@ -76,3 +128,4 @@ The posts describe Wapzora as connecting through Linked devices. Keep it that wa
 1. In [Google Search Console](https://search.google.com/search-console/) and [Bing Webmaster Tools](https://www.bing.com/webmasters/), resubmit `/sitemap.xml` and request indexing for `/blog` and each post.
 2. Check one post in the [Rich Results Test](https://search.google.com/test/rich-results) and the [Schema Markup Validator](https://validator.schema.org/).
 3. After four weeks, compare impressions and positions for each primary keyword. Add the questions people search to the post’s FAQ.
+4. For the Portuguese guides, filter Search Console’s Performance report by Country: Brazil, and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.

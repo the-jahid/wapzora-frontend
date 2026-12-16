@@ -3,7 +3,41 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { SUPPORT_WHATSAPP_URL } from "@/components/nav/supportWhatsApp";
+import type { Lang } from "@/content/blog";
 import styles from "./landing.module.css";
+
+// Portuguese blog posts print the footer in Portuguese too; the links still
+// lead to the landing page, which the site translator shows in the visitor's language.
+const labels = {
+  en: {
+    product: "Product",
+    demo: "Interactive demo",
+    features: "Features",
+    howItWorks: "How it works",
+    resources: "Resources",
+    prompts: "Starter prompts",
+    calculator: "Time calculator",
+    faq: "FAQ",
+    getStarted: "Get started",
+    logIn: "Log in",
+    createAgent: "Create an agent",
+    support: "WhatsApp support",
+  },
+  "pt-BR": {
+    product: "Produto",
+    demo: "Demonstração interativa",
+    features: "Recursos",
+    howItWorks: "Como funciona",
+    resources: "Conteúdo",
+    prompts: "Prompts prontos",
+    calculator: "Calculadora de tempo",
+    faq: "Dúvidas",
+    getStarted: "Comece grátis",
+    logIn: "Entrar",
+    createAgent: "Criar um agente",
+    support: "Suporte no WhatsApp",
+  },
+} satisfies Record<Lang, Record<string, string>>;
 
 // On the landing page, section links stay on the page; elsewhere, such as on
 // the blog, they lead back to the landing page.
@@ -12,7 +46,8 @@ function SectionLink({ id, onLanding, children }: { id: string; onLanding: boole
 }
 
 /** The marketing footer, shared by the landing page and the blog. */
-export function SiteFooter({ onLanding = false }: { onLanding?: boolean }) {
+export function SiteFooter({ onLanding = false, lang = "en" }: { onLanding?: boolean; lang?: Lang }) {
+  const text = labels[lang];
   return (
     <footer className={styles.footer}>
       <div>
@@ -33,29 +68,29 @@ export function SiteFooter({ onLanding = false }: { onLanding?: boolean }) {
         )}
         <span>© {new Date().getFullYear()} Wapzora</span>
       </div>
-      <nav aria-label="Product">
-        <h3>Product</h3>
-        <SectionLink id="demo" onLanding={onLanding}>Interactive demo</SectionLink>
-        <SectionLink id="features" onLanding={onLanding}>Features</SectionLink>
-        <SectionLink id="how-it-works" onLanding={onLanding}>How it works</SectionLink>
+      <nav aria-label={text.product}>
+        <h3>{text.product}</h3>
+        <SectionLink id="demo" onLanding={onLanding}>{text.demo}</SectionLink>
+        <SectionLink id="features" onLanding={onLanding}>{text.features}</SectionLink>
+        <SectionLink id="how-it-works" onLanding={onLanding}>{text.howItWorks}</SectionLink>
       </nav>
-      <nav aria-label="Resources">
-        <h3>Resources</h3>
+      <nav aria-label={text.resources}>
+        <h3>{text.resources}</h3>
         <Link href="/blog">Blog</Link>
-        <SectionLink id="use-cases" onLanding={onLanding}>Starter prompts</SectionLink>
-        <SectionLink id="calculator" onLanding={onLanding}>Time calculator</SectionLink>
-        <SectionLink id="faq" onLanding={onLanding}>FAQ</SectionLink>
+        <SectionLink id="use-cases" onLanding={onLanding}>{text.prompts}</SectionLink>
+        <SectionLink id="calculator" onLanding={onLanding}>{text.calculator}</SectionLink>
+        <SectionLink id="faq" onLanding={onLanding}>{text.faq}</SectionLink>
       </nav>
-      <nav aria-label="Get started">
-        <h3>Get started</h3>
+      <nav aria-label={text.getStarted}>
+        <h3>{text.getStarted}</h3>
         <Link href="/dashboard" prefetch={false}>
-          Log in
+          {text.logIn}
         </Link>
         <Link href="/dashboard/chat" prefetch={false}>
-          Create an agent
+          {text.createAgent}
         </Link>
         <a href={SUPPORT_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-          WhatsApp support <ArrowUpRight size={15} />
+          {text.support} <ArrowUpRight size={15} />
         </a>
       </nav>
     </footer>
