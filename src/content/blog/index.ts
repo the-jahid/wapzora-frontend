@@ -2,6 +2,11 @@ import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
+import { whatsappChatbotForEcommerce } from "./whatsapp-chatbot-for-ecommerce";
+import { whatsappChatbotForEducation } from "./whatsapp-chatbot-for-education";
+import { whatsappChatbotForRealEstate } from "./whatsapp-chatbot-for-real-estate";
+import { whatsappChatbotForRestaurants } from "./whatsapp-chatbot-for-restaurants";
+import { whatsappChatbotForTravelAgency } from "./whatsapp-chatbot-for-travel-agency";
 import { whatsappFollowUpMessages } from "./whatsapp-follow-up-messages";
 import type { Block, Post } from "./types";
 
@@ -14,11 +19,17 @@ export const posts: Post[] = [
   howToTakeOrdersOnWhatsapp,
   whatsappFollowUpMessages,
   chatgptWhatsappBusiness,
+  // Industry playbooks: one per industry, each targeting "whatsapp chatbot for <industry>".
+  whatsappChatbotForRestaurants,
+  whatsappChatbotForRealEstate,
+  whatsappChatbotForEcommerce,
+  whatsappChatbotForTravelAgency,
+  whatsappChatbotForEducation,
 ];
 
 export const blogTitle = "WhatsApp Guides for Small Businesses";
 export const blogDescription =
-  "Step-by-step guides to WhatsApp auto replies, chatbots, orders and follow-ups for small businesses, with copy-ready message templates.";
+  "Guides to WhatsApp auto replies, chatbots, orders and follow-ups, plus playbooks for restaurants, real estate, ecommerce, travel and education.";
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((post) => post.slug === slug);

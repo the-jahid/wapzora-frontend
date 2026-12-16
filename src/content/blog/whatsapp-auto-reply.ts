@@ -293,7 +293,7 @@ export const whatsappAutoReply: Post = {
     { type: "h3", text: "Option 2: An AI agent like Wapzora" },
     {
       type: "p",
-      text: "[Wapzora](/) is a WhatsApp AI chatbot for sales and customer support. It answers from your catalog and policies, takes orders in chat and follows up with customers, using your existing WhatsApp number. Setup takes three steps:",
+      text: "[Wapzora](/) is a free WhatsApp AI chatbot for sales and customer support. It answers from your catalog and policies, takes orders in chat and follows up with customers, using your existing WhatsApp number. Setup takes three steps:",
     },
     {
       type: "ol",

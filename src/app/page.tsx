@@ -67,6 +67,8 @@ const structuredData = {
         description: landingDescription,
         provider: publisher,
         url,
+        // Wapzora is free (owner, 16 December 2026). Update this if pricing changes.
+        offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
       },
       hasPart: questions.map(({ id, question, answer }) => ({
         "@type": "Question",

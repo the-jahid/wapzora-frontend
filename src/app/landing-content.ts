@@ -1,6 +1,6 @@
 export const landingTitle = "WhatsApp AI Chatbot for Business | Wapzora";
 export const landingDescription =
-  "Wapzora is a WhatsApp AI chatbot for sales and customer support. Automate replies, take orders and follow up with customers using your existing number.";
+  "Wapzora is a free WhatsApp AI chatbot for sales and customer support. Automate replies, take orders and follow up with customers using your existing number.";
 
 export const questions = [
   {
@@ -16,10 +16,10 @@ export const questions = [
       "Yes. Open Phone Numbers in Wapzora, then use Linked Devices in WhatsApp to scan the QR code or enter a pairing code. Assign that number to your agent in Chat Agents.",
   },
   {
-    id: "free-demo",
-    question: "Can I try the WhatsApp chatbot for free?",
+    id: "free-whatsapp-chatbot",
+    question: "Is Wapzora’s WhatsApp AI chatbot free?",
     answer:
-      "Yes. You can try the interactive demo and copy starter prompts for free without signing up. The demo uses sample conversations. To answer real customers, create a Wapzora account and connect your WhatsApp number.",
+      "Yes. Wapzora is a fully free, no-code AI chatbot maker for WhatsApp. Create a free account, add your business information and link your WhatsApp number, and your agent can answer real customers in about a minute. You can also try the interactive demo and copy starter prompts without signing up. The demo uses sample conversations.",
   },
   {
     id: "catalog-answers",

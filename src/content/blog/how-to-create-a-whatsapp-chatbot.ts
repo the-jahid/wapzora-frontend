@@ -83,7 +83,7 @@ export const howToCreateAWhatsappChatbot: Post = {
         [
           "Linked-device AI agent, such as Wapzora",
           "Links your number the way WhatsApp Web does",
-          "Same day",
+          "About a minute",
           "Small businesses that want AI on their current number",
           "Use WhatsApp on your phone every 14 days; not for bulk marketing",
         ],
@@ -166,6 +166,10 @@ export const howToCreateAWhatsappChatbot: Post = {
         },
       ],
     },
+    {
+      type: "p",
+      text: "For prompts written for your industry, see our guides for [restaurants](/blog/whatsapp-chatbot-for-restaurants), [real estate](/blog/whatsapp-chatbot-for-real-estate), [ecommerce](/blog/whatsapp-chatbot-for-ecommerce), [travel agencies](/blog/whatsapp-chatbot-for-travel-agency) and [education](/blog/whatsapp-chatbot-for-education).",
+    },
     { type: "h3", text: "Step 4: Set your rules and the human handoff" },
     {
       type: "p",
@@ -225,7 +229,7 @@ export const howToCreateAWhatsappChatbot: Post = {
     {
       question: "Can I make a WhatsApp chatbot for free?",
       answer:
-        "Partly. The WhatsApp Business app's automated messages are free, and Meta Business Agent includes a free monthly allowance where it's available. Most chatbot platforms charge a subscription, and the WhatsApp Business Platform adds Meta's per-message fees. You can try Wapzora's interactive demo for free without signing up.",
+        "Yes. Wapzora is fully free: you can create an AI agent, add your business information and link your WhatsApp number in about a minute, without code. The WhatsApp Business app's automated messages are also free, and Meta Business Agent includes a free monthly allowance where it's available. Most other chatbot platforms charge a subscription, and the WhatsApp Business Platform adds Meta's per-message fees.",
     },
     {
       question: "Can I keep my existing WhatsApp number?",

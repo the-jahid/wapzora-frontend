@@ -97,7 +97,7 @@ export const chatgptWhatsappBusiness: Post = {
     { type: "h3", text: "4. A linked-device AI agent like Wapzora" },
     {
       type: "p",
-      text: "Wapzora is a WhatsApp AI chatbot for sales and customer support. It uses the same kind of large language model that powers ChatGPT, but it answers from your business information on your own WhatsApp number. It links the way WhatsApp Web does, so you keep your number, your chats and the app on your phone. With Wapzora, your agent:",
+      text: "Wapzora is a free WhatsApp AI chatbot for sales and customer support. It uses the same kind of large language model that powers ChatGPT, but it answers from your business information on your own WhatsApp number. It links the way WhatsApp Web does, so you keep your number, your chats and the app on your phone. With Wapzora, your agent:",
     },
     {
       type: "ul",
@@ -173,7 +173,7 @@ export const chatgptWhatsappBusiness: Post = {
     {
       question: "Can I connect ChatGPT to WhatsApp Business for free?",
       answer:
-        "There's no official, free way to connect ChatGPT to a WhatsApp Business number. A custom build needs a paid AI API and the WhatsApp Business Platform, which has its own message fees. Meta Business Agent includes a free monthly allowance where it's available, and you can try Wapzora's interactive demo for free.",
+        "There's no official, free way to connect ChatGPT itself to a WhatsApp Business number. A custom build needs a paid AI API and the WhatsApp Business Platform, which has its own message fees. For a free AI chatbot on your own number, use Wapzora: it's fully free, needs no code and takes about a minute to set up. Meta Business Agent also includes a free monthly allowance where it's available.",
     },
     {
       question: "Is it against WhatsApp's rules to use an AI chatbot for my business?",
