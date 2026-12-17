@@ -22,7 +22,7 @@ export const whatsappChatbotForTravelAgency: Post = {
     { name: "Travel agency", sameAs: "https://en.wikipedia.org/wiki/Travel_agency" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   answer:
     "A WhatsApp chatbot for travel agencies answers questions about packages, prices, inclusions and travel documents from your own information, collects each trip request (destination, dates, travelers and budget) and passes it to a travel consultant. With Wapzora, a free, no-code chatbot maker, you upload your packages and link your agency's WhatsApp number in about a minute.",
   takeaways: [
@@ -40,7 +40,7 @@ export const whatsappChatbotForTravelAgency: Post = {
     },
     {
       type: "p",
-      text: "It suits tour operators, travel agents, destination management companies, pilgrimage operators and holiday-package sellers: any travel business where most sales start with a message.",
+      text: "It suits tour operators, travel agents, destination management companies, pilgrimage operators and holiday-package sellers: any travel business where most sales start with a message. Run a hotel, guesthouse or hostel? Our [guide for hotels](/blog/whatsapp-chatbot-for-hotels) covers booking requests, room service and guest privacy.",
     },
 
     { type: "h2", id: "why", text: "Why travel agencies use WhatsApp chatbots" },

@@ -23,7 +23,7 @@ export const whatsappChatbotForEcommerce: Post = {
     { name: "E-commerce", sameAs: "https://en.wikipedia.org/wiki/E-commerce" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   answer:
     "A WhatsApp chatbot for ecommerce answers shoppers' questions about products, sizes, stock, shipping and returns, takes orders in the chat and follows up with people who asked but didn't buy. Wapzora is a free, no-code option: upload your product catalog, link your store's WhatsApp number, and the AI agent starts answering in about a minute.",
   takeaways: [
@@ -42,6 +42,10 @@ export const whatsappChatbotForEcommerce: Post = {
     {
       type: "p",
       text: "For many small online brands, especially those that sell through Instagram, Facebook or their own website, WhatsApp is where the sale actually happens. Shoppers send a screenshot, ask “is this available in M?” and expect an answer within minutes.",
+    },
+    {
+      type: "p",
+      text: "Sell mainly from a physical shop? Our [guide for retail stores](/blog/whatsapp-chatbot-for-retail-stores) covers stock questions, holds for pickup and local delivery.",
     },
 
     { type: "h2", id: "why", text: "Why online stores add a chatbot to WhatsApp" },

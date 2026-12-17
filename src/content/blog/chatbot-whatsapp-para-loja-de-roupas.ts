@@ -25,7 +25,7 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
     { name: "Pix", sameAs: "https://pt.wikipedia.org/wiki/Pix" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   answer:
     "Um chatbot de WhatsApp para loja de roupas responde na hora sobre peças, tamanhos, cores, preços, frete e trocas, sugere combinações do seu catálogo, anota o pedido na conversa e passa para a equipe o que precisa de atenção. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe o catálogo e a tabela de medidas, conecta o número da loja e começa em cerca de um minuto.",
   takeaways: [
@@ -316,7 +316,7 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
     },
     {
       type: "p",
-      text: "Se você também vende comida ou doces por encomenda, veja o [guia de chatbot para delivery](/blog/chatbot-whatsapp-para-delivery), com instruções de pedido e mensagens prontas.",
+      text: "Se você também vende comida ou doces por encomenda, veja o [guia de chatbot para delivery](/blog/chatbot-whatsapp-para-delivery), com instruções de pedido e mensagens prontas. Para outros tipos de loja física, como mercado, papelaria ou material de construção, veja o [guia de chatbot para varejo](/blog/chatbot-whatsapp-para-varejo).",
     },
   ],
   faqs: [

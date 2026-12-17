@@ -21,7 +21,7 @@ export const howToCreateAWhatsappChatbot: Post = {
     { name: "Chatbot", sameAs: "https://en.wikipedia.org/wiki/Chatbot" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   answer:
     "To create a WhatsApp chatbot without code, pick how it connects to WhatsApp, give it your business information, write its instructions, connect your number and test it with real questions. Small businesses can use Meta Business Agent where it's available, a WhatsApp Business Platform (API) provider, or a tool like Wapzora that links to the number they already use.",
   takeaways: [
@@ -168,7 +168,7 @@ export const howToCreateAWhatsappChatbot: Post = {
     },
     {
       type: "p",
-      text: "For prompts written for your industry, see our guides for [restaurants](/blog/whatsapp-chatbot-for-restaurants), [real estate](/blog/whatsapp-chatbot-for-real-estate), [ecommerce](/blog/whatsapp-chatbot-for-ecommerce), [travel agencies](/blog/whatsapp-chatbot-for-travel-agency) and [education](/blog/whatsapp-chatbot-for-education).",
+      text: "For prompts written for your industry, see our guides for [restaurants](/blog/whatsapp-chatbot-for-restaurants), [hotels](/blog/whatsapp-chatbot-for-hotels), [retail stores](/blog/whatsapp-chatbot-for-retail-stores), [ecommerce](/blog/whatsapp-chatbot-for-ecommerce), [real estate](/blog/whatsapp-chatbot-for-real-estate), [car dealerships](/blog/whatsapp-chatbot-for-car-dealerships), [insurance agents](/blog/whatsapp-chatbot-for-insurance-agents), [gyms](/blog/whatsapp-chatbot-for-gyms), [travel agencies](/blog/whatsapp-chatbot-for-travel-agency) and [education](/blog/whatsapp-chatbot-for-education).",
     },
     { type: "h3", text: "Step 4: Set your rules and the human handoff" },
     {

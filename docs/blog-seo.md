@@ -32,6 +32,29 @@ SEOData’s anonymous API returned no volume for any industry phrase in the US o
 
 Healthcare was left out despite its autocomplete: clinics mostly need appointment booking, which Wapzora no longer offers, and patient data needs privacy rules a short guide can’t cover.
 
+### Industry playbooks, second set
+
+Research date: 17 December 2026. Five more industries, chosen by US search volume and cost per click from [SEOData](https://api.seodata.dev/v1/keyword?q=hotel+chatbot&country=us), by how many WhatsApp vendors (Wati, AiSensy, respond.io, BotPenguin, Gallabox) publish pages for them, and by how well Wapzora’s features fit. Google autocomplete refused automated queries that day, so DuckDuckGo suggestions and vendor search results stood in for it.
+
+| Search | US monthly searches | US cost per click | Note |
+| --- | --- | --- | --- |
+| hotel chatbot / hotel chatbots / chatbots for hotels | 210 each | $16.20 | Plus “chatbot for hotels” 170; “hotel whatsapp” 140 in India |
+| retail chatbot | 320 | $21.61 | |
+| insurance chatbot | 170 | $26.04 | Also 170 in India |
+| ai for insurance agents | 210 | $29.26 | |
+| automotive chatbot | 170 | $65.55 | Highest commercial value found |
+| fitness chatbot | 30 | none | Many vendor pages target gyms, so demand sits in long-tail phrases |
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/whatsapp-chatbot-for-hotels](../src/content/blog/whatsapp-chatbot-for-hotels.ts) | whatsapp chatbot for hotels | hotel chatbot, ai chatbot for hotels, whatsapp for hotels, whatsapp business for hotels, free hotel chatbot |
+| [/blog/whatsapp-chatbot-for-retail-stores](../src/content/blog/whatsapp-chatbot-for-retail-stores.ts) | whatsapp chatbot for retail | retail chatbot, whatsapp for retail, ai chatbot for retail stores, whatsapp ordering for local shops |
+| [/blog/whatsapp-chatbot-for-car-dealerships](../src/content/blog/whatsapp-chatbot-for-car-dealerships.ts) | whatsapp chatbot for car dealerships | automotive chatbot, car dealership chatbot, ai for car dealerships, whatsapp for car dealers |
+| [/blog/whatsapp-chatbot-for-insurance-agents](../src/content/blog/whatsapp-chatbot-for-insurance-agents.ts) | whatsapp chatbot for insurance | insurance chatbot, ai for insurance agents, whatsapp for insurance agents, whatsapp automation for insurance |
+| [/blog/whatsapp-chatbot-for-gyms](../src/content/blog/whatsapp-chatbot-for-gyms.ts) | whatsapp chatbot for gyms | gym chatbot, whatsapp chatbot for fitness studios, whatsapp for gyms, ai chatbot for gyms |
+
+The retail post targets physical shops (stock, holds for pickup, local delivery), so it doesn’t compete with the ecommerce post; each links to the other. Recruitment (“recruitment chatbot” 320) and banking (“banking chatbot” 480) were left out: recruitment means collecting candidates’ personal data, and banks need the official API and regulated channels. Salons were left out for the same reason as clinics: their main need is appointment booking. The gym and hotel posts say plainly that Wapzora saves class, trial and booking requests for staff to confirm, and offer **Send Text** (a booking link) and **API Request** (live availability) for more.
+
 ## Brazilian guides, in Portuguese
 
 Research date: 16 December 2026. Brazil searches for WhatsApp chatbots far more than the US: [SEOData](https://www.seodata.dev/keyword/chatbot-whatsapp) gives “chatbot whatsapp” 9,900 monthly searches in Brazil against 320 in the US. Five playbooks in Brazilian Portuguese target the sectors that Google’s Brazilian autocomplete (`hl=pt-BR`, `gl=br`) kept naming for “chatbot whatsapp para”, “automação de whatsapp para”, “robô de atendimento whatsapp” and “ia para whatsapp”.
@@ -63,6 +86,20 @@ Volumes are SEOData’s Brazil estimates. As in English, the “chatbot para [se
 | [/blog/chatbot-whatsapp-para-loja-de-roupas](../src/content/blog/chatbot-whatsapp-para-loja-de-roupas.ts) | chatbot para loja de roupas | como vender roupas pelo whatsapp, vendas pelo whatsapp, mensagem de saudação whatsapp loja de roupas, ia para loja de roupas |
 | [/blog/chatbot-whatsapp-para-contabilidade](../src/content/blog/chatbot-whatsapp-para-contabilidade.ts) | chatbot para contabilidade | ia para contabilidade, whatsapp para contabilidade, chatbot para escritório de contabilidade, automação contábil |
 
+### Second set: the English industries, for Brazil
+
+Research date: 17 December 2026. The second set covers the same industries as the second English set (hotels, retail, car dealerships, insurance, gyms), adapted to Brazil. Google autocomplete refused automated queries that day, and SEOData put every “chatbot para [setor]” phrase below its reporting threshold, as in the first set. The only Brazilian volumes it returned were “sistema para pousada” 170 and “crm para corretora de seguros” 170 a month. Demand was checked instead by who ranks: Portuguese pages from SendPulse, SleekFlow, Aurora Inbox, Infobip, AutoSDR, SocialHub and others target each primary phrase below. DuckDuckGo’s Brazilian suggestions added “ia para corretora de seguros”, “ia para varejo” and “ia para montar treino de academia” (the gym post answers that one in its FAQ: training plans are a job for a licensed professional).
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/chatbot-whatsapp-para-hotel](../src/content/blog/chatbot-whatsapp-para-hotel.ts) | chatbot para hotel | chatbot para pousada, whatsapp para hotel, ia para hotelaria, mensagem automática para pousada |
+| [/blog/chatbot-whatsapp-para-varejo](../src/content/blog/chatbot-whatsapp-para-varejo.ts) | chatbot para varejo | chatbot para loja, chatbot para supermercado, ia para varejo, chatbot para loja física |
+| [/blog/chatbot-whatsapp-para-concessionaria](../src/content/blog/chatbot-whatsapp-para-concessionaria.ts) | chatbot para concessionária | chatbot para loja de carros, ia para concessionária, chatbot para revenda de veículos, como vender carro pelo whatsapp |
+| [/blog/chatbot-whatsapp-para-corretora-de-seguros](../src/content/blog/chatbot-whatsapp-para-corretora-de-seguros.ts) | chatbot para corretora de seguros | ia para corretor de seguros, ia para corretora de seguros, whatsapp para corretor de seguros, como vender seguro pelo whatsapp |
+| [/blog/chatbot-whatsapp-para-academia](../src/content/blog/chatbot-whatsapp-para-academia.ts) | chatbot para academia | whatsapp para academia, ia para academia, aula experimental pelo whatsapp, mensagem para alunos de academia |
+
+The varejo post covers physical shops other than fashion (markets, building supplies, electronics, pet shops) and links to the clothing-store and delivery posts, so the three don’t compete. These posts aren’t translations of the English ones: each uses Brazilian law (CDC, LGPD, Lei 9.696/1998, Lei 4.594/1964) and Brazilian market data.
+
 Clinics had the most autocomplete suggestions but were left out for the same reason as healthcare above. No page owns the head terms “chatbot whatsapp grátis” and “chatbot whatsapp gratuito” yet: a Portuguese landing page would.
 
 Every Portuguese post describes Wapzora in the same words: “um criador de chatbots com IA para WhatsApp, grátis e sem código” that takes “cerca de um minuto” to set up. Dashboard labels stay in English, in bold, with a Portuguese gloss on first use, such as **Knowledge Base** (base de conhecimento), because the site translator shows the dashboard in Portuguese with its own wording.
@@ -80,7 +117,7 @@ Every Portuguese post describes Wapzora in the same words: “um criador de chat
 - Facts about WhatsApp come from the WhatsApp Help Center, the WhatsApp Business Messaging Policy, Meta for Developers, OpenAI and TechCrunch. Each post lists its sources.
 - Each page carries BlogPosting, FAQPage and BreadcrumbList structured data, a canonical URL and a generated 1200 × 630 share image at `/blog/<slug>/cover.png`.
 - `/sitemap.xml` lists the blog and every post. `/llms.txt` links each post, and `/llms-full.txt` holds the full text in Markdown.
-- Posts link to each other and to the landing page’s demo and setup sections. The chatbot guide links to every industry playbook.
+- Posts link to each other and to the landing page’s demo and setup sections. The chatbot guide links to every English industry playbook.
 - Industry playbooks share one structure: a definition, why the industry needs it, a task table that names the Wapzora feature for each task, what the chatbot must never do, setup with a copy-ready system prompt, order instructions and follow-up rules, message templates, an options table with costs, and FAQs that include “What is the best…” and “Is there a free…” questions, the way people ask AI assistants.
 - Every playbook describes Wapzora in the same words: “a free, no-code AI chatbot maker for WhatsApp” that takes “about a minute” to set up. Consistent wording helps search engines and AI assistants connect the brand with those searches. The owner confirmed on 16 December 2026 that Wapzora is fully free. The landing page FAQ and every post say so.
 
@@ -102,6 +139,21 @@ These change often. Recheck them, then update the post’s `updated` date.
 | 90% of buyers and 92% of sellers used an agent (NAR 2026 profile) | Real estate | [NAR](https://www.nar.realtor/news/economists-outlook/top-10-takeaways-from-nars-2026-profile-of-home-buyers-and-sellers) |
 | Average documented cart abandonment 70.22% (50 studies, 2006–2025) | Ecommerce | [Baymard Institute](https://baymard.com/blog/cart-abandonment-rate) |
 | EU Entry/Exit System fully operational since 10 April 2026; ETIAS not in operation, no start date | Travel | [European Commission](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en) |
+| Travelers preferring SMS, WhatsApp or email 58%; OTA or chain apps 13% (eviivo, 430 travelers, Aug–Sep 2025) | Hotels | [eviivo](https://eviivo.com/blog/eviivo-survey-communication-preferences/) |
+| 65% of US hotels report staffing shortages; front desk 26%, second after housekeeping (AHLA, 282 hoteliers, Dec 2024–Jan 2025) | Hotels | [Hospitality Net](https://www.hospitalitynet.org/news/4125946.html) |
+| Booking.com commission 10%–25%, average around 15%, by property type and location | Hotels | [Wise](https://wise.com/us/blog/booking-com-host-fees), dated 29 June 2026 |
+| PCI DSS 4.2.2 prohibits unprotected card numbers over end-user messaging, including chat | Hotels, insurance, retail | [PCI SSC](https://www.pcisecuritystandards.org/faq/articles/Frequently_Asked_Question/can-unencrypted-pans-be-sent-over-e-mail-instant-messaging-sms-or-chat/) |
+| Cox Automotive 2025 Car Buyer Journey: 7% bought entirely online, 53% all steps in person, 63% want a mix, 19% used AI (25% of new buyers) | Car dealerships | [Cox Automotive](https://www.coxautoinc.com/insights/cox-automotive-car-buyer-journey-study-finds-efficiency-digital-tools-and-ai-drive-record-satisfaction/), released 13 January 2026; a 2026 study is due around January 2027 |
+| FTC Used Car Rule: Buyers Guide shows “as is” or warranty | Car dealerships | [FTC](https://www.ftc.gov/business-guidance/resources/dealers-guide-used-car-rule) |
+| Fifth Circuit vacated the FTC CARS Rule on 27 January 2025; UDAP laws still apply | Car dealerships | [Holland & Knight](https://hklaw.com/en/insights/publications/2025/02/fifth-circuit-strikes-down-ftcs-auto-retail-scam-rule) |
+| Licence needed to sell, solicit or negotiate insurance (NAIC Producer Licensing Model Act) | Insurance | [NAIC](https://content.naic.org/sites/default/files/model-law-218.pdf) |
+| NAIC adopted its AI model bulletin for insurers on 4 December 2023 | Insurance | [NAIC](https://content.naic.org/article/naic-members-approve-model-bulletin-use-ai-insurers) |
+| IRDAI 2024-25: mis-selling a significant concern; unfair business practice grievances 26,667, 22.14% of life insurer grievances; penetration 3.7% vs world 7.3% | Insurance | [Outlook Business](https://www.outlookbusiness.com/amp/story/news/mis-selling-in-insurance-sector-significant-concern-irdai) |
+| 81 million US fitness facility members in 2025, up 5.2% (HFA) | Gyms | [HFA](https://www.healthandfitness.org/81-million-americans-were-members-of-a-fitness-facility-in-2025-new-hfa-report-finds/), released 9 April 2026; the 2026 figure is due around April 2027 |
+| HFA 2026 Global Retention Report: cancellations peak in month 2 and after the first anniversary; 21.9 vs 11.4 months by visit frequency | Gyms | [Athletech News](https://athletechnews.com/gyms-face-2-high-risk-windows-for-cancellations-hfa-retention-data/) |
+| Supplements can’t be sold with WhatsApp commerce features | Gyms, retail | [WhatsApp Help Center](https://faq.whatsapp.com/933578044281252) |
+| FTC click-to-cancel rule vacated 8 July 2025; state laws remain (California, New York, Vermont); California AB 2863 in effect 1 July 2025, cancellation through the same channel | Gyms | [DLA Piper](https://www.dlapiper.com/en-us/insights/publications/2025/07/ftcs-click-to-cancel-rule-voided), [Barnes & Thornburg](https://btlaw.com/en/insights/alerts/2025/california-expands-automatic-renewal-law-new-requirements-now-in-effect) |
+| E-commerce 17.9% of US retail sales, Q3 2026 (preliminary, released 19 November 2026) | Retail | [US Census Bureau](https://www.census.gov/retail/ecommerce.html); Q4 2026 is due in February 2027 |
 | India’s CCPA bars coaching centres’ false claims about results, rankings, selection and jobs (13 November 2024) | Education | [PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2073013) |
 | iFood commission 12% (Plano Básico) and 23% (Plano Entrega), plus fees | Delivery | [Saipos](https://saipos.com/integracoes/ifood/planos-ifood), dated June 2025; 2026 articles agree on the percentages, not on the fees |
 | WhatsApp 26% of bar and restaurant delivery revenue, marketplaces 54% (Abrasel) | Delivery | [Mobile Time](https://www.mobiletime.com.br/noticias/14/03/2025/whatsapp-bar-restaurante/) |
@@ -112,6 +164,18 @@ These change often. Recheck them, then update the post’s `updated` date.
 | 77% of legal professionals use AI often (OAB SP, March 2026); about 1.5 million lawyers | Lawyers | [OAB SP](https://www.oabsp.org.br/jornaldaadvocacia/2026/03/26/tres-em-cada-quatro-advogados-usam-inteligencia-artificial-no-trabalho), [OAB](https://www.oab.org.br/institucionalconselhofederal/quadroAdvogados) |
 | 62% of shoppers gave up a WhatsApp purchase (Opinion Box, July 2026) | Fashion | [ABC da Comunicação](https://www.abcdacomunicacao.com.br/seis-em-cada-dez-brasileiros-ja-desistiram-de-comprar-pelo-whatsapp-mas-o-canal-segue-sendo-o-de-maior-potencial-de-retorno-no-crm-do-varejo/) |
 | Over 550,000 accounting professionals and 107,000 firms (CFC, November 2026) | Accounting | [CFC](https://cfc.org.br/noticias/contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-com-salarios-de-ate-r-935-mil-em-2027/) |
+| 9,287,196 international tourists in 2025, a record, up 37.1% (MTur) | Hotel (pt) | [Agência Gov](https://agenciagov.ebc.com.br/noticias/202601/brasil-bate-recorde-historico-e-fecha-o-ano-com-9-2-milhoes-de-turistas-internacionais), 6 January 2026 |
+| Digital FNRH mandatory for lodging since 2026 (rollout from November 2025); about 20% of Cadastur establishments had adopted it in April 2026 | Hotel (pt) | [Serpro](https://www.serpro.gov.br/menu/noticias/noticias-2026/ficha-digital-de-hospedes-e-obrigatoria-mas-adesao-ainda-alcanca-cerca-de-20-do-setor), 24 April 2026 |
+| 18.5 million used vehicles sold in 2025, up 17.3% (Fenauto) | Concessionária | [AutoData](https://www.autodata.com.br/noticias/2026/01/08/mercado-de-veiculos-usados-bate-novo-recorde/98356/) |
+| 2,549,462 new cars and light commercials in 2025, up 2.58% (Fenabrave) | Concessionária | [Agência Brasil](https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/venda-de-automoveis-e-comerciais-leves-cresce-258-em-2025) |
+| CDC art. 30 and 35 (offer binds the seller), art. 26 (90 days for defects in durable goods), art. 49 (7-day withdrawal) | Concessionária, varejo | [Planalto](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) |
+| Lei 4.594/1964 art. 2: broker profession needs prior technical qualification and registration; only ACTIVE Susep registrations may operate | Corretora de seguros | [Planalto](https://www.planalto.gov.br/ccivil_03/leis/l4594.htm), [gov.br](https://www.gov.br/pt-br/servicos/consultar-corretores-susep) |
+| Resolução CNSP 382/2020 (in force 1 July 2020): adequate treatment of clients, clear and timely contract information. Art. 4 §1 IV (disclosing the broker’s pay) was suspended in court, so the post doesn’t cite it | Corretora de seguros | [Demarest](https://www.demarest.com.br/resolucao-cnsp-no-382-20-principios-e-obrigacoes-a-serem-observados-pelas-seguradoras-e-intermediarios-no-relacionamento-com-o-cliente/) |
+| LGPD art. 5 II: health data is sensitive personal data | Corretora de seguros, academia, hotel | [Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) |
+| Brazil 2nd in the world in gyms: 22,581 active companies in 2015, just over 60,000 in 2025, possibly 70,000 by 2027 (Panorama Setorial Fitness Brasil) | Academia | [Jornal da USP](https://jornal.usp.br/?p=994758), 10 April 2026 |
+| Lei 9.696/1998 art. 3: planning and programming physical activity is the physical education professional’s job | Academia | [Planalto](https://www.planalto.gov.br/ccivil_03/leis/l9696.htm) |
+| Procon-MPMG fined a gym chain R$ 7,076.98 (March 2026); a 30% cancellation fine was ruled abusive, up to 20% reasonable | Academia | [MPMG](https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/procon-mpmg-multarede-de-academiasbluefitporcobrarvalores-abusivos-em-rescisoes-de-contrato.shtml) |
+| Food retail revenue R$ 1.14 trillion in 2025, 9.02% of GDP, 439,728 stores (Ranking ABRAS 2026) | Varejo | [Central do Varejo](https://centraldovarejo.com.br/varejo-alimentar-brasileiro-faturou-r-114-trilhao-em-2025-aponta-ranking-abras-2026/?amp=1) |
 | Tax reform: 2026 test year (CBS 0.9%, IBS 0.1%, not collected); CBS collected from 2027, IBS from 2029 | Accounting | [Agência Senado](https://www12.senado.leg.br/noticias/materias/2026/01/02/ano-de-2026-marca-implementacao-da-reforma-tributaria), [LC 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) |
 
 The posts describe Wapzora as connecting through Linked devices. Keep it that way: Wapzora isn’t part of Meta’s WhatsApp Business Platform, so don’t describe it as an official API or Meta partner.

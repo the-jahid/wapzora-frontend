@@ -25,7 +25,7 @@ export const chatbotWhatsappParaImobiliaria: Post = {
     { name: "Mercado imobiliário", sameAs: "https://pt.wikipedia.org/wiki/Mercado_imobili%C3%A1rio" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   answer:
     "Um chatbot de WhatsApp para imobiliária responde o lead na hora sobre preço, bairro, metragem, condomínio e condições de cada imóvel, entende o que a pessoa procura (compra ou aluguel, região, faixa de preço) e registra o pedido de visita para o corretor confirmar. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe a planilha de imóveis, conecta o número da imobiliária e começa em cerca de um minuto.",
   takeaways: [
@@ -331,7 +331,7 @@ export const chatbotWhatsappParaImobiliaria: Post = {
     },
     {
       type: "p",
-      text: "Quem trabalha com contratos e documentação também pode se interessar pelo [guia de chatbot para advogados](/blog/chatbot-whatsapp-para-advogados), que trata de sigilo e LGPD no atendimento.",
+      text: "Quem trabalha com contratos e documentação também pode se interessar pelo [guia de chatbot para advogados](/blog/chatbot-whatsapp-para-advogados), que trata de sigilo e LGPD no atendimento. E quem vende veículos usa a mesma lógica de qualificação: veja o [guia de chatbot para concessionária](/blog/chatbot-whatsapp-para-concessionaria).",
     },
   ],
   faqs: [

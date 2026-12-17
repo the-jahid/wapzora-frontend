@@ -1,16 +1,26 @@
+import { chatbotWhatsappParaAcademia } from "./chatbot-whatsapp-para-academia";
 import { chatbotWhatsappParaAdvogados } from "./chatbot-whatsapp-para-advogados";
+import { chatbotWhatsappParaConcessionaria } from "./chatbot-whatsapp-para-concessionaria";
 import { chatbotWhatsappParaContabilidade } from "./chatbot-whatsapp-para-contabilidade";
+import { chatbotWhatsappParaCorretoraDeSeguros } from "./chatbot-whatsapp-para-corretora-de-seguros";
 import { chatbotWhatsappParaDelivery } from "./chatbot-whatsapp-para-delivery";
+import { chatbotWhatsappParaHotel } from "./chatbot-whatsapp-para-hotel";
 import { chatbotWhatsappParaImobiliaria } from "./chatbot-whatsapp-para-imobiliaria";
 import { chatbotWhatsappParaLojaDeRoupas } from "./chatbot-whatsapp-para-loja-de-roupas";
+import { chatbotWhatsappParaVarejo } from "./chatbot-whatsapp-para-varejo";
 import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
 import { whatsappChatbotForEcommerce } from "./whatsapp-chatbot-for-ecommerce";
+import { whatsappChatbotForCarDealerships } from "./whatsapp-chatbot-for-car-dealerships";
 import { whatsappChatbotForEducation } from "./whatsapp-chatbot-for-education";
+import { whatsappChatbotForGyms } from "./whatsapp-chatbot-for-gyms";
+import { whatsappChatbotForHotels } from "./whatsapp-chatbot-for-hotels";
+import { whatsappChatbotForInsuranceAgents } from "./whatsapp-chatbot-for-insurance-agents";
 import { whatsappChatbotForRealEstate } from "./whatsapp-chatbot-for-real-estate";
 import { whatsappChatbotForRestaurants } from "./whatsapp-chatbot-for-restaurants";
+import { whatsappChatbotForRetailStores } from "./whatsapp-chatbot-for-retail-stores";
 import { whatsappChatbotForTravelAgency } from "./whatsapp-chatbot-for-travel-agency";
 import { whatsappFollowUpMessages } from "./whatsapp-follow-up-messages";
 import { labelsFor, postLang } from "./locale";
@@ -32,6 +42,11 @@ export const posts: Post[] = [
   whatsappChatbotForEcommerce,
   whatsappChatbotForTravelAgency,
   whatsappChatbotForEducation,
+  whatsappChatbotForHotels,
+  whatsappChatbotForRetailStores,
+  whatsappChatbotForCarDealerships,
+  whatsappChatbotForInsuranceAgents,
+  whatsappChatbotForGyms,
   // Brazilian playbooks, in Portuguese: each targets "chatbot para <setor>",
   // the way Brazilians search. /blog lists them in their own section.
   chatbotWhatsappParaDelivery,
@@ -39,6 +54,11 @@ export const posts: Post[] = [
   chatbotWhatsappParaImobiliaria,
   chatbotWhatsappParaLojaDeRoupas,
   chatbotWhatsappParaContabilidade,
+  chatbotWhatsappParaHotel,
+  chatbotWhatsappParaVarejo,
+  chatbotWhatsappParaConcessionaria,
+  chatbotWhatsappParaCorretoraDeSeguros,
+  chatbotWhatsappParaAcademia,
 ];
 
 /** The posts written in one language, in list order. */
@@ -48,7 +68,7 @@ export function postsIn(lang: Lang): Post[] {
 
 export const blogTitle = "WhatsApp Guides for Small Businesses";
 export const blogDescription =
-  "Guides to WhatsApp auto replies, chatbots, orders and follow-ups, plus playbooks for restaurants, real estate, ecommerce, travel and education.";
+  "Guides to WhatsApp auto replies, chatbots, orders and follow-ups, plus playbooks for restaurants, hotels, retail, real estate, car dealers, insurance and gyms.";
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((post) => post.slug === slug);
