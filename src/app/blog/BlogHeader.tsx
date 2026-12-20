@@ -8,7 +8,7 @@ import styles from "./blog.module.css";
 
 // The links lead to the English landing page, which the site translator shows
 // in the visitor's language; only the labels here follow the post.
-const labels: Record<Lang, { nav: string; features: string; useCases: string; faq: string; logIn: string; start: string }> = {
+const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; useCases: string; faq: string; logIn: string; start: string }> = {
   en: {
     nav: "Main",
     features: "Features",
@@ -36,7 +36,7 @@ const labels: Record<Lang, { nav: string; features: string; useCases: string; fa
 };
 
 export function BlogHeader({ onIndex = false, lang = "en" }: { onIndex?: boolean; lang?: Lang }) {
-  const text = labels[lang];
+  const text = labels[lang === "en-IN" ? "en" : lang];
   return (
     <header className={styles.header}>
       <Link href="/" className={`${landing.brand} notranslate`}>

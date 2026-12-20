@@ -52,7 +52,7 @@ const labels = {
     createAgent: "Crear un agente",
     support: "Soporte por WhatsApp",
   },
-} satisfies Record<Lang, Record<string, string>>;
+} satisfies Record<Exclude<Lang, "en-IN">, Record<string, string>>;
 
 // On the landing page, section links stay on the page; elsewhere, such as on
 // the blog, they lead back to the landing page.
@@ -62,7 +62,7 @@ function SectionLink({ id, onLanding, children }: { id: string; onLanding: boole
 
 /** The marketing footer, shared by the landing page and the blog. */
 export function SiteFooter({ onLanding = false, lang = "en" }: { onLanding?: boolean; lang?: Lang }) {
-  const text = labels[lang];
+  const text = labels[lang === "en-IN" ? "en" : lang];
   return (
     <footer className={styles.footer}>
       <div>

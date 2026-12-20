@@ -155,9 +155,10 @@ export default async function PostPage({ params }: Props) {
   const text = labelsFor(lang);
   const sections = post.body.filter((block): block is Extract<Block, { type: "h2" }> => block.type === "h2");
   const related = post.related.map(getPost).filter((item): item is Post => item !== undefined);
-  // A post in another language marks its whole page with that language and
-  // translate="no": the site translator only turns English into the visitor's
-  // language, so it skips these pages (see AutoTranslate).
+  // A post in another language, or written in English for India, marks its whole
+  // page with that language and translate="no": the site translator only turns
+  // English into the visitor's language (Hindi for most visitors from India), so it
+  // skips these pages (see AutoTranslate).
   const ownLanguage = lang === "en" ? {} : { lang: text.htmlLang, translate: "no" as const };
 
   return (

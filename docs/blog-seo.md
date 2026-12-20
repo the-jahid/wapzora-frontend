@@ -154,6 +154,38 @@ Every Mexican post describes Wapzora in the same words: “un creador de chatbot
 
 Spanish pages are marked like the Portuguese ones, with `lang: "es-MX"`. `/blog` lists them in `#es-mx`, and both llms files introduce them with `spanishGuides` from `src/content/blog/locale.ts`. They also carry hreflang links to the English and Portuguese post for the same industry: the groups are in `countryVersions` in `src/content/blog/index.ts`. The other English and Portuguese pairs (hotels, retail, car dealerships, insurance, gyms) aren’t linked yet; adding a group there links them.
 
+## Guides for India, in English
+
+Research date: 20 December 2026. Five posts for India, written in English with Indian prices, laws and Hinglish samples. Google’s Indian autocomplete and SEOData’s India volumes show that Indian searches are mostly for message samples and prices, not “chatbot for [industry]”.
+
+| Indian search | Monthly searches |
+| --- | --- |
+| whatsapp api pricing | 4,400 |
+| whatsapp business api price | 1,900 |
+| saree business | 1,600 |
+| payment reminder message | 1,000 |
+| whatsapp api free | 1,000 |
+| whatsapp message for tuition classes | 720 |
+| fees reminder message | 480 |
+| whatsapp greeting message | 480 |
+| greeting message for customers | 320 |
+| whatsapp api pricing in india | 260 |
+| welcome message for customers | 260 |
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/whatsapp-message-for-tuition-classes](../src/content/blog/whatsapp-message-for-tuition-classes.ts) | whatsapp message for tuition classes | fees reminder message, message for starting tuition classes, whatsapp automation for coaching institutes |
+| [/blog/whatsapp-api-pricing-india](../src/content/blog/whatsapp-api-pricing-india.ts) | whatsapp api pricing in india | is whatsapp api free, whatsapp chatbot price in india, cheapest whatsapp api india |
+| [/blog/payment-reminder-message](../src/content/blog/payment-reminder-message.ts) | payment reminder message | reminder message for payment, msme 45 days payment rule |
+| [/blog/greeting-message-for-customers](../src/content/blog/greeting-message-for-customers.ts) | greeting message for customers | welcome message for customers, new shop opening message to customers |
+| [/blog/how-to-sell-sarees-on-whatsapp](../src/content/blog/how-to-sell-sarees-on-whatsapp.ts) | how to sell sarees on whatsapp | saree business from home, how to sell clothes on whatsapp |
+
+They don’t repeat the English posts: the tuition post owns message samples and links to the education chatbot guide, the greeting post owns samples and links to the auto reply guide for settings, and the payment post covers only reminders. Clinics had Indian demand but were left out for the same reason as before.
+
+These posts set `lang: "en-IN"`. Dates, `og:locale` and structured data follow it, and `/blog` lists them in `#india`. They’re wrapped in `translate="no"` like the other language pages, because `AutoTranslate` would otherwise show visitors from India a Hindi version of an English page. They have no hreflang links: none is a country version of another post.
+
+The numbers in titles (30, 25 and 40 samples) must match the numbered templates in the post.
+
 ## How the posts are built for search and AI answers
 
 - Every post opens with a short answer, key takeaways and a table of contents, then uses question-style headings, tables and numbered steps.
@@ -235,12 +267,21 @@ These change often. Recheck them, then update the post’s `updated` date.
 | 59% of fashion brands sell on WhatsApp (NubeCommerce 2026); fashion is 28% of returns (AMVO 2026); 62% of entrepreneurs selling online close sales on WhatsApp (ASEM 2026) | Ropa | [Tiendanube](https://site.tiendanube.com/hubfs/%5BMX%5D%20Descargables%20Evoluci%C3%B3n/NubeCommerce_Mexico_2026.pdf), [AMVO](https://images.produ.com/wp-content/uploads/2026/03/12132700/AMVO_Estudio-de-Venta-Online-2026-Prensa-1_compressed.pdf), [El Economista](https://www.eleconomista.com.mx/el-empresario/whatsapp-asem-lanzan-capacitaciones-apoyar-emprendedores-atencion-cliente-20261210-848218.html) |
 | LFPC art. 92 (defects: replacement or refund), 51 and 56 (five business days to withdraw from sales made away from the shop) | Ropa | [mLey](https://mley.mx/LFPC/articulo/92/) |
 | Meta charges service messages on the Platform after 1,000 free a month; the free app doesn’t pay | All Mexican posts | [El Economista](https://www.eleconomista.com.mx/el-empresario/whatsapp-business-cobrara-responder-clientes-negocios-aplica-20260904-831820.html), 4 September 2026 |
+| Meta’s India rates: ₹0.8631 marketing, ₹0.115 utility, authentication and service, 1,000 free service messages a month. Same on the 1 January 2027 INR card | API pricing (India) | [Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Rates can change on the first day of a quarter: recheck before 1 April 2027 |
+| Eligible Indian customers must be on INR billing by 31 December 2026, or Meta stops delivering their messages | API pricing (India) | Same Meta page. After 1 January 2027, rewrite that section in the past tense |
+| AiSensy free plan, then ₹1,500; ₹1.09 and ₹0.145 per message. Wati from ₹2,699 billed quarterly | API pricing (India) | [AiSensy](https://aisensy.com/pricing), [eChai](https://echai.ventures/explore/compare/aisensy-vs-wati), read 10 November 2026 |
+| Business AI in the WhatsApp Business app launched in India in May 2026 for eligible businesses; 91% of online adults chat with a business weekly (Kantar 2025) | API pricing, greeting | [Meta](https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/) |
+| MSMED Act sections 15 and 16: 15 days without agreement, 45 at most, compound interest at three times the Bank Rate. The 2026 amendment didn’t change them | Payment reminders | [SCC Online](https://www.scconline.com/blog/post/2022/12/14/when-is-the-interest-rate-payable-under-section-16-of-the-msmed-act-2006-applicable/) |
+| RBI Bank Rate 6.25% since December 2026, so 18.75% interest and ₹4,761 on ₹1 lakh over three months | Payment reminders | [TaxGuru](https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html). Recheck after each RBI policy meeting |
+| Section 43B(h) is section 37(2)(g) of the Income-tax Act, 2025. Traders generally don’t get delayed-payment protection | Payment reminders | [TaxGuru](https://taxguru.in/income-tax/finance-ministry-clarifies-section-43bh-45-day-msme-payment-rule.html) |
+| Coaching guidelines: no guaranteed ranks, no students below 16, pro rata refund within 10 days; written consent for testimonials after the result | Tuition | [Business Today](https://www.businesstoday.in/india/story/education-ministry-issues-new-rules-for-coaching-centres-orders-no-enrolment-of-students-below-16-414059-2024-01-19), [PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2073013) |
+| Sarees 5% GST; registration from ₹40 lakh (₹20 lakh in some states), compulsory for interstate sales of goods | Sarees | [CBIC](https://cbic-gst.gov.in/gst-rates-faq.html), [Taxmann](https://www.taxmann.com/post/blog/gst-registration-limit) |
 
 The posts describe Wapzora as connecting through Linked devices. Keep it that way: Wapzora isn’t part of Meta’s WhatsApp Business Platform, so don’t describe it as an official API or Meta partner.
 
 ## Adding a post
 
-1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese or Mexican Spanish, set `lang` to `"pt-BR"` or `"es-MX"` and give it a slug in that language. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
+1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese or Mexican Spanish, set `lang` to `"pt-BR"` or `"es-MX"` and give it a slug in that language. For an English post written for India, set `lang: "en-IN"`. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
 2. Keep `seoTitle` to 50 characters or fewer, so the title with “ | Wapzora” fits in 60, and keep `description` between 120 and 160 characters.
 3. Give every `h2` block a unique `id`. Internal links start with `/`.
 4. Run `npm run build`. The new post, its share image, the sitemap and both llms files are generated.
@@ -250,4 +291,4 @@ The posts describe Wapzora as connecting through Linked devices. Keep it that wa
 1. In [Google Search Console](https://search.google.com/search-console/) and [Bing Webmaster Tools](https://www.bing.com/webmasters/), resubmit `/sitemap.xml` and request indexing for `/blog` and each post.
 2. Check one post in the [Rich Results Test](https://search.google.com/test/rich-results) and the [Schema Markup Validator](https://validator.schema.org/).
 3. After four weeks, compare impressions and positions for each primary keyword. Add the questions people search to the post’s FAQ.
-4. For the Portuguese and Spanish guides, filter Search Console’s Performance report by Country (Brazil or Mexico), and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.
+4. For the Portuguese and Spanish guides, filter Search Console’s Performance report by Country (Brazil or Mexico, and India for its English guides), and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.

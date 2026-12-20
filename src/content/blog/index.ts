@@ -14,8 +14,12 @@ import { chatbotWhatsappParaRestaurantes } from "./chatbot-whatsapp-para-restaur
 import { chatbotWhatsappParaVarejo } from "./chatbot-whatsapp-para-varejo";
 import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
 import { comoVenderRopaPorWhatsapp } from "./como-vender-ropa-por-whatsapp";
+import { greetingMessageForCustomers } from "./greeting-message-for-customers";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
+import { howToSellSareesOnWhatsapp } from "./how-to-sell-sarees-on-whatsapp";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
+import { paymentReminderMessage } from "./payment-reminder-message";
+import { whatsappApiPricingIndia } from "./whatsapp-api-pricing-india";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
 import { whatsappChatbotForEcommerce } from "./whatsapp-chatbot-for-ecommerce";
 import { whatsappChatbotForCarDealerships } from "./whatsapp-chatbot-for-car-dealerships";
@@ -28,6 +32,7 @@ import { whatsappChatbotForRestaurants } from "./whatsapp-chatbot-for-restaurant
 import { whatsappChatbotForRetailStores } from "./whatsapp-chatbot-for-retail-stores";
 import { whatsappChatbotForTravelAgency } from "./whatsapp-chatbot-for-travel-agency";
 import { whatsappFollowUpMessages } from "./whatsapp-follow-up-messages";
+import { whatsappMessageForTuitionClasses } from "./whatsapp-message-for-tuition-classes";
 import { labelsFor, postLang } from "./locale";
 import type { Block, Lang, Post } from "./types";
 
@@ -52,6 +57,13 @@ export const posts: Post[] = [
   whatsappChatbotForCarDealerships,
   whatsappChatbotForInsuranceAgents,
   whatsappChatbotForGyms,
+  // Guides for India, in English, with Indian prices, laws and samples: each
+  // targets a phrase people search in India. /blog lists them in their own section.
+  whatsappMessageForTuitionClasses,
+  whatsappApiPricingIndia,
+  paymentReminderMessage,
+  greetingMessageForCustomers,
+  howToSellSareesOnWhatsapp,
   // Brazilian playbooks, in Portuguese: each targets "chatbot para <setor>",
   // the way Brazilians search. /blog lists them in their own section.
   chatbotWhatsappParaDelivery,

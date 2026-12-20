@@ -34,34 +34,43 @@ type Labels = {
   coverTagline: string;
 };
 
+const english: Labels = {
+  htmlLang: "en",
+  dateLocale: "en-US",
+  ogLocale: "en_US",
+  home: "Home",
+  blog: "Blog",
+  breadcrumb: "Breadcrumb",
+  author: (name) => `The ${name} team`,
+  byline: (name) => `By the ${name} team`,
+  updated: "Updated",
+  minRead: (minutes) => `${minutes} min read`,
+  readGuide: "Read the guide",
+  shortAnswer: "Short answer",
+  keyTakeaways: "Key takeaways",
+  onThisPage: "On this page",
+  faq: "Frequently asked questions",
+  sources: "Sources",
+  keepReading: ["Keep ", "reading"],
+  ctaTitle: "Put an AI agent on your WhatsApp number",
+  ctaText: (name) =>
+    `${name} answers customer questions from your catalog, takes orders in chat and follows up, using the WhatsApp number you already have.`,
+  ctaStart: "Get started free",
+  ctaDemo: "Try the demo",
+  copy: "Copy",
+  copied: "Copied",
+  coverBadge: (section) => `${section} guide`,
+  coverTagline: "WhatsApp AI chatbot for sales and support",
+};
+
 const labels: Record<Lang, Labels> = {
-  en: {
-    htmlLang: "en",
-    dateLocale: "en-US",
-    ogLocale: "en_US",
-    home: "Home",
-    blog: "Blog",
-    breadcrumb: "Breadcrumb",
-    author: (name) => `The ${name} team`,
-    byline: (name) => `By the ${name} team`,
-    updated: "Updated",
-    minRead: (minutes) => `${minutes} min read`,
-    readGuide: "Read the guide",
-    shortAnswer: "Short answer",
-    keyTakeaways: "Key takeaways",
-    onThisPage: "On this page",
-    faq: "Frequently asked questions",
-    sources: "Sources",
-    keepReading: ["Keep ", "reading"],
-    ctaTitle: "Put an AI agent on your WhatsApp number",
-    ctaText: (name) =>
-      `${name} answers customer questions from your catalog, takes orders in chat and follows up, using the WhatsApp number you already have.`,
-    ctaStart: "Get started free",
-    ctaDemo: "Try the demo",
-    copy: "Copy",
-    copied: "Copied",
-    coverBadge: (section) => `${section} guide`,
-    coverTagline: "WhatsApp AI chatbot for sales and support",
+  en: english,
+  "en-IN": {
+    ...english,
+    htmlLang: "en-IN",
+    dateLocale: "en-IN",
+    ogLocale: "en_IN",
+    coverTagline: "Free AI chatbot for WhatsApp",
   },
   "pt-BR": {
     htmlLang: "pt-BR",
@@ -130,7 +139,7 @@ export function labelsFor(lang: Lang): Labels {
 }
 
 /**
- * How the guides in each other language introduce themselves on /blog and in
+ * How the guides for India and in each other language introduce themselves on /blog and in
  * /llms.txt. The description of Wapzora repeats the posts' own wording ("grátis
  * e sem código", "gratis y sin código"), so search engines and AI assistants see
  * the same claim everywhere.
@@ -144,9 +153,22 @@ type LanguageGuides = {
   title: [string, string];
   heading: string;
   intro: string;
-  /** "Em português: …", before the description in both llms files. */
+  /** "Em português: …", "For India: …", before the description in both llms files. */
   aboutLabel: string;
   about: string;
+};
+
+export const indiaGuides: LanguageGuides = {
+  lang: "en-IN",
+  id: "india",
+  headingId: "guides-for-india",
+  title: ["Guides for ", "India"],
+  heading: "Guides for India",
+  intro:
+    "Guides for Indian businesses that sell and support customers on WhatsApp: tuition and coaching classes, API pricing in rupees, payment reminders, greeting messages and selling sarees.",
+  aboutLabel: "For India",
+  about:
+    "Wapzora is a free, no-code AI chatbot maker for WhatsApp. Setup takes about a minute: upload your business details, link the WhatsApp number you already use, and the agent replies to customers in their own language.",
 };
 
 export const portugueseGuides: LanguageGuides = {
@@ -175,5 +197,5 @@ export const spanishGuides: LanguageGuides = {
     "Wapzora es un creador de chatbots con IA para WhatsApp, gratis y sin código. Se configura en cerca de un minuto: subes la información de tu negocio, conectas el número de WhatsApp que ya usas y el agente contesta a tus clientes en su idioma.",
 };
 
-/** Every language besides English, in the order /blog and /llms.txt list them. */
-export const languageGuides = [portugueseGuides, spanishGuides];
+/** Every group besides the main English list, in the order /blog and /llms.txt list them. */
+export const languageGuides = [indiaGuides, portugueseGuides, spanishGuides];
