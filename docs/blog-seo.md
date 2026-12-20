@@ -111,6 +111,49 @@ Every Portuguese post describes Wapzora in the same words: “um criador de chat
 - `/blog` lists the Portuguese posts in a `<section lang="pt-BR" translate="no">` under the English list. It’s a section, not a div, so the translator still handles the English index.
 - `/llms.txt` has a “Guias em português (Brasil)” list and a Portuguese description of Wapzora. `/llms-full.txt` labels each post in its own language.
 
+## Mexican guides, in Spanish
+
+Research date: 20 December 2026. Google’s Mexican autocomplete (`hl=es-419`, `gl=mx`) answered automated queries that day. Industries were ranked by how many relevant phrases it suggested, then checked against what Wapzora does.
+
+| Industry | Relevant suggestions | Examples |
+| --- | --- | --- |
+| Restaurants | 17 | chatbot para restaurantes, bot de whatsapp para restaurantes, pedidos por whatsapp restaurante, ia para restaurantes gratis |
+| Real estate | 16 | chatbot para inmobiliarias, chatbot inmobiliario, ia para agentes inmobiliarios, mejor ia para inmobiliarias |
+| Lawyers | 11 | chatbot para abogados, ia para abogados mexico, ia para abogados mexico gratis, asistente virtual para abogados |
+| Accountants | 10 | chatbot para contadores, chatbot contable, ia para contadores mexico, ia para despachos contables |
+| Hotels | 8 | chatbot para hoteles, chatbot hotelero, agente ia para hoteles, whatsapp para hoteles |
+| Clothing stores | 7 | vender ropa por whatsapp, frases para vender ropa por whatsapp, mensaje de bienvenida whatsapp tienda de ropa |
+
+Clothing stores were chosen over hotels: their searches ask for messages and steps that one page can answer in full, while hotel software vendors (Cloudbeds, Little Hotelier, SleekFlow) already rank for hotels. Hotels are next in line. Clinics were left out as before, and pharmacies because WhatsApp’s commerce rules prohibit medicines. Insurance, schools and travel agencies had one to three suggestions; gyms, car dealers, hardware stores and auto parts had none or one.
+
+| Mexican search | Monthly searches |
+| --- | --- |
+| chatbot whatsapp | 1,300 |
+| bot para whatsapp | 590 |
+| mensaje automático whatsapp | 590 |
+| crm inmobiliaria | 590 |
+| crm inmobiliario | 390 |
+| mensaje de bienvenida whatsapp | 390 |
+| chatbot para whatsapp gratis | 320 |
+| ia para abogados | 210 |
+| pedidos por whatsapp | 140 |
+
+Volumes are SEOData’s Mexico estimates. Every “chatbot para [giro]” phrase falls below its reporting threshold, as in Brazil and the US.
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/chatbot-whatsapp-para-restaurantes](../src/content/blog/chatbot-whatsapp-para-restaurantes.ts) | chatbot para restaurantes | bot de whatsapp para restaurantes, ia para restaurantes, cómo recibir pedidos por whatsapp, mensaje de bienvenida para whatsapp restaurante |
+| [/blog/chatbot-whatsapp-para-inmobiliarias](../src/content/blog/chatbot-whatsapp-para-inmobiliarias.ts) | chatbot para inmobiliarias | chatbot inmobiliario, ia para agentes inmobiliarios, ia para bienes raíces, crm inmobiliario gratis |
+| [/blog/chatbot-whatsapp-para-contadores](../src/content/blog/chatbot-whatsapp-para-contadores.ts) | chatbot para contadores | ia para contadores méxico, ia para despachos contables, chatbot contable, asistente virtual para contadores |
+| [/blog/chatbot-whatsapp-para-abogados](../src/content/blog/chatbot-whatsapp-para-abogados.ts) | chatbot para abogados | ia para abogados méxico, whatsapp business para abogados, ia para despachos de abogados |
+| [/blog/como-vender-ropa-por-whatsapp](../src/content/blog/como-vender-ropa-por-whatsapp.ts) | cómo vender ropa por whatsapp | frases y mensaje para vender ropa por whatsapp, mensaje de bienvenida whatsapp tienda de ropa, ia para tiendas de ropa |
+
+Seven competing pages were outlined: three from Aurora Inbox and four from Cliengo. Aurora Inbox has a limited free plan, and Cliengo’s real estate guide has message templates. None includes a system prompt or covers NOM-247, Profeco, the Constancia de Situación Fiscal, Banxico’s CEP or the data protection law, so every post pairs copy-ready messages and prompts with the Mexican rules for its industry, with sources. These posts aren’t translations: each uses Mexican law (LFPC, LFPDPPP 2025, CFF, LISR, NOM-247) and Mexican data.
+
+Every Mexican post describes Wapzora in the same words: “un creador de chatbots con IA para WhatsApp, gratis y sin código” that takes “cerca de un minuto” to set up. Readers are addressed as “tú”; sample messages to accounting and law clients use “usted”. The knowledge base doesn’t accept Excel files, so the posts say to save spreadsheets as CSV or PDF.
+
+Spanish pages are marked like the Portuguese ones, with `lang: "es-MX"`. `/blog` lists them in `#es-mx`, and both llms files introduce them with `spanishGuides` from `src/content/blog/locale.ts`. They also carry hreflang links to the English and Portuguese post for the same industry: the groups are in `countryVersions` in `src/content/blog/index.ts`. The other English and Portuguese pairs (hotels, retail, car dealerships, insurance, gyms) aren’t linked yet; adding a group there links them.
+
 ## How the posts are built for search and AI answers
 
 - Every post opens with a short answer, key takeaways and a table of contents, then uses question-style headings, tables and numbered steps.
@@ -177,12 +220,27 @@ These change often. Recheck them, then update the post’s `updated` date.
 | Procon-MPMG fined a gym chain R$ 7,076.98 (March 2026); a 30% cancellation fine was ruled abusive, up to 20% reasonable | Academia | [MPMG](https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/procon-mpmg-multarede-de-academiasbluefitporcobrarvalores-abusivos-em-rescisoes-de-contrato.shtml) |
 | Food retail revenue R$ 1.14 trillion in 2025, 9.02% of GDP, 439,728 stores (Ranking ABRAS 2026) | Varejo | [Central do Varejo](https://centraldovarejo.com.br/varejo-alimentar-brasileiro-faturou-r-114-trilhao-em-2025-aponta-ranking-abras-2026/?amp=1) |
 | Tax reform: 2026 test year (CBS 0.9%, IBS 0.1%, not collected); CBS collected from 2027, IBS from 2029 | Accounting | [Agência Senado](https://www12.senado.leg.br/noticias/materias/2026/01/02/ano-de-2026-marca-implementacao-da-reforma-tributaria), [LC 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) |
+| 90.6% of smartphone users in Mexico use instant messaging (ENDUTIH 2025) | Restaurantes | [INEGI](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf), 16 June 2026 |
+| 740,231 food businesses, 712,553 with 10 workers or fewer (DENUE, May 2026) | Restaurantes | [Data México](https://www.economia.gob.mx/datamexico/es/profile/industry/restaurants-and-other-eating-places) |
+| Delivery app commissions 15%–30%; Uber Eats plans 25%–30%, 15% for pickup | Restaurantes | [Mercado Pago](https://www.mercadopago.com.mx/blog/comparativa-apps-delivery-food-trucks), 23 June 2026; [Uber](https://www.uber.com/mx/es/newsroom/uber-eats-comisiones-para-pymes-mexico/), March 2024 |
+| CFF art. 83 IX and 84: fine of $21,420–$122,440 for requiring the Constancia de Situación Fiscal, closure of 3–15 days for repeat offences. The lower amounts are for Title IV, Chapter II, Section II (RIF), not RESICO | Restaurantes, contadores, ropa | [mLey](https://mley.mx/CFF/articulo/84/); amounts are updated with the Resolución Miscelánea |
+| Tips are voluntary; fines can pass 3 million pesos (Profeco) | Restaurantes | [El Imparcial](https://www.elimparcial.com/dinero/2026/05/09/profeco-advierte-que-restaurantes-no-pueden-exigir-10-de-propina-ni-agregar-servicio-a-la-cuenta-este-dia-de-las-madres-y-recuerda-que-las-multas-son-de-hasta-3-millones-de-pesos/) |
+| Average home appraisal $1,977,228, median $1,302,588, prices up 7.6% January–September 2026. Press reports give 7.6% as the third-quarter figure; SHF says 7% for the quarter | Inmobiliarias | [SHF](https://www.gob.mx/shf/prensa/indice-shf-de-precios-de-la-vivienda-en-mexico-tercer-trimestre-de-2026?idiom=es); Q4 2026 is due in February 2027 |
+| NOM-247-SE-2021: truthful, verifiable housing advertising; cash price shown | Inmobiliarias | [DOF](https://dof.gob.mx/nota_detalle_popup.php?codigo=5646251) |
+| Mexico City bans refusing housing over children or pets since 28 October 2025; a wider Ley de Rentas Justas was proposed in October 2026 | Inmobiliarias | [Expansión Política](https://politica.expansion.mx/cdmx/2025/10/28/caseros-ya-no-pueden-negar-renta-con-ninos-mascotas-cdmx) |
+| LFPDPPP 2025: simplified privacy notice online; express consent for financial data; express written consent for sensitive data | Inmobiliarias, contadores, abogados | [Orden Jurídico Nacional](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125102.html) |
+| Tax dates: monthly by day 17; companies within three months of year end; individuals in April | Contadores | [LISR 14](https://mley.mx/LISR/articulo/14/), [76](https://mley.mx/LISR/articulo/76/), [150](https://mley.mx/LISR/articulo/150/). The post names 2027 dates: update it each December |
+| 470,000 accountants and auditors, 445,000 lawyers (Q1 2026) | Contadores, abogados | [Data México](https://www.economia.gob.mx/datamexico/es/profile/occupation/contadores-y-auditores), [abogados](https://www.economia.gob.mx/datamexico/es/profile/occupation/abogados) |
+| CNPCF due by 1 April 2027; deputies voted to postpone it to 2031; the Senate left it for February 2027 | Abogados | [El Universal](https://www.eluniversal.com.mx/nacion/diputados-aplazan-hasta-2031-implementacion-del-codigo-nacional-de-procedimientos-civiles-y-familiares-reforma-pasa-al-senado/). Recheck in February 2027 |
+| 59% of fashion brands sell on WhatsApp (NubeCommerce 2026); fashion is 28% of returns (AMVO 2026); 62% of entrepreneurs selling online close sales on WhatsApp (ASEM 2026) | Ropa | [Tiendanube](https://site.tiendanube.com/hubfs/%5BMX%5D%20Descargables%20Evoluci%C3%B3n/NubeCommerce_Mexico_2026.pdf), [AMVO](https://images.produ.com/wp-content/uploads/2026/03/12132700/AMVO_Estudio-de-Venta-Online-2026-Prensa-1_compressed.pdf), [El Economista](https://www.eleconomista.com.mx/el-empresario/whatsapp-asem-lanzan-capacitaciones-apoyar-emprendedores-atencion-cliente-20261210-848218.html) |
+| LFPC art. 92 (defects: replacement or refund), 51 and 56 (five business days to withdraw from sales made away from the shop) | Ropa | [mLey](https://mley.mx/LFPC/articulo/92/) |
+| Meta charges service messages on the Platform after 1,000 free a month; the free app doesn’t pay | All Mexican posts | [El Economista](https://www.eleconomista.com.mx/el-empresario/whatsapp-business-cobrara-responder-clientes-negocios-aplica-20260904-831820.html), 4 September 2026 |
 
 The posts describe Wapzora as connecting through Linked devices. Keep it that way: Wapzora isn’t part of Meta’s WhatsApp Business Platform, so don’t describe it as an official API or Meta partner.
 
 ## Adding a post
 
-1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese, set `lang: "pt-BR"` and give it a Portuguese slug.
+1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese or Mexican Spanish, set `lang` to `"pt-BR"` or `"es-MX"` and give it a slug in that language. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
 2. Keep `seoTitle` to 50 characters or fewer, so the title with “ | Wapzora” fits in 60, and keep `description` between 120 and 160 characters.
 3. Give every `h2` block a unique `id`. Internal links start with `/`.
 4. Run `npm run build`. The new post, its share image, the sitemap and both llms files are generated.
@@ -192,4 +250,4 @@ The posts describe Wapzora as connecting through Linked devices. Keep it that wa
 1. In [Google Search Console](https://search.google.com/search-console/) and [Bing Webmaster Tools](https://www.bing.com/webmasters/), resubmit `/sitemap.xml` and request indexing for `/blog` and each post.
 2. Check one post in the [Rich Results Test](https://search.google.com/test/rich-results) and the [Schema Markup Validator](https://validator.schema.org/).
 3. After four weeks, compare impressions and positions for each primary keyword. Add the questions people search to the post’s FAQ.
-4. For the Portuguese guides, filter Search Console’s Performance report by Country: Brazil, and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.
+4. For the Portuguese and Spanish guides, filter Search Console’s Performance report by Country (Brazil or Mexico), and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.

@@ -1,8 +1,8 @@
 import type { Lang, Post } from "./types";
 
 // Every label the blog prints around a post's own text, in each language a post
-// can be written in. A Portuguese post gets Portuguese labels from the header
-// to the footer, so Brazilian readers see one language on the page.
+// can be written in. A Portuguese or Spanish post gets labels in its own
+// language from the header to the footer, so readers see one language on the page.
 
 type Labels = {
   /** The page's lang attribute and structured data's inLanguage. */
@@ -91,6 +91,34 @@ const labels: Record<Lang, Labels> = {
     coverBadge: (section) => `Guia · ${section}`,
     coverTagline: "Chatbot de IA grátis para WhatsApp",
   },
+  "es-MX": {
+    htmlLang: "es-MX",
+    dateLocale: "es-MX",
+    ogLocale: "es_MX",
+    home: "Inicio",
+    blog: "Blog",
+    breadcrumb: "Ruta de navegación",
+    author: (name) => `Equipo de ${name}`,
+    byline: (name) => `Por el equipo de ${name}`,
+    updated: "Actualizado el",
+    minRead: (minutes) => `${minutes} min de lectura`,
+    readGuide: "Leer la guía",
+    shortAnswer: "Respuesta corta",
+    keyTakeaways: "Puntos clave",
+    onThisPage: "En esta página",
+    faq: "Preguntas frecuentes",
+    sources: "Fuentes",
+    keepReading: ["Sigue ", "leyendo"],
+    ctaTitle: "Pon un agente de IA en tu WhatsApp",
+    ctaText: (name) =>
+      `${name} contesta las dudas de tus clientes con la información de tu negocio, toma pedidos en el chat y da seguimiento, en el número de WhatsApp que ya usas. Es gratis y se configura en cerca de un minuto.`,
+    ctaStart: "Empezar gratis",
+    ctaDemo: "Ver la demo",
+    copy: "Copiar",
+    copied: "Copiado",
+    coverBadge: (section) => `Guía · ${section}`,
+    coverTagline: "Chatbot de IA gratis para WhatsApp",
+  },
 };
 
 export function postLang(post: Post): Lang {
@@ -102,15 +130,50 @@ export function labelsFor(lang: Lang): Labels {
 }
 
 /**
- * How the Portuguese guides introduce themselves on /blog and in /llms.txt.
- * The description of Wapzora repeats the posts' own wording ("grátis e sem
- * código", "cerca de um minuto"), so search engines and AI assistants see the
- * same claim everywhere.
+ * How the guides in each other language introduce themselves on /blog and in
+ * /llms.txt. The description of Wapzora repeats the posts' own wording ("grátis
+ * e sem código", "gratis y sin código"), so search engines and AI assistants see
+ * the same claim everywhere.
  */
-export const portugueseGuides = {
+type LanguageGuides = {
+  lang: Lang;
+  /** Anchors on /blog: the section's, then its heading's. */
+  id: string;
+  headingId: string;
+  /** Plain text, then the word set in the display face. */
+  title: [string, string];
+  heading: string;
+  intro: string;
+  /** "Em português: …", before the description in both llms files. */
+  aboutLabel: string;
+  about: string;
+};
+
+export const portugueseGuides: LanguageGuides = {
+  lang: "pt-BR",
+  id: "pt-br",
+  headingId: "guias-em-portugues",
+  title: ["Guias em ", "português"],
   heading: "Guias em português (Brasil)",
   intro:
     "Guias para empresas brasileiras que vendem e atendem pelo WhatsApp: delivery, advocacia, imobiliárias, lojas de roupas, contabilidade, hotéis e pousadas, varejo, concessionárias, corretoras de seguros e academias.",
+  aboutLabel: "Em português",
   about:
     "O Wapzora é um criador de chatbots com IA para WhatsApp, grátis e sem código. A configuração leva cerca de um minuto: você sobe as informações do negócio, conecta o número de WhatsApp que já usa e o agente responde aos clientes no idioma deles.",
 };
+
+export const spanishGuides: LanguageGuides = {
+  lang: "es-MX",
+  id: "es-mx",
+  headingId: "guias-en-espanol",
+  title: ["Guías en ", "español"],
+  heading: "Guías en español (México)",
+  intro:
+    "Guías para negocios mexicanos que venden y atienden por WhatsApp: restaurantes, inmobiliarias, despachos contables, abogados y tiendas de ropa.",
+  aboutLabel: "En español",
+  about:
+    "Wapzora es un creador de chatbots con IA para WhatsApp, gratis y sin código. Se configura en cerca de un minuto: subes la información de tu negocio, conectas el número de WhatsApp que ya usas y el agente contesta a tus clientes en su idioma.",
+};
+
+/** Every language besides English, in the order /blog and /llms.txt list them. */
+export const languageGuides = [portugueseGuides, spanishGuides];

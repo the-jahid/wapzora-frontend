@@ -8,6 +8,7 @@ import {
   getPost,
   isoDate,
   labelsFor,
+  languageVersions,
   plainText,
   postLang,
   postPath,
@@ -47,13 +48,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {};
   const text = labelsFor(postLang(post));
   const { page, cover } = postUrls(post);
+  const versions = languageVersions(post).map((version) => [labelsFor(postLang(version)).htmlLang, postUrls(version).page]);
   const title = smart(post.seoTitle);
   const description = plainText(post.description);
   const image = { url: cover, width: 1200, height: 630, alt: plainText(post.title) };
   return {
     title,
     description,
-    alternates: { canonical: page },
+    alternates: { canonical: page, languages: Object.fromEntries(versions) },
     authors: [{ name: text.author(name), url }],
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
     openGraph: {

@@ -1,14 +1,19 @@
+import { chatbotWhatsappParaAbogados } from "./chatbot-whatsapp-para-abogados";
 import { chatbotWhatsappParaAcademia } from "./chatbot-whatsapp-para-academia";
 import { chatbotWhatsappParaAdvogados } from "./chatbot-whatsapp-para-advogados";
 import { chatbotWhatsappParaConcessionaria } from "./chatbot-whatsapp-para-concessionaria";
 import { chatbotWhatsappParaContabilidade } from "./chatbot-whatsapp-para-contabilidade";
+import { chatbotWhatsappParaContadores } from "./chatbot-whatsapp-para-contadores";
 import { chatbotWhatsappParaCorretoraDeSeguros } from "./chatbot-whatsapp-para-corretora-de-seguros";
 import { chatbotWhatsappParaDelivery } from "./chatbot-whatsapp-para-delivery";
 import { chatbotWhatsappParaHotel } from "./chatbot-whatsapp-para-hotel";
 import { chatbotWhatsappParaImobiliaria } from "./chatbot-whatsapp-para-imobiliaria";
+import { chatbotWhatsappParaInmobiliarias } from "./chatbot-whatsapp-para-inmobiliarias";
 import { chatbotWhatsappParaLojaDeRoupas } from "./chatbot-whatsapp-para-loja-de-roupas";
+import { chatbotWhatsappParaRestaurantes } from "./chatbot-whatsapp-para-restaurantes";
 import { chatbotWhatsappParaVarejo } from "./chatbot-whatsapp-para-varejo";
 import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
+import { comoVenderRopaPorWhatsapp } from "./como-vender-ropa-por-whatsapp";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
@@ -27,7 +32,7 @@ import { labelsFor, postLang } from "./locale";
 import type { Block, Lang, Post } from "./types";
 
 export type { Block, Lang, Post } from "./types";
-export { labelsFor, portugueseGuides, postLang } from "./locale";
+export { labelsFor, languageGuides, postLang } from "./locale";
 
 // Listed in this order on /blog, the sitemap and /llms.txt.
 export const posts: Post[] = [
@@ -59,7 +64,30 @@ export const posts: Post[] = [
   chatbotWhatsappParaConcessionaria,
   chatbotWhatsappParaCorretoraDeSeguros,
   chatbotWhatsappParaAcademia,
+  // Mexican playbooks, in Spanish: each targets a phrase Google suggests to
+  // people searching from Mexico. /blog lists them in their own section.
+  chatbotWhatsappParaRestaurantes,
+  chatbotWhatsappParaInmobiliarias,
+  chatbotWhatsappParaContadores,
+  chatbotWhatsappParaAbogados,
+  comoVenderRopaPorWhatsapp,
 ];
+
+// The same playbook written for each country. Search engines use these groups
+// (hreflang) to show people the version in their language.
+const countryVersions = [
+  ["whatsapp-chatbot-for-restaurants", "chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-restaurantes"],
+  ["whatsapp-chatbot-for-real-estate", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-inmobiliarias"],
+  ["chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-contadores"],
+  ["chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-abogados"],
+  ["chatbot-whatsapp-para-loja-de-roupas", "como-vender-ropa-por-whatsapp"],
+];
+
+/** A post and its versions for other countries, or an empty list when it has none. */
+export function languageVersions(post: Post): Post[] {
+  const slugs = countryVersions.find((group) => group.includes(post.slug)) ?? [];
+  return slugs.map(getPost).filter((version): version is Post => version !== undefined);
+}
 
 /** The posts written in one language, in list order. */
 export function postsIn(lang: Lang): Post[] {

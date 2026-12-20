@@ -25,6 +25,14 @@ const labels: Record<Lang, { nav: string; features: string; useCases: string; fa
     logIn: "Entrar",
     start: "Começar grátis",
   },
+  "es-MX": {
+    nav: "Principal",
+    features: "Funciones",
+    useCases: "Casos de uso",
+    faq: "Preguntas",
+    logIn: "Entrar",
+    start: "Empezar gratis",
+  },
 };
 
 export function BlogHeader({ onIndex = false, lang = "en" }: { onIndex?: boolean; lang?: Lang }) {

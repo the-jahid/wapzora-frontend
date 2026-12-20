@@ -1,4 +1,4 @@
-import { plainText, portugueseGuides, postPath, postsIn, type Post } from "@/content/blog";
+import { languageGuides, plainText, postPath, postsIn, type Post } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { landingDescription, questions } from "../landing-content";
 
@@ -16,7 +16,7 @@ export function GET() {
 
 The interactive demo and shop conversations use fictional customers, products and prices.
 
-Em português: ${portugueseGuides.about}
+${languageGuides.map(({ aboutLabel, about }) => `${aboutLabel}: ${about}`).join("\n\n")}
 
 ## Product
 
@@ -35,11 +35,7 @@ ${questions.map(({ id, question }) => `- [${question}](${url}#${id})`).join("\n"
 
 ${links(postsIn("en"))}
 
-## ${portugueseGuides.heading}
-
-${portugueseGuides.intro}
-
-${links(postsIn("pt-BR"))}
+${languageGuides.map(({ lang, heading, intro }) => `## ${heading}\n\n${intro}\n\n${links(postsIn(lang))}`).join("\n\n")}
 
 ## Optional
 
