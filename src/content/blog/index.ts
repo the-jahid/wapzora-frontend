@@ -14,25 +14,25 @@ import { chatbotWhatsappParaRestaurantes } from "./chatbot-whatsapp-para-restaur
 import { chatbotWhatsappParaVarejo } from "./chatbot-whatsapp-para-varejo";
 import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
 import { comoVenderRopaPorWhatsapp } from "./como-vender-ropa-por-whatsapp";
-import { greetingMessageForCustomers } from "./greeting-message-for-customers";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
-import { howToSellSareesOnWhatsapp } from "./how-to-sell-sarees-on-whatsapp";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
-import { paymentReminderMessage } from "./payment-reminder-message";
-import { whatsappApiPricingIndia } from "./whatsapp-api-pricing-india";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
 import { whatsappChatbotForEcommerce } from "./whatsapp-chatbot-for-ecommerce";
+import { whatsappChatbotForBoutiques } from "./whatsapp-chatbot-for-boutiques";
+import { whatsappChatbotForCaFirms } from "./whatsapp-chatbot-for-ca-firms";
 import { whatsappChatbotForCarDealerships } from "./whatsapp-chatbot-for-car-dealerships";
+import { whatsappChatbotForCoachingInstitutes } from "./whatsapp-chatbot-for-coaching-institutes";
 import { whatsappChatbotForEducation } from "./whatsapp-chatbot-for-education";
 import { whatsappChatbotForGyms } from "./whatsapp-chatbot-for-gyms";
 import { whatsappChatbotForHotels } from "./whatsapp-chatbot-for-hotels";
 import { whatsappChatbotForInsuranceAgents } from "./whatsapp-chatbot-for-insurance-agents";
 import { whatsappChatbotForRealEstate } from "./whatsapp-chatbot-for-real-estate";
+import { whatsappChatbotForRealEstateIndia } from "./whatsapp-chatbot-for-real-estate-india";
 import { whatsappChatbotForRestaurants } from "./whatsapp-chatbot-for-restaurants";
 import { whatsappChatbotForRetailStores } from "./whatsapp-chatbot-for-retail-stores";
 import { whatsappChatbotForTravelAgency } from "./whatsapp-chatbot-for-travel-agency";
 import { whatsappFollowUpMessages } from "./whatsapp-follow-up-messages";
-import { whatsappMessageForTuitionClasses } from "./whatsapp-message-for-tuition-classes";
+import { whatsappOrderingForRestaurantsIndia } from "./whatsapp-ordering-for-restaurants-india";
 import { labelsFor, postLang } from "./locale";
 import type { Block, Lang, Post } from "./types";
 
@@ -57,13 +57,13 @@ export const posts: Post[] = [
   whatsappChatbotForCarDealerships,
   whatsappChatbotForInsuranceAgents,
   whatsappChatbotForGyms,
-  // Guides for India, in English, with Indian prices, laws and samples: each
-  // targets a phrase people search in India. /blog lists them in their own section.
-  whatsappMessageForTuitionClasses,
-  whatsappApiPricingIndia,
-  paymentReminderMessage,
-  greetingMessageForCustomers,
-  howToSellSareesOnWhatsapp,
+  // Indian playbooks, in English, with Indian prices, laws and examples.
+  // /blog lists them in their own section.
+  whatsappChatbotForCoachingInstitutes,
+  whatsappChatbotForRealEstateIndia,
+  whatsappOrderingForRestaurantsIndia,
+  whatsappChatbotForBoutiques,
+  whatsappChatbotForCaFirms,
   // Brazilian playbooks, in Portuguese: each targets "chatbot para <setor>",
   // the way Brazilians search. /blog lists them in their own section.
   chatbotWhatsappParaDelivery,
@@ -88,11 +88,12 @@ export const posts: Post[] = [
 // The same playbook written for each country. Search engines use these groups
 // (hreflang) to show people the version in their language.
 const countryVersions = [
-  ["whatsapp-chatbot-for-restaurants", "chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-restaurantes"],
-  ["whatsapp-chatbot-for-real-estate", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-inmobiliarias"],
-  ["chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-contadores"],
+  ["whatsapp-chatbot-for-restaurants", "whatsapp-ordering-for-restaurants-india", "chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-restaurantes"],
+  ["whatsapp-chatbot-for-real-estate", "whatsapp-chatbot-for-real-estate-india", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-inmobiliarias"],
+  ["whatsapp-chatbot-for-education", "whatsapp-chatbot-for-coaching-institutes"],
+  ["whatsapp-chatbot-for-ca-firms", "chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-contadores"],
   ["chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-abogados"],
-  ["chatbot-whatsapp-para-loja-de-roupas", "como-vender-ropa-por-whatsapp"],
+  ["whatsapp-chatbot-for-boutiques", "chatbot-whatsapp-para-loja-de-roupas", "como-vender-ropa-por-whatsapp"],
 ];
 
 /** A post and its versions for other countries, or an empty list when it has none. */

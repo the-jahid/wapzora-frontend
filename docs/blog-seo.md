@@ -156,35 +156,19 @@ Spanish pages are marked like the Portuguese ones, with `lang: "es-MX"`. `/blog`
 
 ## Guides for India, in English
 
-Research date: 20 December 2026. Five posts for India, written in English with Indian prices, laws and Hinglish samples. Google’s Indian autocomplete and SEOData’s India volumes show that Indian searches are mostly for message samples and prices, not “chatbot for [industry]”.
+Research date: 20 December 2026. Five industry playbooks for India, in English with some Hinglish, at the owner’s request. They replaced five posts on message samples and API pricing, written the same day and removed. Industries were chosen from Google’s Indian autocomplete (`hl=en`, `gl=in`), SEOData’s India volumes and how well Wapzora fits. Most “chatbot for [industry]” phrases are too small for SEOData to report.
 
-| Indian search | Monthly searches |
-| --- | --- |
-| whatsapp api pricing | 4,400 |
-| whatsapp business api price | 1,900 |
-| saree business | 1,600 |
-| payment reminder message | 1,000 |
-| whatsapp api free | 1,000 |
-| whatsapp message for tuition classes | 720 |
-| fees reminder message | 480 |
-| whatsapp greeting message | 480 |
-| greeting message for customers | 320 |
-| whatsapp api pricing in india | 260 |
-| welcome message for customers | 260 |
-
-| Post | Primary keyword | Supporting searches |
+| Post | Primary keyword | Evidence |
 | --- | --- | --- |
-| [/blog/whatsapp-message-for-tuition-classes](../src/content/blog/whatsapp-message-for-tuition-classes.ts) | whatsapp message for tuition classes | fees reminder message, message for starting tuition classes, whatsapp automation for coaching institutes |
-| [/blog/whatsapp-api-pricing-india](../src/content/blog/whatsapp-api-pricing-india.ts) | whatsapp api pricing in india | is whatsapp api free, whatsapp chatbot price in india, cheapest whatsapp api india |
-| [/blog/payment-reminder-message](../src/content/blog/payment-reminder-message.ts) | payment reminder message | reminder message for payment, msme 45 days payment rule |
-| [/blog/greeting-message-for-customers](../src/content/blog/greeting-message-for-customers.ts) | greeting message for customers | welcome message for customers, new shop opening message to customers |
-| [/blog/how-to-sell-sarees-on-whatsapp](../src/content/blog/how-to-sell-sarees-on-whatsapp.ts) | how to sell sarees on whatsapp | saree business from home, how to sell clothes on whatsapp |
+| [/blog/whatsapp-chatbot-for-coaching-institutes](../src/content/blog/whatsapp-chatbot-for-coaching-institutes.ts) | whatsapp chatbot for coaching institutes | Searches for whatsapp automation for coaching institutes; autocomplete: ai chatbot for coaching, ai chatbot for college enquiry |
+| [/blog/whatsapp-chatbot-for-real-estate-india](../src/content/blog/whatsapp-chatbot-for-real-estate-india.ts) | whatsapp chatbot for real estate in india | Autocomplete: whatsapp automation for real estate, ai agent for real estate india, ai tools for real estate india |
+| [/blog/whatsapp-ordering-for-restaurants-india](../src/content/blog/whatsapp-ordering-for-restaurants-india.ts) | whatsapp ordering for restaurants | Autocomplete: whatsapp ordering system india, whatsapp food ordering india, swiggy zomato commission for cloud kitchen; “cloud kitchen” 60,500 a month |
+| [/blog/whatsapp-chatbot-for-boutiques](../src/content/blog/whatsapp-chatbot-for-boutiques.ts) | whatsapp chatbot for boutiques | Autocomplete: ai for boutique owners, how to sell clothes on whatsapp, how to sell sarees on whatsapp; “saree business” 1,600 a month |
+| [/blog/whatsapp-chatbot-for-ca-firms](../src/content/blog/whatsapp-chatbot-for-ca-firms.ts) | whatsapp chatbot for ca firms | Autocomplete: ai for ca firms, ai automation for ca firms, best ai tools for chartered accountants in india; “ai for chartered accountants” 320 a month |
 
-They don’t repeat the English posts: the tuition post owns message samples and links to the education chatbot guide, the greeting post owns samples and links to the auto reply guide for settings, and the payment post covers only reminders. Clinics had Indian demand but were left out for the same reason as before.
+Clinics had Indian demand but were left out for the same reason as before. Jewellers, kirana stores, wedding planners and manufacturers had little or no autocomplete.
 
-These posts set `lang: "en-IN"`. Dates, `og:locale` and structured data follow it, and `/blog` lists them in `#india`. They’re wrapped in `translate="no"` like the other language pages, because `AutoTranslate` would otherwise show visitors from India a Hindi version of an English page. They have no hreflang links: none is a country version of another post.
-
-The numbers in titles (30, 25 and 40 samples) must match the numbered templates in the post.
+These posts set `lang: "en-IN"`. Dates, `og:locale` and structured data follow it, and `/blog` lists them in `#india`. They’re wrapped in `translate="no"` like the other language pages, because `AutoTranslate` would otherwise show visitors from India a Hindi version of an English page. Each is grouped in `countryVersions` with the general English, Portuguese or Spanish post for the same industry, so hreflang sends Indian readers to the Indian one.
 
 ## How the posts are built for search and AI answers
 
@@ -267,15 +251,16 @@ These change often. Recheck them, then update the post’s `updated` date.
 | 59% of fashion brands sell on WhatsApp (NubeCommerce 2026); fashion is 28% of returns (AMVO 2026); 62% of entrepreneurs selling online close sales on WhatsApp (ASEM 2026) | Ropa | [Tiendanube](https://site.tiendanube.com/hubfs/%5BMX%5D%20Descargables%20Evoluci%C3%B3n/NubeCommerce_Mexico_2026.pdf), [AMVO](https://images.produ.com/wp-content/uploads/2026/03/12132700/AMVO_Estudio-de-Venta-Online-2026-Prensa-1_compressed.pdf), [El Economista](https://www.eleconomista.com.mx/el-empresario/whatsapp-asem-lanzan-capacitaciones-apoyar-emprendedores-atencion-cliente-20261210-848218.html) |
 | LFPC art. 92 (defects: replacement or refund), 51 and 56 (five business days to withdraw from sales made away from the shop) | Ropa | [mLey](https://mley.mx/LFPC/articulo/92/) |
 | Meta charges service messages on the Platform after 1,000 free a month; the free app doesn’t pay | All Mexican posts | [El Economista](https://www.eleconomista.com.mx/el-empresario/whatsapp-business-cobrara-responder-clientes-negocios-aplica-20260904-831820.html), 4 September 2026 |
-| Meta’s India rates: ₹0.8631 marketing, ₹0.115 utility, authentication and service, 1,000 free service messages a month. Same on the 1 January 2027 INR card | API pricing (India) | [Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Rates can change on the first day of a quarter: recheck before 1 April 2027 |
-| Eligible Indian customers must be on INR billing by 31 December 2026, or Meta stops delivering their messages | API pricing (India) | Same Meta page. After 1 January 2027, rewrite that section in the past tense |
-| AiSensy free plan, then ₹1,500; ₹1.09 and ₹0.145 per message. Wati from ₹2,699 billed quarterly | API pricing (India) | [AiSensy](https://aisensy.com/pricing), [eChai](https://echai.ventures/explore/compare/aisensy-vs-wati), read 10 November 2026 |
-| Business AI in the WhatsApp Business app launched in India in May 2026 for eligible businesses; 91% of online adults chat with a business weekly (Kantar 2025) | API pricing, greeting | [Meta](https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/) |
-| MSMED Act sections 15 and 16: 15 days without agreement, 45 at most, compound interest at three times the Bank Rate. The 2026 amendment didn’t change them | Payment reminders | [SCC Online](https://www.scconline.com/blog/post/2022/12/14/when-is-the-interest-rate-payable-under-section-16-of-the-msmed-act-2006-applicable/) |
-| RBI Bank Rate 6.25% since December 2026, so 18.75% interest and ₹4,761 on ₹1 lakh over three months | Payment reminders | [TaxGuru](https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html). Recheck after each RBI policy meeting |
-| Section 43B(h) is section 37(2)(g) of the Income-tax Act, 2025. Traders generally don’t get delayed-payment protection | Payment reminders | [TaxGuru](https://taxguru.in/income-tax/finance-ministry-clarifies-section-43bh-45-day-msme-payment-rule.html) |
-| Coaching guidelines: no guaranteed ranks, no students below 16, pro rata refund within 10 days; written consent for testimonials after the result | Tuition | [Business Today](https://www.businesstoday.in/india/story/education-ministry-issues-new-rules-for-coaching-centres-orders-no-enrolment-of-students-below-16-414059-2024-01-19), [PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2073013) |
-| Sarees 5% GST; registration from ₹40 lakh (₹20 lakh in some states), compulsory for interstate sales of goods | Sarees | [CBIC](https://cbic-gst.gov.in/gst-rates-faq.html), [Taxmann](https://www.taxmann.com/post/blog/gst-registration-limit) |
+| Meta’s India rates: ₹0.8631 marketing, ₹0.115 utility and service, 1,000 free service messages a month; unchanged on the 1 January 2027 INR card | All Indian posts | [Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Rates can change on the first day of a quarter |
+| 27.0% of students took private coaching (30.7% urban, 25.5% rural) in CMS Education 2025 | Coaching (India) | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2160863) |
+| Coaching: no guaranteed ranks, consent for testimonials after the result; no students below 16, pro rata refund within 10 days | Coaching (India) | [PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2073013), [Business Today](https://www.businesstoday.in/india/story/education-ministry-issues-new-rules-for-coaching-centres-orders-no-enrolment-of-students-below-16-414059-2024-01-19) |
+| 1,00,220 homes sold in the top seven cities in Q3 2026, up 3%, worth ₹1.55 lakh crore (Anarock) | Real estate (India) | [Business Standard](https://www.business-standard.com/industry/news/housing-sales-rise-3-per-cent-in-q3-office-leasing-up-9-per-cent-ananrock-126092800624_1.html) |
+| RERA sections 9, 10 and 62: agent registration, duties, ₹10,000 a day up to 5% of the property’s cost | Real estate (India) | [Section 9](https://www.advocatekhoj.com/library/bareacts/realestate2016/9.php), [Section 10](https://www.advocatekhoj.com/library/bareacts/realestate2016/10.php) |
+| Swiggy commission 10%–24% (to the CCI), Zomato 10%–28% (press, September 2025), plus 18% GST | Restaurants (India) | [Restronaut](https://restronaut.in/restronomics/articles/swiggy-zomato-real-cost) |
+| Apparel market ₹9.30 lakh crore in FY25, about 59% unorganised | Boutiques | [CareEdge](https://www.careratings.com/uploads/newsfiles/1768407809_Indian%20Apparel%20Retail%20Market%20to%20Touch%20Rs%2016%20Lakh%20Crore.pdf) |
+| Sarees 5% GST; garments 5% up to ₹2,500, 18% above; registration from ₹40 lakh, compulsory for interstate sales of goods | Boutiques | [CBIC](https://cbic-gst.gov.in/gst-rates-faq.html), [BUSY](https://busy.in/gst-rates/silk-sarees/), [Taxmann](https://www.taxmann.com/post/blog/gst-registration-limit) |
+| ICAI Code of Ethics from 1 April 2026: push technology allowed for non-exclusive services, soliciting still barred. Rules on messaging apps are unsettled | CA firms | [ICAI](https://www.icai.org/post/prc-icai-press-release-12-12-2025), [TaxRoutine](https://taxroutine.com/icai-revised-advertising-guidelines/) |
+| ITR-1 and ITR-2 31 July, ITR-3 and ITR-4 without audit 31 August; belated return for AY 2026-27 by 31 December 2026 | CA firms | [Neha R Gupta & Co.](https://www.canrgc.com/slug-itr-3-itr-4-due-date-2026-31-august/). Update the table in January and each July |
 
 The posts describe Wapzora as connecting through Linked devices. Keep it that way: Wapzora isn’t part of Meta’s WhatsApp Business Platform, so don’t describe it as an official API or Meta partner.
 

@@ -165,7 +165,7 @@ export const indiaGuides: LanguageGuides = {
   title: ["Guides for ", "India"],
   heading: "Guides for India",
   intro:
-    "Guides for Indian businesses that sell and support customers on WhatsApp: tuition and coaching classes, API pricing in rupees, payment reminders, greeting messages and selling sarees.",
+    "Guides for Indian businesses that sell and support customers on WhatsApp: coaching institutes, real estate, restaurants and cloud kitchens, boutiques and saree shops, and CA firms.",
   aboutLabel: "For India",
   about:
     "Wapzora is a free, no-code AI chatbot maker for WhatsApp. Setup takes about a minute: upload your business details, link the WhatsApp number you already use, and the agent replies to customers in their own language.",
