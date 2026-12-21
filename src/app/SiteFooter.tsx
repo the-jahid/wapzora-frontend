@@ -7,7 +7,7 @@ import { SUPPORT_WHATSAPP_URL } from "@/components/nav/supportWhatsApp";
 import type { Lang } from "@/content/blog";
 import styles from "./landing.module.css";
 
-// Portuguese and Spanish blog posts print the footer in their language too; the links
+// Portuguese, Spanish and Italian blog posts print the footer in their language too; the links
 // still lead to the landing page, which the site translator shows in the visitor's language.
 const labels = {
   en: {
@@ -51,6 +51,20 @@ const labels = {
     logIn: "Entrar",
     createAgent: "Crear un agente",
     support: "Soporte por WhatsApp",
+  },
+  "it-IT": {
+    product: "Prodotto",
+    demo: "Demo interattiva",
+    features: "Funzionalità",
+    howItWorks: "Come funziona",
+    resources: "Risorse",
+    prompts: "Prompt pronti",
+    calculator: "Calcolatore del tempo",
+    faq: "Domande frequenti",
+    getStarted: "Inizia gratis",
+    logIn: "Accedi",
+    createAgent: "Crea un agente",
+    support: "Assistenza su WhatsApp",
   },
 } satisfies Record<Exclude<Lang, "en-IN">, Record<string, string>>;
 

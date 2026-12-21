@@ -12,6 +12,11 @@ import { chatbotWhatsappParaInmobiliarias } from "./chatbot-whatsapp-para-inmobi
 import { chatbotWhatsappParaLojaDeRoupas } from "./chatbot-whatsapp-para-loja-de-roupas";
 import { chatbotWhatsappParaRestaurantes } from "./chatbot-whatsapp-para-restaurantes";
 import { chatbotWhatsappParaVarejo } from "./chatbot-whatsapp-para-varejo";
+import { chatbotWhatsappPerAmministratoriDiCondominio } from "./chatbot-whatsapp-per-amministratori-di-condominio";
+import { chatbotWhatsappPerAvvocati } from "./chatbot-whatsapp-per-avvocati";
+import { chatbotWhatsappPerCommercialisti } from "./chatbot-whatsapp-per-commercialisti";
+import { chatbotWhatsappPerHotel } from "./chatbot-whatsapp-per-hotel";
+import { chatbotWhatsappPerRistoranti } from "./chatbot-whatsapp-per-ristoranti";
 import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
 import { comoVenderRopaPorWhatsapp } from "./como-vender-ropa-por-whatsapp";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
@@ -83,17 +88,31 @@ export const posts: Post[] = [
   chatbotWhatsappParaContadores,
   chatbotWhatsappParaAbogados,
   comoVenderRopaPorWhatsapp,
+  // Italian playbooks, in Italian: each targets "chatbot per <settore>", the
+  // phrase Google's Italian autocomplete suggests. /blog lists them in their own section.
+  chatbotWhatsappPerRistoranti,
+  chatbotWhatsappPerHotel,
+  chatbotWhatsappPerAvvocati,
+  chatbotWhatsappPerCommercialisti,
+  chatbotWhatsappPerAmministratoriDiCondominio,
 ];
 
 // The same playbook written for each country. Search engines use these groups
 // (hreflang) to show people the version in their language.
 const countryVersions = [
-  ["whatsapp-chatbot-for-restaurants", "whatsapp-ordering-for-restaurants-india", "chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-restaurantes"],
+  [
+    "whatsapp-chatbot-for-restaurants",
+    "whatsapp-ordering-for-restaurants-india",
+    "chatbot-whatsapp-para-delivery",
+    "chatbot-whatsapp-para-restaurantes",
+    "chatbot-whatsapp-per-ristoranti",
+  ],
   ["whatsapp-chatbot-for-real-estate", "whatsapp-chatbot-for-real-estate-india", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-inmobiliarias"],
   ["whatsapp-chatbot-for-education", "whatsapp-chatbot-for-coaching-institutes"],
-  ["whatsapp-chatbot-for-ca-firms", "chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-contadores"],
-  ["chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-abogados"],
+  ["whatsapp-chatbot-for-ca-firms", "chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-contadores", "chatbot-whatsapp-per-commercialisti"],
+  ["chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-abogados", "chatbot-whatsapp-per-avvocati"],
   ["whatsapp-chatbot-for-boutiques", "chatbot-whatsapp-para-loja-de-roupas", "como-vender-ropa-por-whatsapp"],
+  ["whatsapp-chatbot-for-hotels", "chatbot-whatsapp-para-hotel", "chatbot-whatsapp-per-hotel"],
 ];
 
 /** A post and its versions for other countries, or an empty list when it has none. */

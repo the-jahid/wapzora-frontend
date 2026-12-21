@@ -152,7 +152,7 @@ Seven competing pages were outlined: three from Aurora Inbox and four from Clien
 
 Every Mexican post describes Wapzora in the same words: “un creador de chatbots con IA para WhatsApp, gratis y sin código” that takes “cerca de un minuto” to set up. Readers are addressed as “tú”; sample messages to accounting and law clients use “usted”. The knowledge base doesn’t accept Excel files, so the posts say to save spreadsheets as CSV or PDF.
 
-Spanish pages are marked like the Portuguese ones, with `lang: "es-MX"`. `/blog` lists them in `#es-mx`, and both llms files introduce them with `spanishGuides` from `src/content/blog/locale.ts`. They also carry hreflang links to the English and Portuguese post for the same industry: the groups are in `countryVersions` in `src/content/blog/index.ts`. The other English and Portuguese pairs (hotels, retail, car dealerships, insurance, gyms) aren’t linked yet; adding a group there links them.
+Spanish pages are marked like the Portuguese ones, with `lang: "es-MX"`. `/blog` lists them in `#es-mx`, and both llms files introduce them with `spanishGuides` from `src/content/blog/locale.ts`. They also carry hreflang links to the English and Portuguese post for the same industry: the groups are in `countryVersions` in `src/content/blog/index.ts`. Hotels are now linked too, through the Italian hotel post’s group; the other English and Portuguese pairs (retail, car dealerships, insurance, gyms) aren’t linked yet, and adding a group there links them.
 
 ## Guides for India, in English
 
@@ -169,6 +169,54 @@ Research date: 20 December 2026. Five industry playbooks for India, in English w
 Clinics had Indian demand but were left out for the same reason as before. Jewellers, kirana stores, wedding planners and manufacturers had little or no autocomplete.
 
 These posts set `lang: "en-IN"`. Dates, `og:locale` and structured data follow it, and `/blog` lists them in `#india`. They’re wrapped in `translate="no"` like the other language pages, because `AutoTranslate` would otherwise show visitors from India a Hindi version of an English page. Each is grouped in `countryVersions` with the general English, Portuguese or Spanish post for the same industry, so hreflang sends Indian readers to the Indian one.
+
+## Italian guides, in Italian
+
+Research date: 21 December 2026. Google’s Italian autocomplete (`hl=it`, `gl=it`) answered automated queries that day. A sweep of “chatbot per”, “ia per” and “chatbot whatsapp per” followed by each letter, then about 170 targeted phrases, ranked the industries by how many business suggestions autocomplete gave.
+
+| Industry | Relevant suggestions | Examples |
+| --- | --- | --- |
+| Lawyers | about 15 | chatbot per avvocati, chatbot studio legale, ia per avvocati gratis, ia per avvocati costi, ia per studi legali, migliore ia per avvocati gratis |
+| Hotels and other accommodation | about 12 | chatbot per hotel, chatbot ai per hotel, chatbot per strutture ricettive, chatbot per villaggi turistici, agente ia per hotel, whatsapp business per hotel |
+| Accountants | about 10 | chatbot per commercialisti, ia per commercialisti gratis, migliore ia per commercialisti, agente ai per commercialisti, commercialista whatsapp |
+| Restaurants and pizzerias | about 8 | chatbot per ristoranti, whatsapp business per ristoranti, ia per ristorazione, gestione ordini pizzeria, app per ordini pizzeria, prenotazioni ristorante whatsapp |
+| Condominium managers | about 8 | chatbot per amministratori di condominio (offered for “chatbot per a”, “c” and “d”), ia per amministratori di condominio, segnalazioni amministratore condominio, amministratore di condominio non risponde, convocazione assemblea condominiale tramite whatsapp è valida |
+| Real estate | about 5 | chatbot immobiliare, ia per agenti immobiliari; nothing for “chatbot per agenzie immobiliari” |
+
+Condominium managers were chosen over real estate: autocomplete offers them more often, no Italian page covers a WhatsApp chatbot for them, and their searches ask questions one page can answer (fault reports, meeting notices, late payers). Gyms, car dealers, insurance, shops, travel agencies, florists, bakeries and driving schools had no suggestions. Clinics, dentists, psychologists, nutritionists and vets were left out as before (appointments and health data), hairdressers and beauty salons because they mostly need appointment booking, and wineries because WhatsApp’s commerce rules prohibit alcohol.
+
+| Italian search | Monthly searches |
+| --- | --- |
+| messaggio automatico whatsapp | 1,900 |
+| risposta automatica whatsapp | 1,000 |
+| gestionale condomini | 720 |
+| chatbot whatsapp | 480 (cost per click 6.67) |
+| intelligenza artificiale per avvocati | 480 |
+| bot whatsapp | 390 |
+| ai per avvocati gratis | 320 |
+| software gestione condominiale | 320 |
+| ai per avvocati | 260 |
+| intelligenza artificiale per commercialisti | 170 (cost per click 3.90) |
+| ia per avvocati | 140 |
+| chatbot whatsapp gratis | 110 |
+
+Volumes are SEOData’s Italy estimates (`country=it` works). As in every other country, each “chatbot per [settore]” phrase falls below its reporting threshold.
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/chatbot-whatsapp-per-ristoranti](../src/content/blog/chatbot-whatsapp-per-ristoranti.ts) | chatbot per ristoranti | whatsapp business per ristoranti, ordini pizzeria su whatsapp, gestione ordini pizzeria, ia per ristoranti, prenotazioni ristorante whatsapp, commissioni deliveroo per ristoranti |
+| [/blog/chatbot-whatsapp-per-hotel](../src/content/blog/chatbot-whatsapp-per-hotel.ts) | chatbot per hotel | chatbot per strutture ricettive, chatbot per b&b, agente ia per hotel, whatsapp business per hotel, messaggio di benvenuto per ospiti hotel, self check in b&b |
+| [/blog/chatbot-whatsapp-per-avvocati](../src/content/blog/chatbot-whatsapp-per-avvocati.ts) | chatbot per avvocati | ia per avvocati, ia per avvocati gratis, intelligenza artificiale per avvocati, chatbot studio legale, migliore ia per avvocati |
+| [/blog/chatbot-whatsapp-per-commercialisti](../src/content/blog/chatbot-whatsapp-per-commercialisti.ts) | chatbot per commercialisti | ia per commercialisti, intelligenza artificiale per commercialisti, agente ai per commercialisti, commercialista whatsapp, documenti 730 2027, scadenze fiscali 2027 |
+| [/blog/chatbot-whatsapp-per-amministratori-di-condominio](../src/content/blog/chatbot-whatsapp-per-amministratori-di-condominio.ts) | chatbot per amministratori di condominio | ia per amministratori di condominio, chatbot condominio, segnalazioni amministratore condominio, gruppo whatsapp condominio, convocazione assemblea condominiale whatsapp, amministratore di condominio non risponde |
+
+Italian results for these phrases are mostly machine-translated vendor pages (Trengo, respond.io, Botpress, Jotform, ElevenLabs, SendPulse) with no Italian law or data; TeamSystem ranks for lawyers. So each post pairs copy-ready prompts and messages with the Italian rules for its industry, with sources: Reg. (UE) 1169/2011 art. 14 and the POS fine for restaurants; the Garante’s April 2026 note on guests’ ID documents, art. 109 TULPS, the CIN and the 2017 ban on rate parity clauses for hotels; L. 132/2025 art. 13 and the CNF code (artt. 17, 27, 28, 35, 37) for lawyers; L. 132/2025, GDPR art. 9 and D.Lgs. 231/2007 for accountants; art. 66 disp. att. c.c., artt. 1129–1130 c.c. and the Garante’s condominium guide for condominium managers. Every post cites AI Act art. 50 and tells the bot to say it’s a virtual assistant.
+
+Every Italian post describes Wapzora in the same words: “una piattaforma per creare chatbot con IA su WhatsApp, gratis e senza codice” that takes “circa un minuto” to set up; the canonical sentence is `italianGuides.about` in `src/content/blog/locale.ts`. Readers are addressed as “tu”; sample messages to hotel guests and to law, accounting and condominium clients use “Lei”, restaurant customers “tu”. Prompts say “nella lingua del cliente” instead of “in italiano”, because naming one language makes the agent answer only in it (`server/src/whatsapp/reply-language.ts`). Dashboard labels stay in English with an Italian gloss; WhatsApp’s own “Linked devices” is “Dispositivi collegati” in Italian.
+
+Italian pages are marked like the others, with `lang: "it-IT"`, and `/blog` lists them in `#it-it`. In `countryVersions`, the restaurant, accounting and lawyer posts join their existing groups, and a new hotel group links the English, Portuguese and Italian hotel posts. The condominium post has no version in another language.
+
+These sources refuse automated reads from this machine but open in a browser: EUR-Lex (202 with an empty body), normattiva.it and gazzettaufficiale.it (time out), pmi.it and agendadigitale.eu (403), and censis.it (PDFs arrive truncated). Brocardi.it (code articles), garanteprivacy.it, istat.it and fiscoetasse.com work.
 
 ## How the posts are built for search and AI answers
 
@@ -261,12 +309,36 @@ These change often. Recheck them, then update the post’s `updated` date.
 | Sarees 5% GST; garments 5% up to ₹2,500, 18% above; registration from ₹40 lakh, compulsory for interstate sales of goods | Boutiques | [CBIC](https://cbic-gst.gov.in/gst-rates-faq.html), [BUSY](https://busy.in/gst-rates/silk-sarees/), [Taxmann](https://www.taxmann.com/post/blog/gst-registration-limit) |
 | ICAI Code of Ethics from 1 April 2026: push technology allowed for non-exclusive services, soliciting still barred. Rules on messaging apps are unsettled | CA firms | [ICAI](https://www.icai.org/post/prc-icai-press-release-12-12-2025), [TaxRoutine](https://taxroutine.com/icai-revised-advertising-guidelines/) |
 | ITR-1 and ITR-2 31 July, ITR-3 and ITR-4 without audit 31 August; belated return for AY 2026-27 by 31 December 2026 | CA firms | [Neha R Gupta & Co.](https://www.canrgc.com/slug-itr-3-itr-4-due-date-2026-31-august/). Update the table in January and each July |
+| 324,436 restaurant and bar businesses (-1%); one in two struggles to find staff (FIPE Rapporto Ristorazione 2026, 9 April 2026) | Ristoranti | [Teleborsa](https://www.teleborsa.it/News/2026/04/09/ristorazione-consumi-a-quota-100-miliardi-di-euro-in-calo-imprese-e-lavoratori-dipendenti-139.html); the 2027 report is due around April 2027 |
+| Delivery platform commissions between 15% and 30% | Ristoranti | [Avvenire](https://www.avvenire.it/attualita/un-giusto-contratto-per-i-rider-e-possibile-cerchiamo-una-soluzione-adatta-a-tutti_105006), 25 February 2026 |
+| WhatsApp used by 88.6% of 14–29-year-olds (21st Censis communication report) | Ristoranti | [Orizzonte Scuola](https://www.orizzontescuola.it/giovani-e-smartphone-quali-sono-le-app-piu-usate-whatsapp-all886-facebook-crolla-al-462-rapporto-censis/), 28 April 2026 |
+| Instant transfers: every euro-area bank must offer sending them, with Verification of Payee, since 9 October 2025 | Ristoranti | [Altroconsumo](https://www.altroconsumo.it/soldi/conti-correnti/news/bonifico-istantaneo) |
+| Refusing a card payment: 30 euro plus 4% of the transaction, since 30 June 2022. DL 63/2026 may extend it to apps and wallets | Ristoranti | [Confcommercio](https://www.confcommercio.it/-/pos-obbligatorio) |
+| Record 466.2 million nights in 2024, foreigners 54.5%; in 2025 nights +2.3%, arrivals -0.9%, foreign nights +4.3% | Hotel (it) | [Istat 2024](https://www.istat.it/comunicato-stampa/i-flussi-turistici-anno-2024/), [Istat Q4 2025](https://www.istat.it/comunicato-stampa/flussi-turistici-iv-trimestre-2025/), both 9 March 2026 |
+| Garante, 29 April 2026: no copies of guests’ IDs beyond the police report, no phone photos or messaging apps; delete once Alloggiati Web issues its receipt | Hotel (it) | [Garante](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10244289) |
+| Art. 109 TULPS: guests reported within 24 hours, within 6 hours for stays up to 24 hours | Hotel (it) | [Brocardi](https://www.brocardi.it/testo-unico-pubblica-sicurezza/titolo-iii/capo-ii/art109.html) |
+| TAR Lazio annulled the Viminale circular of 18 November 2024 (May 2025); some comuni keep their own keybox rules | Hotel (it) | [Altroconsumo](https://www.altroconsumo.it/vita-privata-famiglia/viaggi-tempo-libero/news/sentenza-affitti-brevi) |
+| CIN: 800–8,000 euro without a code, 500–5,000 euro if it isn’t displayed | Hotel (it) | [FiscoeTasse](https://www.fiscoetasse.com/domande-e-risposte/12574-cin-affitti-brevi-quali-sono-le-sanzioni-per-chi-non-provvede.html), September 2024 |
+| Rate parity clauses null since 29 August 2017 (L. 124/2017, art. 1, c. 166) | Hotel (it) | [Osborne Clarke](https://www.osborneclarke.com/insights/hotel-price-parity-clauses-in-italy) |
+| Lawyers enrolled: about 228,000 in 2025, from over 245,000 in 2019 (Cassa Forense–Censis Rapporto 2026) | Avvocati | [EC News](https://www.ecnews.it/legale/mondo-professione/competenze_organizzazione/avvocatura-italiana-il-rapporto-di-cassa-forense-censis-2026-fragilita-strutturali-e-nuova-centralita-di-comunicazione-e-marketing/), 12 May 2026 |
+| L. 132/2025 art. 13: AI only for support work; clients told which AI systems are used. In force 10 October 2025 | Avvocati, commercialisti | [Informazione Fiscale](https://www.informazionefiscale.it/Professionisti-informativa-clienti-utilizzo-Intelligenza-Artificiale-IA) |
+| CNF code in force from 7 April 2026 (last change: art. 25-bis). Art. 35 c. 3 (title, firm, bar association) and c. 8 (no client names); art. 37 c. 5 (no unsolicited personalised offers) | Avvocati | [CNF](https://www.consiglionazionaleforense.it/codice-deontologico-forense) |
+| Written cost estimate always mandatory since 29 August 2017 | Avvocati | [Studio Cataldi](https://www.studiocataldi.it/articoli/archiviati/27301-avvocati-in-vigore-il-preventivo-scritto-obbligatorio.asp) |
+| Legal aid income limit 13,659.64 euro (DM 22 April 2025) | Avvocati | [IlDiritto.it](https://ildiritto.it/civile/gratuito-patrocinio-la-guida/); updated every two years, next in 2027 |
+| 119,050 commercialisti at 31 December 2025, down 902 (-0.8%) (Rapporto 2026, 16 July 2026) | Commercialisti | [ItaliaOggi](https://www.italiaoggi.it/diritto-e-fisco/professioni/dottori-commercialisti-in-lieve-calo-ma-crescono-i-praticanti-d2pfmtsp); the 2027 report is due around July 2027 |
+| 2027 dates: IMU 16 June and 16 December; saldo and first acconto 30 June; 730 by 30 September; Redditi PF by 2 November | Commercialisti | [The Local](https://thelocal.it/20261215/key-dates-the-2027-italian-tax-deadlines-to-remember), 15 December 2026. Update the table each December |
+| 1.2 million condominium buildings, 45 million residents, 250,000 managers of whom 50,000 professionals | Condominio | [Avvenire](https://www.avvenire.it/economia/lavoro/amministratore-di-condominio-cosi-cambiano-le-competenze_87511), 17 April 2025, which names no source |
+| 52% dissatisfied with their manager; reachability a problem for 45% in Milan and 42% in Florence (Osservatorio Changes Unipol, Ipsos) | Condominio | [Panorama](https://www.panorama.it/attualita/economia/condominio-e-crisi-di-fiducia-un-italiano-su-due-boccia-lamministratore-e-chiede-piu-presenza), 19 February 2026 |
+| Meeting notice by WhatsApp alone: resolution annullable (Trib. Bari 7 January 2026 n. 225; Trib. Pescara 30 October 2026 n. 1188) | Condominio | [FiscoeTasse](https://www.fiscoetasse.com/approfondimenti/17524-assemblea-condominiale-convocazione-via-whatsapp-o-e-mail-quando-non-e-valida.html), 9 November 2026 |
+| Meta Business Agent rolling out gradually in Italy; free for now, paid plans announced | All Italian posts | [ANSA](https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/07/07/meta-oltre-1-milione-di-aziende-utilizza-lagente-ia-su-whatsapp-e-messenger_988e63bd-2c91-44df-9333-1b9c14764b68.html), 7 July 2026 |
+| AGCM ordered Meta on 24 December 2025 to suspend, for Italy, the WhatsApp Business Solution Terms that exclude rival AI chatbots; Meta said it would appeal | Ristoranti | [AGCM](https://www.agcm.it/media/comunicati-stampa/2025/12/A576--) |
+| AI Act art. 50 applies from 2 August 2026; the Digital Omnibus (Reg. (UE) 2026/1744) postponed high-risk rules, not art. 50(1) | All Italian posts | [artificialintelligenceact.eu](https://artificialintelligenceact.eu/article/50/) |
 
 The posts describe Wapzora as connecting through Linked devices. Keep it that way: Wapzora isn’t part of Meta’s WhatsApp Business Platform, so don’t describe it as an official API or Meta partner.
 
 ## Adding a post
 
-1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese or Mexican Spanish, set `lang` to `"pt-BR"` or `"es-MX"` and give it a slug in that language. For an English post written for India, set `lang: "en-IN"`. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
+1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese, Mexican Spanish or Italian, set `lang` to `"pt-BR"`, `"es-MX"` or `"it-IT"` and give it a slug in that language. For an English post written for India, set `lang: "en-IN"`. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
 2. Keep `seoTitle` to 50 characters or fewer, so the title with “ | Wapzora” fits in 60, and keep `description` between 120 and 160 characters.
 3. Give every `h2` block a unique `id`. Internal links start with `/`.
 4. Run `npm run build`. The new post, its share image, the sitemap and both llms files are generated.
@@ -276,4 +348,4 @@ The posts describe Wapzora as connecting through Linked devices. Keep it that wa
 1. In [Google Search Console](https://search.google.com/search-console/) and [Bing Webmaster Tools](https://www.bing.com/webmasters/), resubmit `/sitemap.xml` and request indexing for `/blog` and each post.
 2. Check one post in the [Rich Results Test](https://search.google.com/test/rich-results) and the [Schema Markup Validator](https://validator.schema.org/).
 3. After four weeks, compare impressions and positions for each primary keyword. Add the questions people search to the post’s FAQ.
-4. For the Portuguese and Spanish guides, filter Search Console’s Performance report by Country (Brazil or Mexico, and India for its English guides), and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.
+4. For the Portuguese, Spanish and Italian guides, filter Search Console’s Performance report by Country (Brazil, Mexico or Italy, and India for its English guides), and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.

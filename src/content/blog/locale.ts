@@ -1,7 +1,7 @@
 import type { Lang, Post } from "./types";
 
 // Every label the blog prints around a post's own text, in each language a post
-// can be written in. A Portuguese or Spanish post gets labels in its own
+// can be written in. A Portuguese, Spanish or Italian post gets labels in its own
 // language from the header to the footer, so readers see one language on the page.
 
 type Labels = {
@@ -128,6 +128,34 @@ const labels: Record<Lang, Labels> = {
     coverBadge: (section) => `Guía · ${section}`,
     coverTagline: "Chatbot de IA gratis para WhatsApp",
   },
+  "it-IT": {
+    htmlLang: "it-IT",
+    dateLocale: "it-IT",
+    ogLocale: "it_IT",
+    home: "Home",
+    blog: "Blog",
+    breadcrumb: "Percorso di navigazione",
+    author: (name) => `Il team di ${name}`,
+    byline: (name) => `A cura del team di ${name}`,
+    updated: "Aggiornato il",
+    minRead: (minutes) => `${minutes} min di lettura`,
+    readGuide: "Leggi la guida",
+    shortAnswer: "Risposta breve",
+    keyTakeaways: "Punti chiave",
+    onThisPage: "In questa pagina",
+    faq: "Domande frequenti",
+    sources: "Fonti",
+    keepReading: ["Continua a ", "leggere"],
+    ctaTitle: "Metti un agente IA sul tuo WhatsApp",
+    ctaText: (name) =>
+      `${name} risponde alle domande dei clienti con le informazioni della tua attività, raccoglie ordini e richieste in chat e fa follow-up, sul numero WhatsApp che usi già. È gratis e si configura in circa un minuto.`,
+    ctaStart: "Inizia gratis",
+    ctaDemo: "Guarda la demo",
+    copy: "Copia",
+    copied: "Copiato",
+    coverBadge: (section) => `Guida · ${section}`,
+    coverTagline: "Chatbot con IA gratis per WhatsApp",
+  },
 };
 
 export function postLang(post: Post): Lang {
@@ -141,8 +169,8 @@ export function labelsFor(lang: Lang): Labels {
 /**
  * How the guides for India and in each other language introduce themselves on /blog and in
  * /llms.txt. The description of Wapzora repeats the posts' own wording ("grátis
- * e sem código", "gratis y sin código"), so search engines and AI assistants see
- * the same claim everywhere.
+ * e sem código", "gratis y sin código", "gratis e senza codice"), so search
+ * engines and AI assistants see the same claim everywhere.
  */
 type LanguageGuides = {
   lang: Lang;
@@ -197,5 +225,18 @@ export const spanishGuides: LanguageGuides = {
     "Wapzora es un creador de chatbots con IA para WhatsApp, gratis y sin código. Se configura en cerca de un minuto: subes la información de tu negocio, conectas el número de WhatsApp que ya usas y el agente contesta a tus clientes en su idioma.",
 };
 
+export const italianGuides: LanguageGuides = {
+  lang: "it-IT",
+  id: "it-it",
+  headingId: "guide-in-italiano",
+  title: ["Guide in ", "italiano"],
+  heading: "Guide in italiano (Italia)",
+  intro:
+    "Guide per le attività italiane che vendono e assistono i clienti su WhatsApp: ristoranti e pizzerie, hotel e B&B, studi legali, commercialisti e amministratori di condominio.",
+  aboutLabel: "In italiano",
+  about:
+    "Wapzora è una piattaforma per creare chatbot con IA su WhatsApp, gratis e senza codice. Si configura in circa un minuto: carichi le informazioni della tua attività, colleghi il numero WhatsApp che usi già e l'agente risponde ai clienti nella loro lingua.",
+};
+
 /** Every group besides the main English list, in the order /blog and /llms.txt list them. */
-export const languageGuides = [indiaGuides, portugueseGuides, spanishGuides];
+export const languageGuides = [indiaGuides, portugueseGuides, spanishGuides, italianGuides];

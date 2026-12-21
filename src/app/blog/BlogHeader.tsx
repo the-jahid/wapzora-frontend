@@ -33,6 +33,14 @@ const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; us
     logIn: "Entrar",
     start: "Empezar gratis",
   },
+  "it-IT": {
+    nav: "Principale",
+    features: "Funzionalità",
+    useCases: "Casi d'uso",
+    faq: "Domande",
+    logIn: "Accedi",
+    start: "Inizia gratis",
+  },
 };
 
 export function BlogHeader({ onIndex = false, lang = "en" }: { onIndex?: boolean; lang?: Lang }) {
