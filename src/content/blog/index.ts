@@ -1,15 +1,20 @@
 import { chatbotWhatsappParaAbogados } from "./chatbot-whatsapp-para-abogados";
 import { chatbotWhatsappParaAcademia } from "./chatbot-whatsapp-para-academia";
 import { chatbotWhatsappParaAdvogados } from "./chatbot-whatsapp-para-advogados";
+import { chatbotWhatsappParaAgenciaDeViagens } from "./chatbot-whatsapp-para-agencia-de-viagens";
 import { chatbotWhatsappParaConcessionaria } from "./chatbot-whatsapp-para-concessionaria";
 import { chatbotWhatsappParaContabilidade } from "./chatbot-whatsapp-para-contabilidade";
 import { chatbotWhatsappParaContadores } from "./chatbot-whatsapp-para-contadores";
 import { chatbotWhatsappParaCorretoraDeSeguros } from "./chatbot-whatsapp-para-corretora-de-seguros";
 import { chatbotWhatsappParaDelivery } from "./chatbot-whatsapp-para-delivery";
+import { chatbotWhatsappParaEcommerce } from "./chatbot-whatsapp-para-ecommerce";
+import { chatbotWhatsappParaEscolas } from "./chatbot-whatsapp-para-escolas";
 import { chatbotWhatsappParaHotel } from "./chatbot-whatsapp-para-hotel";
 import { chatbotWhatsappParaImobiliaria } from "./chatbot-whatsapp-para-imobiliaria";
 import { chatbotWhatsappParaInmobiliarias } from "./chatbot-whatsapp-para-inmobiliarias";
 import { chatbotWhatsappParaLojaDeRoupas } from "./chatbot-whatsapp-para-loja-de-roupas";
+import { chatbotWhatsappParaOficinaMecanica } from "./chatbot-whatsapp-para-oficina-mecanica";
+import { chatbotWhatsappParaProvedorDeInternet } from "./chatbot-whatsapp-para-provedor-de-internet";
 import { chatbotWhatsappParaRestaurantes } from "./chatbot-whatsapp-para-restaurantes";
 import { chatbotWhatsappParaVarejo } from "./chatbot-whatsapp-para-varejo";
 import { chatbotWhatsappPerAmministratoriDiCondominio } from "./chatbot-whatsapp-per-amministratori-di-condominio";
@@ -81,6 +86,11 @@ export const posts: Post[] = [
   chatbotWhatsappParaConcessionaria,
   chatbotWhatsappParaCorretoraDeSeguros,
   chatbotWhatsappParaAcademia,
+  chatbotWhatsappParaProvedorDeInternet,
+  chatbotWhatsappParaEscolas,
+  chatbotWhatsappParaAgenciaDeViagens,
+  chatbotWhatsappParaOficinaMecanica,
+  chatbotWhatsappParaEcommerce,
   // Mexican playbooks, in Spanish: each targets a phrase Google suggests to
   // people searching from Mexico. /blog lists them in their own section.
   chatbotWhatsappParaRestaurantes,
@@ -108,7 +118,9 @@ const countryVersions = [
     "chatbot-whatsapp-per-ristoranti",
   ],
   ["whatsapp-chatbot-for-real-estate", "whatsapp-chatbot-for-real-estate-india", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-inmobiliarias"],
-  ["whatsapp-chatbot-for-education", "whatsapp-chatbot-for-coaching-institutes"],
+  ["whatsapp-chatbot-for-education", "whatsapp-chatbot-for-coaching-institutes", "chatbot-whatsapp-para-escolas"],
+  ["whatsapp-chatbot-for-travel-agency", "chatbot-whatsapp-para-agencia-de-viagens"],
+  ["whatsapp-chatbot-for-ecommerce", "chatbot-whatsapp-para-ecommerce"],
   ["whatsapp-chatbot-for-ca-firms", "chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-contadores", "chatbot-whatsapp-per-commercialisti"],
   ["chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-abogados", "chatbot-whatsapp-per-avvocati"],
   ["whatsapp-chatbot-for-boutiques", "chatbot-whatsapp-para-loja-de-roupas", "como-vender-ropa-por-whatsapp"],

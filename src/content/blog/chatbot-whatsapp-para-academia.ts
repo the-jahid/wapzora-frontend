@@ -378,5 +378,5 @@ export const chatbotWhatsappParaAcademia: Post = {
       url: "https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/",
     },
   ],
-  related: ["chatbot-whatsapp-para-varejo", "chatbot-whatsapp-para-hotel", "chatbot-whatsapp-para-loja-de-roupas"],
+  related: ["chatbot-whatsapp-para-escolas", "chatbot-whatsapp-para-varejo", "chatbot-whatsapp-para-hotel"],
 };

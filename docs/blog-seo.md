@@ -104,6 +104,22 @@ Clinics had the most autocomplete suggestions but were left out for the same rea
 
 Every Portuguese post describes Wapzora in the same words: “um criador de chatbots com IA para WhatsApp, grátis e sem código” that takes “cerca de um minuto” to set up. Dashboard labels stay in English, in bold, with a Portuguese gloss on first use, such as **Knowledge Base** (base de conhecimento), because the site translator shows the dashboard in Portuguese with its own wording.
 
+### Third set: internet providers, schools, travel, repair shops and ecommerce
+
+Research date: 25 December 2026. Google’s Brazilian autocomplete (`hl=pt-BR`, `gl=br`) answered automated queries that day. About 35 industries were tested with “chatbot para” and “ia para”. These five had the most business suggestions among those Wapzora serves and had no Portuguese post yet. Internet providers led, with eight suggestions.
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/chatbot-whatsapp-para-provedor-de-internet](../src/content/blog/chatbot-whatsapp-para-provedor-de-internet.ts) | chatbot para provedor de internet | chatbot com ia para provedor de internet, chatbot whatsapp provedor de internet, ia para provedor de internet, mensagem de cobrança provedor de internet, chatbot para isp |
+| [/blog/chatbot-whatsapp-para-escolas](../src/content/blog/chatbot-whatsapp-para-escolas.ts) | chatbot para escolas | whatsapp para escola, ia para escolas particulares, campanha de matrícula escolar, mensagem de rematrícula, como captar alunos para escola particular, mensagem para pais de alunos |
+| [/blog/chatbot-whatsapp-para-agencia-de-viagens](../src/content/blog/chatbot-whatsapp-para-agencia-de-viagens.ts) | chatbot para agência de viagens | ia para agência de viagens, agente de ia para agência de viagens, melhor ia para agência de viagens, chatbot turismo |
+| [/blog/chatbot-whatsapp-para-oficina-mecanica](../src/content/blog/chatbot-whatsapp-para-oficina-mecanica.ts) | chatbot para oficina mecânica | ia para oficina mecânica, melhor ia para oficina mecânica, mensagem para clientes de oficina mecânica, como atrair clientes para oficina mecânica |
+| [/blog/chatbot-whatsapp-para-ecommerce](../src/content/blog/chatbot-whatsapp-para-ecommerce.ts) | chatbot para ecommerce | agente de ia para ecommerce, mensagem de carrinho abandonado whatsapp, recuperação de carrinho whatsapp, chatbot nuvemshop, chatbot whatsapp shopify |
+
+SEOData gives “sistema para oficina mecânica” 880 monthly searches in Brazil, “carrinho abandonado” 320, “sistema para provedor de internet” 260, “sistema para agência de viagens” 210 and “mensagem de carrinho abandonado” 140. The “chatbot para [setor]” phrases stay below its reporting threshold, as before.
+
+The ecommerce post covers online stores and links to the varejo and clothing posts. The school, travel and ecommerce posts share hreflang groups with their English versions. Clinics, salons and dentists stay out, for the reason above.
+
 ### How the Portuguese pages are marked
 
 - A post sets `lang: "pt-BR"`. Its labels, dates (“16 de dezembro de 2026”), share image, header, footer, `og:locale` and the structured data’s `inLanguage` follow it. The labels live in `src/content/blog/locale.ts`, and the header and footer keep their own.
@@ -283,6 +299,17 @@ These change often. Recheck them, then update the post’s `updated` date.
 | Lei 9.696/1998 art. 3: planning and programming physical activity is the physical education professional’s job | Academia | [Planalto](https://www.planalto.gov.br/ccivil_03/leis/l9696.htm) |
 | Procon-MPMG fined a gym chain R$ 7,076.98 (March 2026); a 30% cancellation fine was ruled abusive, up to 20% reasonable | Academia | [MPMG](https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/procon-mpmg-multarede-de-academiasbluefitporcobrarvalores-abusivos-em-rescisoes-de-contrato.shtml) |
 | Food retail revenue R$ 1.14 trillion in 2025, 9.02% of GDP, 439,728 stores (Ranking ABRAS 2026) | Varejo | [Central do Varejo](https://centraldovarejo.com.br/varejo-alimentar-brasileiro-faturou-r-114-trilhao-em-2025-aponta-ranking-abras-2026/?amp=1) |
+| Small providers hold 59.3% of fixed broadband: 34,324,328 of 57,880,153 connections (June 2026) | Provedor de internet | [Transmitter, from Anatel open data](https://transmitter.com.br/o-provedor-de-pequeno-porte-ja-tem-59-da-banda-larga-fixa-do-brasil-os-numeros-da-base-da-anatel/) |
+| Anatel’s RGC (Resolução 765/2023), in force since 1 September 2025: art. 70 (15 days after notice before suspension), 71, 73 (60 days), 78 (back in 1 day), 82 and 83 (cancellation), 90 (what applies to small providers), 91. Acórdão 389/2024 annulled part of art. 74, so the post doesn’t cite it | Provedor de internet | [Anatel](https://informacoes.anatel.gov.br/legislacao/resolucoes/2023/1900-resolucao-765) |
+| 9,245,384 private enrolments of 46,018,380 (Censo Escolar 2025). The 2026 census is due around February 2027 | Escolas | [Jeduca](https://jeduca.org.br/noticia/censo-escolar-2025-para-ir-alem-da-cobertura-dos-numeros-gerais) |
+| Lei 9.870/1999 art. 1 §7, 2, 5 and 6; Lei 13.146/2015 art. 28 §1; LGPD art. 14 | Escolas | [Planalto](https://www.planalto.gov.br/ccivil_03/leis/l9870.htm) |
+| 21.5 million trips and R$ 25.8 billion spent in 2025 (IBGE, December 2026) | Agência de viagens | [Agência Gov](https://agenciagov.ebc.com.br/noticias/202612/moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025) |
+| Cadastur mandatory for travel agencies, valid two years (Lei 11.771/2008 art. 21 and 22); Anac Resolução 400 art. 11 (24-hour withdrawal) | Agência de viagens | [Planalto](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11771.htm), [Anac](https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/resolucoes-2016/resolucao-no-400-13-12-2016) |
+| Cars average 11 years and 5 months (Sindipeças 2026); about 118,000 independent repair shops (Sindirepa, January 2026); trust 33%, price 8% (IQA/Ipsos, October 2026, 400 owners) | Oficina mecânica | [Vrum](https://www.vrum.com.br/mercado/2026/07/7453060-frota-brasileira-envelhece-e-achar-pecas-de-reposicao-vira-um-desafio.html), [Itatiaia](https://www.itatiaia.com.br/auto/manutencao-de-automoveis-confianca-pesa-mais-que-preco-na-escolha-dos-brasileiros-revela-estudo/) |
+| CDC art. 21, 39 VI and 40: parts, prior authorization, itemized quote valid for 10 days | Oficina mecânica | [Planalto](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) |
+| Ecommerce R$ 235.52 billion and 438.92 million orders in 2025 (Abiacom). Its 2026 projections conflict (R$ 259 or 292 billion), so the post gives none | Ecommerce (pt) | [edrone](https://edrone.me/br/blog/dados-ecommerce-brasil/) |
+| Cart abandonment: freight 57%, cheaper elsewhere 36%, unexpected fees 32%; 82% would return for a coupon, 28% for a WhatsApp message (Opinion Box, May–June 2026) | Ecommerce (pt) | [Opinion Box](https://blog.opinionbox.com/abandono-de-carrinho/) |
+| Decreto 7.962/2013 art. 2, 4 and 5: online sales information, five-day answers, withdrawal through the same channel | Ecommerce (pt) | [Planalto](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm) |
 | Tax reform: 2026 test year (CBS 0.9%, IBS 0.1%, not collected); CBS collected from 2027, IBS from 2029 | Accounting | [Agência Senado](https://www12.senado.leg.br/noticias/materias/2026/01/02/ano-de-2026-marca-implementacao-da-reforma-tributaria), [LC 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) |
 | 90.6% of smartphone users in Mexico use instant messaging (ENDUTIH 2025) | Restaurantes | [INEGI](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf), 16 June 2026 |
 | 740,231 food businesses, 712,553 with 10 workers or fewer (DENUE, May 2026) | Restaurantes | [Data México](https://www.economia.gob.mx/datamexico/es/profile/industry/restaurants-and-other-eating-places) |

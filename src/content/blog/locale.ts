@@ -206,7 +206,7 @@ export const portugueseGuides: LanguageGuides = {
   title: ["Guias em ", "português"],
   heading: "Guias em português (Brasil)",
   intro:
-    "Guias para empresas brasileiras que vendem e atendem pelo WhatsApp: delivery, advocacia, imobiliárias, lojas de roupas, contabilidade, hotéis e pousadas, varejo, concessionárias, corretoras de seguros e academias.",
+    "Guias para empresas brasileiras que vendem e atendem pelo WhatsApp: delivery, advocacia, imobiliárias, lojas de roupas, contabilidade, hotéis e pousadas, varejo, concessionárias, corretoras de seguros, academias, provedores de internet, escolas, agências de viagens, oficinas mecânicas e ecommerce.",
   aboutLabel: "Em português",
   about:
     "O Wapzora é um criador de chatbots com IA para WhatsApp, grátis e sem código. A configuração leva cerca de um minuto: você sobe as informações do negócio, conecta o número de WhatsApp que já usa e o agente responde aos clientes no idioma deles.",

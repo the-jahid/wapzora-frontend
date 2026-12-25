@@ -418,5 +418,5 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
       url: "https://faq.whatsapp.com/647349420360876",
     },
   ],
-  related: ["chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-contabilidade"],
+  related: ["chatbot-whatsapp-para-ecommerce", "chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-contabilidade"],
 };
