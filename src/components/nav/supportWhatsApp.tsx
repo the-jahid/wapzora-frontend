@@ -1,5 +1,5 @@
 /** The support line, +880 1639-726992, in the digits-only form wa.me expects. */
-const SUPPORT_WHATSAPP_NUMBER = "8801639726992";
+export const SUPPORT_WHATSAPP_NUMBER = "8801639726992";
 
 /** Opens a WhatsApp chat with support, prefilled so users don't face an empty box. */
 export const SUPPORT_WHATSAPP_URL = `https://wa.me/${SUPPORT_WHATSAPP_NUMBER}?text=${encodeURIComponent(

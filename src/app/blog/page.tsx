@@ -19,6 +19,7 @@ import {
 } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { SiteFooter } from "../SiteFooter";
+import { organization, organizationRef, website, websiteRef } from "../structured-data";
 import { BlogHeader } from "./BlogHeader";
 import styles from "./blog.module.css";
 
@@ -52,18 +53,11 @@ export const metadata: Metadata = {
   },
 };
 
-const organization = { "@id": `${url}#organization` };
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Organization",
-      ...organization,
-      name,
-      url,
-      logo: new URL("/brand/icon-512.png", url).href,
-    },
-    { "@type": "WebSite", "@id": `${url}#website`, name, url, publisher: organization, inLanguage: "en" },
+    organization,
+    website,
     {
       "@type": "Blog",
       "@id": `${blogUrl}#blog`,
@@ -71,8 +65,8 @@ const structuredData = {
       description: blogDescription,
       url: blogUrl,
       inLanguage: ["en", ...languageGuides.map(({ lang }) => lang)],
-      isPartOf: { "@id": `${url}#website` },
-      publisher: organization,
+      isPartOf: websiteRef,
+      publisher: organizationRef,
       breadcrumb: { "@id": `${blogUrl}#breadcrumb` },
       blogPost: posts.map((post) => {
         const postUrl = new URL(postPath(post.slug), url).href;

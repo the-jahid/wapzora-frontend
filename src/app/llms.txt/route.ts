@@ -1,6 +1,6 @@
 import { languageGuides, plainText, postPath, postsIn, type Post } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
-import { landingDescription, questions } from "../landing-content";
+import { landingDescription, questions, whatIsWapzora } from "../landing-content";
 
 export const dynamic = "force-static";
 
@@ -13,6 +13,8 @@ export function GET() {
   const guide = `# ${name}
 
 > ${landingDescription}
+
+${whatIsWapzora} More at [What is Wapzora?](${new URL("/about", url).href})
 
 The interactive demo and shop conversations use fictional customers, products and prices.
 

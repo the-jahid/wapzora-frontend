@@ -2,6 +2,15 @@ export const landingTitle = "WhatsApp AI Chatbot for Business | Wapzora";
 export const landingDescription =
   "Wapzora is a free WhatsApp AI chatbot for sales and customer support. Automate replies, take orders and follow up with customers using your existing number.";
 
+// What Wapzora is, in one paragraph. The homepage, /about, /llms.txt and the
+// Organization markup all use it, so search engines and AI tools read the same
+// answer everywhere.
+export const whatIsWapzora =
+  "Wapzora is a free, no-code AI chatbot maker for WhatsApp. It links to the WhatsApp number your business already uses and answers customers from your own catalog, prices and policies. It also takes orders in the chat, drafts follow-ups and alerts your team when a customer needs a person.";
+
+/** When the homepage or /about copy last changed, for the sitemap (YYYY-MM-DD). */
+export const landingUpdated = "2026-12-26";
+
 export const questions = [
   {
     id: "whatsapp-auto-replies",

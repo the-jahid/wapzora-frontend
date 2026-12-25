@@ -159,7 +159,7 @@
 .tour span { flex: 1; }
 .tour button { gap: 6px; padding: 6px; }
 .tour button:first-of-type { border-radius: 30px; padding: 6px 12px; background: var(--paper); color: var(--ink); }
-.steps, .faq, .footer { max-width: 1100px; margin: auto; width: 88%; }
+.steps, .faq, .footer, .whatIs { max-width: 1100px; margin: auto; width: 88%; }
 .steps { padding: 117px 0 100px; text-align: center; }
 .page h2 { font-size: clamp(40px, 4vw, 60px); font-weight: 550; line-height: 1.04; letter-spacing: -.056em; text-wrap: balance; }
 .stepList { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin: 54px 0 42px; }
@@ -198,6 +198,11 @@
 .stepList h3 { font-size: 21px; font-weight: 600; margin-bottom: 10px; letter-spacing: -.035em; }
 .stepList p, .faq p { color: var(--muted); line-height: 1.65; font-size: 16px; text-wrap: pretty; }
 .steps .primary { display: inline-flex; }
+.whatIs { display: grid; grid-template-columns: 40% 1fr; gap: 60px; align-items: start; padding: 100px 0 0; }
+.whatIs em { display: block; }
+.whatIs p { color: var(--muted); font-size: 19px; line-height: 1.65; text-wrap: pretty; }
+.whatIs a { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; font-weight: 600; }
+.whatIs a:hover { color: var(--green); }
 .faq { display: grid; grid-template-columns: 40% 1fr; gap: 60px; padding: 100px 0; }
 .faq em { display: block; }
 .faq details { border-bottom: 1px solid var(--line); }
@@ -226,7 +231,7 @@
   .header { height: 78px; }
   .nav { gap: 22px; }
   .scene { height: 795px; }
-  .faq { gap: 35px; }
+  .faq, .whatIs { gap: 35px; }
 }
 @media (min-width: 851px) and (max-width: 1010px) {
   .nav { gap: 15px; font-size: 14px; left: 47%; }
@@ -253,8 +258,8 @@
   .intro p { font-size: 17px; max-width: 490px; }
   .stepList { gap: 15px; }
   .stepList article + article::before { width: 60%; right: calc(70% + 7px); }
-  .faq { grid-template-columns: 1fr; }
-  .faq em { display: inline; }
+  .faq, .whatIs { grid-template-columns: 1fr; }
+  .faq em, .whatIs em { display: inline; }
 }
 @media (min-width: 1101px) and (max-height: 800px) {
   .intro { margin-top: 34px; }
@@ -282,6 +287,8 @@
   .stepList article + article::before { display: none; }
   .stepIcon { margin-bottom: 14px; }
   .faq { padding: 60px 0; }
+  .whatIs { padding-top: 60px; gap: 20px; }
+  .whatIs p { font-size: 17px; }
   .faq summary { font-size: 16px; }
   .faq p { font-size: 15px; }
   .closing { padding: 65px 6% 110px; }

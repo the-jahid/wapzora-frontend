@@ -18,10 +18,10 @@ function visitorCountryResponse(request: NextRequest) {
 
 const withClerk = clerkMiddleware((_auth, request) => visitorCountryResponse(request));
 
-// The homepage and the blog have no session state. Serving them without a
+// The homepage, /about and the blog have no session state. Serving them without a
 // sign-in handshake keeps them fast and lets crawlers read them directly.
 function isPublicPage(pathname: string) {
-  return pathname === "/" || pathname === "/blog" || pathname.startsWith("/blog/");
+  return pathname === "/" || pathname === "/about" || pathname === "/blog" || pathname.startsWith("/blog/");
 }
 
 export default function proxy(request: NextRequest, event: NextFetchEvent) {

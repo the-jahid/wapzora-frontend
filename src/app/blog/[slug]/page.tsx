@@ -21,6 +21,7 @@ import {
 } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { SiteFooter } from "../../SiteFooter";
+import { aboutUrl, organization, organizationRef, website, websiteRef } from "../../structured-data";
 import { BlogHeader } from "../BlogHeader";
 import { Inline } from "../Inline";
 import { PostBody } from "../PostBody";
@@ -77,18 +78,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 function structuredData(post: Post) {
   const { page, cover } = postUrls(post);
   const text = labelsFor(postLang(post));
-  const organization = { "@id": `${url}#organization` };
   return {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        ...organization,
-        name,
-        url,
-        logo: new URL("/brand/icon-512.png", url).href,
-      },
-      { "@type": "WebSite", "@id": `${url}#website`, name, url, publisher: organization, inLanguage: "en" },
+      organization,
+      website,
       {
         "@type": "WebPage",
         "@id": page,
@@ -96,7 +90,7 @@ function structuredData(post: Post) {
         name: smart(post.seoTitle),
         description: plainText(post.description),
         inLanguage: text.htmlLang,
-        isPartOf: { "@id": `${url}#website` },
+        isPartOf: websiteRef,
         primaryImageOfPage: { "@type": "ImageObject", url: cover, width: 1200, height: 630 },
         breadcrumb: { "@id": `${page}#breadcrumb` },
       },
@@ -108,8 +102,8 @@ function structuredData(post: Post) {
         image: { "@type": "ImageObject", url: cover, width: 1200, height: 630 },
         datePublished: isoDate(post.published),
         dateModified: isoDate(post.updated),
-        author: { "@type": "Organization", name, url },
-        publisher: organization,
+        author: { "@type": "Organization", name, url: aboutUrl },
+        publisher: organizationRef,
         mainEntityOfPage: { "@id": page },
         isPartOf: { "@id": `${blogUrl}#blog` },
         articleSection: post.section,

@@ -5,8 +5,9 @@ import { SALES_WHATSAPP_URL, WhatsAppGlyph } from "@/components/nav/supportWhats
 import { siteConfig } from "@/lib/site";
 import { LandingHero } from "./LandingHero";
 import { BusinessExamples, TimeCalculator } from "./LandingTools";
-import { landingDescription, landingTitle, questions } from "./landing-content";
+import { landingDescription, landingTitle, questions, whatIsWapzora } from "./landing-content";
 import { SiteFooter } from "./SiteFooter";
+import { organization, organizationRef, website, websiteRef } from "./structured-data";
 import styles from "./landing.module.css";
 
 const { name, url } = siteConfig;
@@ -38,19 +39,11 @@ export const metadata: Metadata = {
   },
 };
 
-const publisher = { "@id": `${url}#organization` };
-const website = { "@id": `${url}#website` };
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Organization",
-      ...publisher,
-      name,
-      url,
-      logo: new URL("/brand/icon-512.png", url).href,
-    },
-    { "@type": "WebSite", ...website, name, url, publisher, inLanguage: "en" },
+    organization,
+    website,
     {
       "@type": "WebPage",
       "@id": `${url}#webpage`,
@@ -58,7 +51,8 @@ const structuredData = {
       description: landingDescription,
       url,
       inLanguage: "en",
-      isPartOf: website,
+      isPartOf: websiteRef,
+      about: organizationRef,
       image: shareImage.url,
       mainEntity: {
         "@type": "Service",
@@ -66,7 +60,7 @@ const structuredData = {
         name,
         serviceType: "WhatsApp AI chatbot for sales and customer support",
         description: landingDescription,
-        provider: publisher,
+        provider: organizationRef,
         url,
         // Wapzora is free (owner, 16 December 2026). Update this if pricing changes.
         offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
@@ -109,6 +103,17 @@ export default function Home() {
       />
       <main>
         <LandingHero />
+        <section className={styles.whatIs} id="what-is-wapzora">
+          <h2>
+            What is <em>Wapzora?</em>
+          </h2>
+          <div>
+            <p>{whatIsWapzora}</p>
+            <Link href="/about">
+              More about Wapzora <ArrowUpRight size={18} />
+            </Link>
+          </div>
+        </section>
         <BusinessExamples />
         <section className={styles.steps} id="how-it-works">
           <h2>
