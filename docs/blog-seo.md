@@ -194,6 +194,50 @@ Every Mexican post describes Wapzora in the same words: “un creador de chatbot
 
 Spanish pages are marked like the Portuguese ones, with `lang: "es-MX"`. `/blog` lists them in `#es-mx`, and both llms files introduce them with `spanishGuides` from `src/content/blog/locale.ts`. They also carry hreflang links to the English and Portuguese post for the same industry: the groups are in `countryVersions` in `src/content/blog/index.ts`. Hotels are now linked too, through the Italian hotel post’s group; the other English and Portuguese pairs (retail, car dealerships, insurance, gyms) aren’t linked yet, and adding a group there links them.
 
+## Peruvian guides, in Spanish
+
+Research date: 28 December 2026. Google’s Peruvian autocomplete (`hl=es-419`, `gl=pe`) answered 425 automated queries that day, and SEOData has Peru volumes (`country=pe`). The owner asked for five industries the blog didn’t cover yet, so restaurants, real estate, lawyers, accountants, clothing, hotels, schools, travel agencies, gyms, insurance, repair shops and internet providers were left out.
+
+“Chatbot para [rubro]” is rarely suggested in Peru. People search for sales lines, prices and quotation templates instead, so each post pairs the chatbot with the template its industry searches for.
+
+| Industry | What autocomplete suggests |
+| --- | --- |
+| Cake shops | frases para vender tortas (10), frases para vender postres (10), frases para pastelería (10), cómo vender tortas por whatsapp, cuánto cobrar por una torta (6), cómo calcular el precio de una torta (5) |
+| Florists and surprise breakfasts | frases para vender flores (10), frases para vender ramos (10), frases para desayunos sorpresa (10), dedicatorias para flores (8), frases para florería (7) |
+| Hardware stores | cotización de materiales de construcción perú, modelo de proforma de ferretería, frases para ferretería (7), publicidad para ferretería (7), ia para ferreterías, cómo vender más en mi ferretería |
+| Laundries | frases para lavandería (10), publicidad para lavandería (5), ticket de lavandería, términos y condiciones lavandería, lavandería a domicilio lima, ia para lavandería |
+| Catering and events | proforma de eventos (10), cotización de eventos (10), cotización catering (5), chatbot para eventos, cotización de buffet para 100 personas, modelo de proforma de catering |
+
+Perfumes, jewellery and minimarkets had similar demand and are next in line. Boticas were left out because WhatsApp’s commerce rules prohibit medicines, and clinics, dentists, vets and salons for the reasons above.
+
+| Peruvian search | Monthly searches |
+| --- | --- |
+| proforma | 5,400 |
+| desayuno sorpresa | 2,400 |
+| modelo de proforma | 1,600 |
+| catering lima | 720 |
+| chatbot whatsapp | 590 (cost per click 3.67) |
+| pastelería delivery | 260 |
+| desayunos sorpresa lima | 210 |
+| florería delivery lima | 170 |
+| cómo vender por whatsapp | 110 |
+
+Volumes are SEOData’s Peru estimates. The industry phrases themselves return 0 or fall below its threshold, as in other countries.
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/como-vender-tortas-por-whatsapp](../src/content/blog/como-vender-tortas-por-whatsapp.ts) | cómo vender tortas por whatsapp | chatbot para pastelería, frases para vender tortas and postres, cuánto cobrar por una torta |
+| [/blog/chatbot-whatsapp-para-florerias](../src/content/blog/chatbot-whatsapp-para-florerias.ts) | chatbot para florerías | frases para vender flores, dedicatorias para flores, desayunos sorpresa lima, flores amarillas |
+| [/blog/chatbot-whatsapp-para-ferreterias](../src/content/blog/chatbot-whatsapp-para-ferreterias.ts) | ia para ferreterías | chatbot para ferreterías, modelo de proforma de ferretería, cotización de materiales de construcción perú |
+| [/blog/chatbot-whatsapp-para-lavanderias](../src/content/blog/chatbot-whatsapp-para-lavanderias.ts) | chatbot para lavanderías | lavandería a domicilio lima, ticket de lavandería, términos y condiciones lavandería, frases para lavandería |
+| [/blog/chatbot-whatsapp-para-eventos-y-catering](../src/content/blog/chatbot-whatsapp-para-eventos-y-catering.ts) | chatbot para eventos | proforma de eventos, modelo de proforma de catering, cotización de buffet para 100 personas |
+
+The main local competitor is KOM (kom.pe), which has guides on AI for hardware stores and for catering, and online-shop pages for cake shops and florists. It quotes S/ 263 a month and up for WhatsApp with AI. No result covered a WhatsApp chatbot for Peruvian laundries.
+
+Every Peruvian post uses the Mexican posts’ sentence, “un creador de chatbots con IA para WhatsApp, gratis y sin código”, and adds that there are no paid plans and no limit on messages, orders or agents (owner, 28 December 2026). The posts name what is unlimited because uploads do have technical caps: 10 MB a file, and 100 files or 200 MB an agent. The canonical description is `peruGuides.about` in `src/content/blog/locale.ts`. At the owner’s request these posts don’t discuss number blocking. They still say Wapzora isn’t for mass campaigns, and never call it official.
+
+Spelling and terms are Peruvian: S/ 1,000, setiembre, recojo, proforma, boleta, RUC, Yape and Plin. They use `lang: "es-PE"`, share the Spanish menu and labels with Mexico, and `/blog` lists them in `#es-pe`. None has a version in another country, so they carry no hreflang links. A Peruvian post for an industry that already has a group in `countryVersions` should join it.
+
 ## Guides for India, in English
 
 Research date: 20 December 2026. Five industry playbooks for India, in English with some Hinglish, at the owner’s request. They replaced five posts on message samples and API pricing, written the same day and removed. Industries were chosen from Google’s Indian autocomplete (`hl=en`, `gl=in`), SEOData’s India volumes and how well Wapzora fits. Most “chatbot for [industry]” phrases are too small for SEOData to report.
@@ -371,6 +415,17 @@ These change often. Recheck them, then update the post’s `updated` date.
 | ITR-1 and ITR-2 31 July, ITR-3 and ITR-4 without audit 31 August; belated return for AY 2026-27 by 31 December 2026 | CA firms | [Neha R Gupta & Co.](https://www.canrgc.com/slug-itr-3-itr-4-due-date-2026-31-august/). Update the table in January and each July |
 | 324,436 restaurant and bar businesses (-1%); one in two struggles to find staff (FIPE Rapporto Ristorazione 2026, 9 April 2026) | Ristoranti | [Teleborsa](https://www.teleborsa.it/News/2026/04/09/ristorazione-consumi-a-quota-100-miliardi-di-euro-in-calo-imprese-e-lavoratori-dipendenti-139.html); the 2027 report is due around April 2027 |
 | Delivery platform commissions between 15% and 30% | Ristoranti | [Avvenire](https://www.avvenire.it/attualita/un-giusto-contratto-per-i-rider-e-possibile-cerchiamo-una-soluzione-adatta-a-tutti_105006), 25 February 2026 |
+| About 186,000 active bakers, 93% women, 78% working from home (Ipsos, 2023) | Tortas | [Infobae](https://www.infobae.com/peru/2025/05/16/el-93-de-los-186-mil-reposteros-en-peru-son-mujeres-nueva-iniciativa-busca-formalizar-y-potenciar-sus-negocios/) |
+| Yape’s three-digit security code; 176 million Yape–Plin operations a month in the first half of 2026 | Tortas, florerías, lavanderías | [Panamericana](https://panamericana.pe/tecnologia/439228-estafas-nueva-funcion-yape-busca-frenar-fraude-digital), [Mobile Time](https://mobiletime.la/noticias/01/09/2026/pagos-digitales-en-peru/) |
+| San Valentín 2026: flowers and gifts up to 1,700% over an average day (PedidosYa projection), 75% last-minute orders (Rappi). 10–12 orders a day against up to 400, S/ 100–200 average (FloraFam survey, 2024) | Florerías | [Mercado Negro](https://www.mercadonegro.pe/marketing/san-valentin-2026-florerias-restaurantes-y-sex-shops-aumentan-su-demanda-por-delivery/), [Gestión](https://gestion.pe/economia/empresas/venta-de-flores-repuntaria-mas-de-50-en-san-valentin-cuanto-se-gasta-en-un-arreglo-florafam-florerias-14-de-febrero-rosas-rojas-tulipanes-empresas-noticia/). The post has a 2027 calendar: update it each December |
+| 71% of urban homes self-built, S/ 25 billion a year, 94% by maestros de obra (GRADE, 2024); hardware retail +1.9% in 2025 (Produce) | Ferreterías | [Infobae](https://www.infobae.com/peru/2024/06/03/7-de-cada-10-viviendas-en-el-peru-son-autoconstruidas-los-limenos-tardan-16-anos-en-levantar-el-primer-piso/), [Perú Retail](https://www.peru-retail.com/ventas-minoristas-aumentaron-5-2-en-2025-alcanzando-s-52487-millones/) |
+| SUNAT: buyer identified on boletas over S/ 700; banked payment from S/ 2,000 or US$ 500; the electronic boleta covers delivery of remote sales to consumers | Ferreterías, tortas, eventos | [Boleta](https://cpe.sunat.gob.pe/tipos_de_comprobantes/boleta) (403 to automated reads), [medios de pago](https://orientacion.sunat.gob.pe/node/1603), [reglamento, art. 21](https://www.sunat.gob.pe/legislacion/comprob/regla/capituloV.pdf) |
+| Ley 29571 art. 4 (total price with taxes), 19 (quality of service), 97 (late delivery that no longer serves) | All Peruvian posts | [El Peruano](https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=17), updated to 12 February 2026 |
+| Ley 32323 (May 2025): no mass promotional messages without prior consent | All Peruvian posts | [El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2397811-2) |
+| Complaints book: Indecopi’s free tool, 15 working days to answer. A decree adapting its rules to Ley 32495 was open for comment in July 2026 | Tortas, lavanderías | [Indecopi](https://www.gob.pe/institucion/indecopi/noticias/1296574-los-emprendedores-ya-pueden-generar-su-libro-de-reclamaciones-de-manera-rapida-y-sencilla-sin-costo-alguno) |
+| Indecopi laundry rulings: 0.30 UIT, a warning plus S/ 349.99, a case closed for lack of proof, 1 UIT for unequal prices | Lavanderías | [LP Derecho](https://lpderecho.pe/resoluciones-ternos-corbatas-abogados-indecopi/), [Resolución 2204-2013/CC2](https://lpderecho.pe/sancionan-lavanderia-cobrar-precios-distintos-mismo-servicio-resolucion-2204-2013-cc2/) |
+| Catering +18.48% in May, +2.96% in August and -3.60% in September 2026 (INEI, monthly); 65,068 marriages in 2025 (Reniec) | Eventos | [INEI](https://www.inei.gob.pe/media/MenuRecursivo/boletines/boletin-servicios-set2026.pdf), [Reniec](https://www.gob.pe/institucion/reniec/noticias/1423362-reniec-revela-record-historico-en-fiestas-patrias-peru-supera-los-37-millones-de-identificados-y-crece-2-4-millones-desde-2018) |
+| Meta Business Agent: free to start, paid plans announced; doesn’t complete sales, take payments or handle complex negotiations today | All Peruvian posts | [Meta](https://about.fb.com/ltam/news/2026/06/conversations-2026-presentamos-el-agente-comercial-de-meta/), [Gestión](https://gestion.pe/tu-dinero/agentes-de-ia-por-whatsapp-que-empresas-se-benefician-mas-noticia/), 24 August 2026 |
 | WhatsApp used by 88.6% of 14–29-year-olds (21st Censis communication report) | Ristoranti | [Orizzonte Scuola](https://www.orizzontescuola.it/giovani-e-smartphone-quali-sono-le-app-piu-usate-whatsapp-all886-facebook-crolla-al-462-rapporto-censis/), 28 April 2026 |
 | Instant transfers: every euro-area bank must offer sending them, with Verification of Payee, since 9 October 2025 | Ristoranti | [Altroconsumo](https://www.altroconsumo.it/soldi/conti-correnti/news/bonifico-istantaneo) |
 | Refusing a card payment: 30 euro plus 4% of the transaction, since 30 June 2022. DL 63/2026 may extend it to apps and wallets | Ristoranti | [Confcommercio](https://www.confcommercio.it/-/pos-obbligatorio) |
@@ -470,7 +525,7 @@ Facts added: the 512-character description limit is from [Meta’s business prof
 
 ## Adding a post
 
-1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese, Mexican Spanish or Italian, set `lang` to `"pt-BR"`, `"es-MX"` or `"it-IT"` and give it a slug in that language. For an English post written for India, set `lang: "en-IN"`. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
+1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese, Mexican Spanish, Peruvian Spanish or Italian, set `lang` to `"pt-BR"`, `"es-MX"`, `"es-PE"` or `"it-IT"` and give it a slug in that language. For an English post written for India, set `lang: "en-IN"`. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
 2. Keep `seoTitle` to 50 characters or fewer, so the title with “ | Wapzora” fits in 60, and keep `description` between 120 and 160 characters.
 3. Give every `h2` block a unique `id`. Internal links start with `/`. Don’t put a link inside `**bold**`: marks don’t nest.
 4. Run `npm run build`. The new post, its share image, the sitemap and both llms files are generated.
@@ -480,4 +535,4 @@ Facts added: the 512-character description limit is from [Meta’s business prof
 1. In [Google Search Console](https://search.google.com/search-console/) and [Bing Webmaster Tools](https://www.bing.com/webmasters/), resubmit `/sitemap.xml` and request indexing for `/blog` and each post.
 2. Check one post in the [Rich Results Test](https://search.google.com/test/rich-results) and the [Schema Markup Validator](https://validator.schema.org/).
 3. After four weeks, compare impressions and positions for each primary keyword. Add the questions people search to the post’s FAQ.
-4. For the Portuguese, Spanish and Italian guides, filter Search Console’s Performance report by Country (Brazil, Mexico or Italy, and India for its English guides), and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.
+4. For the Portuguese, Spanish and Italian guides, filter Search Console’s Performance report by Country (Brazil, Mexico, Peru or Italy, and India for its English guides), and check Bing’s AI Performance report for citations, since ChatGPT search draws on Bing.

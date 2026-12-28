@@ -63,6 +63,35 @@ const english: Labels = {
   coverTagline: "WhatsApp AI chatbot for sales and support",
 };
 
+const spanish: Labels = {
+  htmlLang: "es-MX",
+  dateLocale: "es-MX",
+  ogLocale: "es_MX",
+  home: "Inicio",
+  blog: "Blog",
+  breadcrumb: "Ruta de navegación",
+  author: (name) => `Equipo de ${name}`,
+  byline: (name) => `Por el equipo de ${name}`,
+  updated: "Actualizado el",
+  minRead: (minutes) => `${minutes} min de lectura`,
+  readGuide: "Leer la guía",
+  shortAnswer: "Respuesta corta",
+  keyTakeaways: "Puntos clave",
+  onThisPage: "En esta página",
+  faq: "Preguntas frecuentes",
+  sources: "Fuentes",
+  keepReading: ["Sigue ", "leyendo"],
+  ctaTitle: "Pon un agente de IA en tu WhatsApp",
+  ctaText: (name) =>
+    `${name} contesta las dudas de tus clientes con la información de tu negocio, toma pedidos en el chat y da seguimiento, en el número de WhatsApp que ya usas. Es gratis y se configura en cerca de un minuto.`,
+  ctaStart: "Empezar gratis",
+  ctaDemo: "Ver la demo",
+  copy: "Copiar",
+  copied: "Copiado",
+  coverBadge: (section) => `Guía · ${section}`,
+  coverTagline: "Chatbot de IA gratis para WhatsApp",
+};
+
 const labels: Record<Lang, Labels> = {
   en: english,
   "en-IN": {
@@ -100,33 +129,14 @@ const labels: Record<Lang, Labels> = {
     coverBadge: (section) => `Guia · ${section}`,
     coverTagline: "Chatbot de IA grátis para WhatsApp",
   },
-  "es-MX": {
-    htmlLang: "es-MX",
-    dateLocale: "es-MX",
-    ogLocale: "es_MX",
-    home: "Inicio",
-    blog: "Blog",
-    breadcrumb: "Ruta de navegación",
-    author: (name) => `Equipo de ${name}`,
-    byline: (name) => `Por el equipo de ${name}`,
-    updated: "Actualizado el",
-    minRead: (minutes) => `${minutes} min de lectura`,
-    readGuide: "Leer la guía",
-    shortAnswer: "Respuesta corta",
-    keyTakeaways: "Puntos clave",
-    onThisPage: "En esta página",
-    faq: "Preguntas frecuentes",
-    sources: "Fuentes",
-    keepReading: ["Sigue ", "leyendo"],
-    ctaTitle: "Pon un agente de IA en tu WhatsApp",
+  "es-MX": spanish,
+  "es-PE": {
+    ...spanish,
+    htmlLang: "es-PE",
+    dateLocale: "es-PE",
+    ogLocale: "es_PE",
     ctaText: (name) =>
-      `${name} contesta las dudas de tus clientes con la información de tu negocio, toma pedidos en el chat y da seguimiento, en el número de WhatsApp que ya usas. Es gratis y se configura en cerca de un minuto.`,
-    ctaStart: "Empezar gratis",
-    ctaDemo: "Ver la demo",
-    copy: "Copiar",
-    copied: "Copiado",
-    coverBadge: (section) => `Guía · ${section}`,
-    coverTagline: "Chatbot de IA gratis para WhatsApp",
+      `${name} responde las dudas de tus clientes con la información de tu negocio, toma pedidos en el chat y hace seguimiento, en el número de WhatsApp que ya usas. Es gratis, sin límite de mensajes, y se configura en cerca de un minuto.`,
   },
   "it-IT": {
     htmlLang: "it-IT",
@@ -160,6 +170,15 @@ const labels: Record<Lang, Labels> = {
 
 export function postLang(post: Post): Lang {
   return post.lang ?? "en";
+}
+
+/** The header and footer are written once per language: India gets the English ones and Peru the Spanish ones. */
+export type MenuLang = Exclude<Lang, "en-IN" | "es-PE">;
+
+export function menuLang(lang: Lang): MenuLang {
+  if (lang === "en-IN") return "en";
+  if (lang === "es-PE") return "es-MX";
+  return lang;
 }
 
 export function labelsFor(lang: Lang): Labels {
@@ -225,6 +244,19 @@ export const spanishGuides: LanguageGuides = {
     "Wapzora es un creador de chatbots con IA para WhatsApp, gratis y sin código. Se configura en cerca de un minuto: subes la información de tu negocio, conectas el número de WhatsApp que ya usas y el agente contesta a tus clientes en su idioma.",
 };
 
+export const peruGuides: LanguageGuides = {
+  lang: "es-PE",
+  id: "es-pe",
+  headingId: "guias-para-peru",
+  title: ["Guías para ", "Perú"],
+  heading: "Guías en español (Perú)",
+  intro:
+    "Guías para negocios peruanos que venden y atienden por WhatsApp: pastelerías, florerías y desayunos sorpresa, ferreterías, lavanderías, y catering y eventos.",
+  aboutLabel: "En español, para Perú",
+  about:
+    "Wapzora es un creador de chatbots con IA para WhatsApp, gratis y sin código. No tiene planes de pago ni límite de mensajes, pedidos o agentes. Se configura en cerca de un minuto: subes la información de tu negocio, conectas el número de WhatsApp que ya usas y el agente responde a tus clientes en su idioma.",
+};
+
 export const italianGuides: LanguageGuides = {
   lang: "it-IT",
   id: "it-it",
@@ -239,4 +271,4 @@ export const italianGuides: LanguageGuides = {
 };
 
 /** Every group besides the main English list, in the order /blog and /llms.txt list them. */
-export const languageGuides = [indiaGuides, portugueseGuides, spanishGuides, italianGuides];
+export const languageGuides = [indiaGuides, portugueseGuides, spanishGuides, peruGuides, italianGuides];

@@ -9,9 +9,13 @@ import { chatbotWhatsappParaCorretoraDeSeguros } from "./chatbot-whatsapp-para-c
 import { chatbotWhatsappParaDelivery } from "./chatbot-whatsapp-para-delivery";
 import { chatbotWhatsappParaEcommerce } from "./chatbot-whatsapp-para-ecommerce";
 import { chatbotWhatsappParaEscolas } from "./chatbot-whatsapp-para-escolas";
+import { chatbotWhatsappParaEventosYCatering } from "./chatbot-whatsapp-para-eventos-y-catering";
+import { chatbotWhatsappParaFerreterias } from "./chatbot-whatsapp-para-ferreterias";
+import { chatbotWhatsappParaFlorerias } from "./chatbot-whatsapp-para-florerias";
 import { chatbotWhatsappParaHotel } from "./chatbot-whatsapp-para-hotel";
 import { chatbotWhatsappParaImobiliaria } from "./chatbot-whatsapp-para-imobiliaria";
 import { chatbotWhatsappParaInmobiliarias } from "./chatbot-whatsapp-para-inmobiliarias";
+import { chatbotWhatsappParaLavanderias } from "./chatbot-whatsapp-para-lavanderias";
 import { chatbotWhatsappParaLojaDeRoupas } from "./chatbot-whatsapp-para-loja-de-roupas";
 import { chatbotWhatsappParaOficinaMecanica } from "./chatbot-whatsapp-para-oficina-mecanica";
 import { chatbotWhatsappParaProvedorDeInternet } from "./chatbot-whatsapp-para-provedor-de-internet";
@@ -24,6 +28,7 @@ import { chatbotWhatsappPerHotel } from "./chatbot-whatsapp-per-hotel";
 import { chatbotWhatsappPerRistoranti } from "./chatbot-whatsapp-per-ristoranti";
 import { chatgptWhatsappBusiness } from "./chatgpt-whatsapp-business";
 import { comoVenderRopaPorWhatsapp } from "./como-vender-ropa-por-whatsapp";
+import { comoVenderTortasPorWhatsapp } from "./como-vender-tortas-por-whatsapp";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
@@ -108,6 +113,13 @@ export const posts: Post[] = [
   chatbotWhatsappParaContadores,
   chatbotWhatsappParaAbogados,
   comoVenderRopaPorWhatsapp,
+  // Peruvian playbooks, in Spanish, with Peruvian prices, laws and payments.
+  // /blog lists them in their own section.
+  comoVenderTortasPorWhatsapp,
+  chatbotWhatsappParaFlorerias,
+  chatbotWhatsappParaFerreterias,
+  chatbotWhatsappParaLavanderias,
+  chatbotWhatsappParaEventosYCatering,
   // Italian playbooks, in Italian: each targets "chatbot per <settore>", the
   // phrase Google's Italian autocomplete suggests. /blog lists them in their own section.
   chatbotWhatsappPerRistoranti,

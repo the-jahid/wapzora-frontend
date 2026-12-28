@@ -3,12 +3,13 @@ import { ArrowUpRight } from "lucide-react";
 import { LogInLink } from "@/components/auth/LogInLink";
 import { BrandMark } from "@/components/brand/BrandMark";
 import type { Lang } from "@/content/blog";
+import { menuLang, type MenuLang } from "@/content/blog/locale";
 import landing from "../landing.module.css";
 import styles from "./blog.module.css";
 
 // The links lead to the English landing page, which the site translator shows
 // in the visitor's language; only the labels here follow the post.
-const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; useCases: string; tools: string; faq: string; logIn: string; start: string }> = {
+const labels: Record<MenuLang, { nav: string; features: string; useCases: string; tools: string; faq: string; logIn: string; start: string }> = {
   en: {
     nav: "Main",
     features: "Features",
@@ -48,7 +49,7 @@ const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; us
 };
 
 export function BlogHeader({ onIndex = false, onTools = false, lang = "en" }: { onIndex?: boolean; onTools?: boolean; lang?: Lang }) {
-  const text = labels[lang === "en-IN" ? "en" : lang];
+  const text = labels[menuLang(lang)];
   return (
     <header className={styles.header}>
       <Link href="/" className={`${landing.brand} notranslate`}>

@@ -17,7 +17,7 @@ export type Block =
   | { type: "note"; title: string; text: string };
 
 /** A post's language. The page's labels, dates and structured data follow it. */
-export type Lang = "en" | "en-IN" | "pt-BR" | "es-MX" | "it-IT";
+export type Lang = "en" | "en-IN" | "pt-BR" | "es-MX" | "es-PE" | "it-IT";
 
 export type Post = {
   slug: string;

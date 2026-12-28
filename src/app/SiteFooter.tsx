@@ -5,6 +5,7 @@ import { LogInLink } from "@/components/auth/LogInLink";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { SUPPORT_WHATSAPP_URL } from "@/components/nav/supportWhatsApp";
 import type { Lang } from "@/content/blog";
+import { menuLang, type MenuLang } from "@/content/blog/locale";
 import styles from "./landing.module.css";
 
 // Portuguese, Spanish and Italian blog posts print the footer in their language too; the links
@@ -74,7 +75,7 @@ const labels = {
     createAgent: "Crea un agente",
     support: "Assistenza su WhatsApp",
   },
-} satisfies Record<Exclude<Lang, "en-IN">, Record<string, string>>;
+} satisfies Record<MenuLang, Record<string, string>>;
 
 // On the landing page, section links stay on the page; elsewhere, such as on
 // the blog, they lead back to the landing page.
@@ -84,7 +85,7 @@ function SectionLink({ id, onLanding, children }: { id: string; onLanding: boole
 
 /** The marketing footer, shared by the landing page and the blog. */
 export function SiteFooter({ onLanding = false, lang = "en" }: { onLanding?: boolean; lang?: Lang }) {
-  const text = labels[lang === "en-IN" ? "en" : lang];
+  const text = labels[menuLang(lang)];
   return (
     <footer className={styles.footer}>
       <div>
