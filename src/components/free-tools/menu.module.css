@@ -1,0 +1,47 @@
+/* A shop's shared menu: the public page at /menu and the preview in the menu maker. */
+.menu {
+  color-scheme: light;
+  --paper: #fff;
+  --ink: #0d151b;
+  --muted: #526169;
+  --line: #e5e9eb;
+  --soft: #f7f9fa;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  letter-spacing: -.012em;
+}
+.menu :is(a, button, input, textarea):focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.head { padding: 34px 22px 28px; background: var(--accent); color: #fff; }
+.head > div, .body, .foot, .bar > div { width: 100%; max-width: 640px; margin-inline: auto; }
+.head h1, .head h2 { font-size: 32px; font-weight: 620; line-height: 1.1; letter-spacing: -.05em; overflow-wrap: anywhere; text-wrap: balance; }
+.head p { margin-top: 9px; font-size: 16px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.body { flex: 1; padding: 8px 22px 36px; }
+.section { padding-top: 26px; }
+.section > :is(h2, h3) { margin-bottom: 4px; font-size: 21px; font-weight: 620; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.item strong { font-size: 16.5px; font-weight: 570; line-height: 1.35; overflow-wrap: anywhere; }
+.item p { margin-top: 3px; font-size: 14.5px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+.price { display: block; margin-top: 5px; font-size: 15.5px; font-variant-numeric: tabular-nums; }
+.count { display: flex; align-items: center; gap: 4px; }
+.count > span { min-width: 26px; text-align: center; font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.round { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: var(--accent); box-shadow: inset 0 0 0 1.5px currentColor; cursor: pointer; }
+.round[data-filled="true"] { background: var(--accent); color: #fff; box-shadow: none; }
+.fields { display: grid; gap: 14px; margin-top: 30px; padding: 20px; border-radius: 18px; background: var(--soft); }
+.fields label { display: grid; gap: 7px; font-size: 14.5px; font-weight: 570; }
+.fields :is(input, textarea) { width: 100%; min-height: 46px; padding: 10px 13px; border: 1px solid #ccd6da; border-radius: 12px; background: #fff; color: var(--ink); font-size: 16px; font-weight: 400; line-height: 1.45; }
+.fields textarea { min-height: 76px; resize: vertical; }
+.foot { padding: 0 22px 26px; font-size: 13px; line-height: 1.55; color: var(--muted); }
+.foot a { text-decoration: underline; text-underline-offset: 2px; }
+.bar { position: sticky; bottom: 0; padding: 12px 22px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #fffffff2; }
+.send { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 52px; padding: 8px 20px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; text-align: center; }
+.send[aria-disabled="true"] { background: #e9eef0; color: var(--muted); }
+.state { display: grid; place-content: center; justify-items: center; gap: 14px; flex: 1; min-height: 100dvh; padding: 40px 24px; text-align: center; }
+.state h1 { font-size: 26px; font-weight: 600; letter-spacing: -.045em; }
+.state p { max-width: 380px; line-height: 1.6; color: var(--muted); }
+.state a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 580; }
+.page { flex: 1; min-height: 100dvh; }

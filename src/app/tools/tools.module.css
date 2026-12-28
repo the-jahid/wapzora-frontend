@@ -1,0 +1,36 @@
+/* Layout around the free tools. Colors, type and the article styles come from
+   ../blog/blog.module.css; the tools themselves use FreeTools.module.css. */
+.main { width: min(1100px, 88%); margin: 28px auto 0; }
+.header { max-width: 780px; margin: 26px 0 34px; }
+.header h1 { font-size: clamp(36px, 4.8vw, 58px); font-weight: 580; line-height: 1.05; letter-spacing: -.056em; text-wrap: balance; }
+.header p { margin-top: 16px; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: #263c49; text-wrap: pretty; }
+.perks { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 18px; font-size: 14.5px; font-weight: 540; color: var(--muted); }
+.perks li { display: flex; align-items: center; gap: 7px; }
+.perks svg { color: var(--green); }
+.article { width: min(760px, 100%); margin: 0 auto; }
+
+/* ---------- /tools ---------- */
+.group { width: min(1100px, 88%); margin: 64px auto 0; }
+.group > h2 { font-size: clamp(27px, 2.8vw, 36px); font-weight: 570; line-height: 1.1; letter-spacing: -.05em; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
+.card { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 18px; padding: 26px; border: 1px solid var(--line); border-radius: 22px; transition: border-color .15s, background .15s; }
+.card:hover { border-color: var(--green); background: #f8fcfa; }
+.icon { grid-row: 1 / 3; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 15px; background: var(--mint); color: var(--green); }
+.card h3 { font-size: 20px; font-weight: 600; line-height: 1.25; letter-spacing: -.035em; }
+.card a::after { content: ""; position: absolute; inset: 0; border-radius: 22px; }
+.card p { font-size: 15.5px; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
+@media (min-width: 1000px) {
+  .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .three .card { grid-template-columns: minmax(0, 1fr); align-content: start; }
+  .three .icon { grid-row: auto; margin-bottom: 10px; }
+}
+.ctaWrap { width: min(1100px, 88%); margin: 0 auto; }
+
+@media (max-width: 760px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .card { padding: 20px; gap: 4px 15px; }
+}
+@media (max-width: 560px) {
+  .main { width: 92%; margin-top: 16px; }
+  .header { margin: 20px 0 24px; }
+}

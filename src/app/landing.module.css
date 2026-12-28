@@ -237,6 +237,10 @@
   .nav { gap: 15px; font-size: 14px; left: 47%; }
   .account { gap: 14px; }
 }
+/* Six links don't fit between the logo and the account links here. The footer has this one too. */
+@media (min-width: 851px) and (max-width: 950px) {
+  .nav > a[href="#calculator"] { display: none; }
+}
 @media (max-width: 850px) {
   .header { height: 72px; }
   .brand { font-size: 23px; }

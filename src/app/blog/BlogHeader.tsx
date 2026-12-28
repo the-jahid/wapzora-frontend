@@ -8,11 +8,12 @@ import styles from "./blog.module.css";
 
 // The links lead to the English landing page, which the site translator shows
 // in the visitor's language; only the labels here follow the post.
-const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; useCases: string; faq: string; logIn: string; start: string }> = {
+const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; useCases: string; tools: string; faq: string; logIn: string; start: string }> = {
   en: {
     nav: "Main",
     features: "Features",
     useCases: "Use cases",
+    tools: "Free tools",
     faq: "FAQ",
     logIn: "Log in",
     start: "Get started",
@@ -21,6 +22,7 @@ const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; us
     nav: "Principal",
     features: "Recursos",
     useCases: "Casos de uso",
+    tools: "Ferramentas",
     faq: "Dúvidas",
     logIn: "Entrar",
     start: "Começar grátis",
@@ -29,6 +31,7 @@ const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; us
     nav: "Principal",
     features: "Funciones",
     useCases: "Casos de uso",
+    tools: "Herramientas",
     faq: "Preguntas",
     logIn: "Entrar",
     start: "Empezar gratis",
@@ -37,13 +40,14 @@ const labels: Record<Exclude<Lang, "en-IN">, { nav: string; features: string; us
     nav: "Principale",
     features: "Funzionalità",
     useCases: "Casi d'uso",
+    tools: "Strumenti",
     faq: "Domande",
     logIn: "Accedi",
     start: "Inizia gratis",
   },
 };
 
-export function BlogHeader({ onIndex = false, lang = "en" }: { onIndex?: boolean; lang?: Lang }) {
+export function BlogHeader({ onIndex = false, onTools = false, lang = "en" }: { onIndex?: boolean; onTools?: boolean; lang?: Lang }) {
   const text = labels[lang === "en-IN" ? "en" : lang];
   return (
     <header className={styles.header}>
@@ -58,6 +62,9 @@ export function BlogHeader({ onIndex = false, lang = "en" }: { onIndex?: boolean
         <Link href="/#use-cases">{text.useCases}</Link>
         <Link href="/blog" aria-current={onIndex ? "page" : undefined}>
           Blog
+        </Link>
+        <Link href="/tools" aria-current={onTools ? "page" : undefined}>
+          {text.tools}
         </Link>
         <Link href="/#faq">{text.faq}</Link>
       </nav>

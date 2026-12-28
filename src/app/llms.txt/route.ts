@@ -1,4 +1,5 @@
 import { languageGuides, plainText, postPath, postsIn, type Post } from "@/content/blog";
+import { toolPath, tools } from "@/content/tools";
 import { siteConfig } from "@/lib/site";
 import { landingDescription, questions, whatIsWapzora } from "../landing-content";
 
@@ -28,6 +29,12 @@ ${languageGuides.map(({ aboutLabel, about }) => `${aboutLabel}: ${about}`).join(
 - [Starter prompts for florists, bakeries and boutiques](${url}#use-cases)
 - [How to automate WhatsApp replies](${url}#how-it-works)
 - [Time savings calculator](${url}#calculator)
+
+## Free tools
+
+Free WhatsApp tools for businesses, with no sign-up. All of them are at ${new URL("/tools", url).href}
+
+${tools.map((tool) => `- [${tool.name}](${new URL(toolPath(tool.slug), url).href}): ${tool.intro}`).join("\n")}
 
 ## Frequently asked questions
 

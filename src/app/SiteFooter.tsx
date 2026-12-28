@@ -17,6 +17,7 @@ const labels = {
     howItWorks: "How it works",
     resources: "Resources",
     about: "What is Wapzora?",
+    tools: "Free tools",
     prompts: "Starter prompts",
     calculator: "Time calculator",
     faq: "FAQ",
@@ -32,6 +33,7 @@ const labels = {
     howItWorks: "Como funciona",
     resources: "Conteúdo",
     about: "O que é o Wapzora?",
+    tools: "Ferramentas grátis",
     prompts: "Prompts prontos",
     calculator: "Calculadora de tempo",
     faq: "Dúvidas",
@@ -47,6 +49,7 @@ const labels = {
     howItWorks: "Cómo funciona",
     resources: "Recursos",
     about: "¿Qué es Wapzora?",
+    tools: "Herramientas gratis",
     prompts: "Prompts listos",
     calculator: "Calculadora de tiempo",
     faq: "Preguntas frecuentes",
@@ -62,6 +65,7 @@ const labels = {
     howItWorks: "Come funziona",
     resources: "Risorse",
     about: "Che cos’è Wapzora?",
+    tools: "Strumenti gratuiti",
     prompts: "Prompt pronti",
     calculator: "Calcolatore del tempo",
     faq: "Domande frequenti",
@@ -111,6 +115,7 @@ export function SiteFooter({ onLanding = false, lang = "en" }: { onLanding?: boo
         <h3>{text.resources}</h3>
         <Link href="/about">{text.about}</Link>
         <Link href="/blog">Blog</Link>
+        <Link href="/tools">{text.tools}</Link>
         <SectionLink id="use-cases" onLanding={onLanding}>{text.prompts}</SectionLink>
         <SectionLink id="calculator" onLanding={onLanding}>{text.calculator}</SectionLink>
         <SectionLink id="faq" onLanding={onLanding}>{text.faq}</SectionLink>

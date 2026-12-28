@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { Analytics } from "@vercel/analytics/next";
 import { Geist, Geist_Mono, Manrope } from "next/font/google";
 import { siteConfig } from "@/lib/site";
 import { InlineScript } from "@/components/theme/InlineScript";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { themeInitScript } from "@/components/theme/theme-constants";
 import { AutoTranslate } from "@/components/translate/AutoTranslate";
+import { SiteAnalytics } from "@/components/analytics/SiteAnalytics";
 import { VisitBeacon } from "@/components/analytics/VisitBeacon";
 import "./globals.css";
 
@@ -60,7 +60,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <ThemeProvider>{children}</ThemeProvider>
         <AutoTranslate />
-        <Analytics />
+        <SiteAnalytics />
         <VisitBeacon />
       </body>
     </html>

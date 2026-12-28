@@ -131,6 +131,9 @@ export function LandingHero() {
             <a href="#faq" onClick={() => setMenu(null)}>
               FAQ
             </a>
+            <Link href="/tools" onClick={() => setMenu(null)}>
+              Free tools
+            </Link>
           </nav>
           <div className={styles.account}>
             {signedIn ? (
