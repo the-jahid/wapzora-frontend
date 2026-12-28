@@ -174,7 +174,7 @@ export const whatsappChatbotForRealEstate: Post = {
     },
     {
       type: "p",
-      text: "Message only people who contacted you or agreed to hear from you. Our [WhatsApp follow-up guide](/blog/whatsapp-follow-up-messages) covers timing and opt-in in detail.",
+      text: "Message only people who contacted you or agreed to hear from you. Our [WhatsApp follow-up guide](/blog/whatsapp-follow-up-messages) covers timing and opt-in in detail. If you also look after rentals, our [property management guide](/blog/whatsapp-chatbot-for-property-management) covers tenants and repairs.",
     },
 
     { type: "h2", id: "examples", text: "Real estate chatbot examples: from first message to viewing" },
@@ -417,7 +417,7 @@ export const whatsappChatbotForRealEstate: Post = {
     "whatsapp-follow-up-messages",
     "whatsapp-chatbot-for-travel-agency",
     "how-to-create-a-whatsapp-chatbot",
-    "whatsapp-chatbot-for-car-dealerships",
+    "whatsapp-chatbot-for-property-management",
     "whatsapp-chatbot-for-real-estate-india",
     "whatsapp-chatbot-for-insurance-agents",
   ],

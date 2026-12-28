@@ -362,7 +362,7 @@ export const whatsappChatbotForHotels: Post = {
     },
     {
       type: "p",
-      text: "Many hotels also arrange tours and transfers. Our [guide for travel agencies](/blog/whatsapp-chatbot-for-travel-agency) covers quotes and itineraries, and the [restaurant guide](/blog/whatsapp-chatbot-for-restaurants) covers menus and food orders for your restaurant.",
+      text: "Many hotels also arrange tours and transfers. Our [guide for travel agencies](/blog/whatsapp-chatbot-for-travel-agency) covers quotes and itineraries, and the [restaurant guide](/blog/whatsapp-chatbot-for-restaurants) covers menus and food orders for your restaurant. If you rent apartments or villas instead of rooms, see the [vacation rental guide](/blog/whatsapp-chatbot-for-vacation-rentals).",
     },
   ],
   faqs: [
@@ -445,6 +445,6 @@ export const whatsappChatbotForHotels: Post = {
     "whatsapp-auto-reply",
     "whatsapp-follow-up-messages",
     "how-to-create-a-whatsapp-chatbot",
-    "whatsapp-chatbot-for-gyms",
+    "whatsapp-chatbot-for-vacation-rentals",
   ],
 };

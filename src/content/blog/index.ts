@@ -27,6 +27,7 @@ import { comoVenderRopaPorWhatsapp } from "./como-vender-ropa-por-whatsapp";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
+import { whatsappChatbotForContractors } from "./whatsapp-chatbot-for-contractors";
 import { whatsappChatbotForEcommerce } from "./whatsapp-chatbot-for-ecommerce";
 import { whatsappChatbotForBoutiques } from "./whatsapp-chatbot-for-boutiques";
 import { whatsappChatbotForCaFirms } from "./whatsapp-chatbot-for-ca-firms";
@@ -36,11 +37,15 @@ import { whatsappChatbotForEducation } from "./whatsapp-chatbot-for-education";
 import { whatsappChatbotForGyms } from "./whatsapp-chatbot-for-gyms";
 import { whatsappChatbotForHotels } from "./whatsapp-chatbot-for-hotels";
 import { whatsappChatbotForInsuranceAgents } from "./whatsapp-chatbot-for-insurance-agents";
+import { whatsappChatbotForLawFirms } from "./whatsapp-chatbot-for-law-firms";
+import { whatsappChatbotForLogistics } from "./whatsapp-chatbot-for-logistics";
+import { whatsappChatbotForPropertyManagement } from "./whatsapp-chatbot-for-property-management";
 import { whatsappChatbotForRealEstate } from "./whatsapp-chatbot-for-real-estate";
 import { whatsappChatbotForRealEstateIndia } from "./whatsapp-chatbot-for-real-estate-india";
 import { whatsappChatbotForRestaurants } from "./whatsapp-chatbot-for-restaurants";
 import { whatsappChatbotForRetailStores } from "./whatsapp-chatbot-for-retail-stores";
 import { whatsappChatbotForTravelAgency } from "./whatsapp-chatbot-for-travel-agency";
+import { whatsappChatbotForVacationRentals } from "./whatsapp-chatbot-for-vacation-rentals";
 import { whatsappFollowUpMessages } from "./whatsapp-follow-up-messages";
 import { whatsappOrderingForRestaurantsIndia } from "./whatsapp-ordering-for-restaurants-india";
 import { labelsFor, postLang } from "./locale";
@@ -67,6 +72,11 @@ export const posts: Post[] = [
   whatsappChatbotForCarDealerships,
   whatsappChatbotForInsuranceAgents,
   whatsappChatbotForGyms,
+  whatsappChatbotForLawFirms,
+  whatsappChatbotForPropertyManagement,
+  whatsappChatbotForVacationRentals,
+  whatsappChatbotForContractors,
+  whatsappChatbotForLogistics,
   // Indian playbooks, in English, with Indian prices, laws and examples.
   // /blog lists them in their own section.
   whatsappChatbotForCoachingInstitutes,
@@ -122,7 +132,7 @@ const countryVersions = [
   ["whatsapp-chatbot-for-travel-agency", "chatbot-whatsapp-para-agencia-de-viagens"],
   ["whatsapp-chatbot-for-ecommerce", "chatbot-whatsapp-para-ecommerce"],
   ["whatsapp-chatbot-for-ca-firms", "chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-contadores", "chatbot-whatsapp-per-commercialisti"],
-  ["chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-abogados", "chatbot-whatsapp-per-avvocati"],
+  ["whatsapp-chatbot-for-law-firms", "chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-abogados", "chatbot-whatsapp-per-avvocati"],
   ["whatsapp-chatbot-for-boutiques", "chatbot-whatsapp-para-loja-de-roupas", "como-vender-ropa-por-whatsapp"],
   ["whatsapp-chatbot-for-hotels", "chatbot-whatsapp-para-hotel", "chatbot-whatsapp-per-hotel"],
 ];
@@ -140,7 +150,7 @@ export function postsIn(lang: Lang): Post[] {
 
 export const blogTitle = "WhatsApp Guides for Small Businesses";
 export const blogDescription =
-  "Guides to WhatsApp auto replies, chatbots, orders and follow-ups, plus playbooks for restaurants, hotels, retail, real estate, car dealers, insurance and gyms.";
+  "Guides to WhatsApp auto replies, chatbots, orders and follow-ups, plus playbooks for restaurants, hotels, real estate, law firms, contractors and more.";
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((post) => post.slug === slug);

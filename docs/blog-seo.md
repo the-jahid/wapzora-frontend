@@ -55,6 +55,30 @@ Research date: 17 December 2026. Five more industries, chosen by US search volum
 
 The retail post targets physical shops (stock, holds for pickup, local delivery), so it doesn’t compete with the ecommerce post; each links to the other. Recruitment (“recruitment chatbot” 320) and banking (“banking chatbot” 480) were left out: recruitment means collecting candidates’ personal data, and banks need the official API and regulated channels. Salons were left out for the same reason as clinics: their main need is appointment booking. The gym and hotel posts say plainly that Wapzora saves class, trial and booking requests for staff to confirm, and offer **Send Text** (a booking link) and **API Request** (live availability) for more.
 
+### Industry playbooks, third set
+
+Research date: 28 December 2026. Google’s US autocomplete (`hl=en`, `gl=us`) answered automated queries that day. About 34 industries without an English post were tested, then ranked by relevant suggestions, SEOData’s US volume and cost per click, and fit with Wapzora.
+
+| Search | US monthly searches | US cost per click |
+| --- | --- | --- |
+| ai for lawyers | 3,600 | $28.85 |
+| ai for logistics | 720 | $17.57 |
+| chatbot for lawyers | 390 | $33.76 |
+| airbnb automated messages | 390 | $26.41 |
+| ai for property management | 210 | $34.60 |
+| hvac ai | 170 | $14.73 |
+| property management chatbot | 70 | $44.89 |
+
+| Post | Primary keyword | Supporting searches |
+| --- | --- | --- |
+| [/blog/whatsapp-chatbot-for-law-firms](../src/content/blog/whatsapp-chatbot-for-law-firms.ts) | whatsapp chatbot for law firms | chatbot for lawyers, law firm intake questionnaire, personal injury intake questions |
+| [/blog/whatsapp-chatbot-for-property-management](../src/content/blog/whatsapp-chatbot-for-property-management.ts) | property management chatbot | free ai for property management, rent reminder message to tenant, message to tenants |
+| [/blog/whatsapp-chatbot-for-vacation-rentals](../src/content/blog/whatsapp-chatbot-for-vacation-rentals.ts) | whatsapp chatbot for vacation rentals | airbnb automated messages, airbnb welcome, check in and check out message template |
+| [/blog/whatsapp-chatbot-for-contractors](../src/content/blog/whatsapp-chatbot-for-contractors.ts) | whatsapp chatbot for contractors | hvac chatbot, ai receptionist for plumbers, how to follow up on an estimate, what is considered a plumbing emergency |
+| [/blog/whatsapp-chatbot-for-logistics](../src/content/blog/whatsapp-chatbot-for-logistics.ts) | whatsapp chatbot for logistics | logistics chatbot, freight quote request template, shipping delay message to customer |
+
+“WhatsApp chatbot for [industry]” stays below SEOData’s threshold, as before. Accountants (“ai for accountants” 170) are next in line; recruitment stays out for the reason above. At the owner’s request, these posts say Wapzora is fully free with no limits and don’t discuss the risk of WhatsApp restricting a number. They don’t claim there’s no such risk either: keep it that way. “No limits” rests on the server migration `20261215000000_remove_limits`, which removed the caps on replies and agents. File sizes are still capped (10 MB a file), so the posts name what is unlimited: replies, chats, agents and numbers.
+
 ## Brazilian guides, in Portuguese
 
 Research date: 16 December 2026. Brazil searches for WhatsApp chatbots far more than the US: [SEOData](https://www.seodata.dev/keyword/chatbot-whatsapp) gives “chatbot whatsapp” 9,900 monthly searches in Brazil against 320 in the US. Five playbooks in Brazilian Portuguese target the sectors that Google’s Brazilian autocomplete (`hl=pt-BR`, `gl=br`) kept naming for “chatbot whatsapp para”, “automação de whatsapp para”, “robô de atendimento whatsapp” and “ia para whatsapp”.
@@ -260,6 +284,15 @@ These change often. Recheck them, then update the post’s `updated` date.
 | DoorDash delivery commission 15%, 25% or 30% by plan; pickup 6% | Restaurants | [DoorDash](https://merchants.doordash.com/en-us/pricing) |
 | Alcohol can’t be listed in catalogs or promoted in messages; medicines and supplements can’t use commerce features | Restaurants, ecommerce | [WhatsApp Help Center](https://faq.whatsapp.com/933578044281252) |
 | 90% of buyers and 92% of sellers used an agent (NAR 2026 profile) | Real estate | [NAR](https://www.nar.realtor/news/economists-outlook/top-10-takeaways-from-nars-2026-profile-of-home-buyers-and-sellers) |
+| 33% of US adults use WhatsApp; Hispanic 56%, Asian 51%, urban 44% (Pew, January–June 2026) | Law firms | [Pew](https://www.pewresearch.org/internet/fact-sheet/social-media/); the 2027 figures are due around October 2027 |
+| 26% of US law firms never replied to online leads, 25% within 5 minutes (Q1 2025) | Law firms | [Hennessey Digital](https://hennessey.com/2025-lead-form-response-time-study/) |
+| 58% of US property management professionals use AI, from 21% in 2023 (May–June 2026) | Property management | [AppFolio](https://www.appfolio.com/newsroom/irem-research-report-2026) |
+| HUD withdrew its 2024 guidance on AI and housing advertising (effective 17 September 2025), so the post cites the Fair Housing Act itself | Property management | [Justice Department](https://www.justice.gov/crt/fair-housing-act-1) |
+| Airbnb: contact before booking stays on Airbnb; for stays booked since 20 November 2026, hosts may not solicit phone numbers. Vrbo blocks messages that move travelers elsewhere | Vacation rentals | [Airbnb 2799](https://www.airbnb.com/help/article/2799), [4169](https://www.airbnb.com/help/article/4169), [Vrbo](https://help.vrbo.com/articles/About-offline-booking) |
+| 58% of small hosts use AI, from 14% (1,203 hosts, 2026) | Vacation rentals | [PriceLabs](https://hello.pricelabs.co/host-report) |
+| Over 70% of home service customers expect a same-day reply, more than half within the hour; 20% of businesses manage that | Contractors | [Jobber](https://www.getjobber.com/home-service-trends-report), February 2026 |
+| 547 cargo crime incidents and $230.1 million lost in Q3 2026; fictitious pickups about 25% | Logistics | [Verisk](https://www.verisk.com/company/newsroom/fewer-cargo-thefts-bigger-losses-average-theft-value-jumps-72-percent-year-to-date/); Q4 is due around January 2027 |
+| US duty exemption for imports of $800 or less suspended indefinitely; repealed by law from 1 July 2027 | Logistics | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm) |
 | Average documented cart abandonment 70.22% (50 studies, 2006–2025) | Ecommerce | [Baymard Institute](https://baymard.com/blog/cart-abandonment-rate) |
 | EU Entry/Exit System fully operational since 10 April 2026; ETIAS not in operation, no start date | Travel | [European Commission](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en) |
 | Travelers preferring SMS, WhatsApp or email 58%; OTA or chain apps 13% (eviivo, 430 travelers, Aug–Sep 2025) | Hotels | [eviivo](https://eviivo.com/blog/eviivo-survey-communication-preferences/) |

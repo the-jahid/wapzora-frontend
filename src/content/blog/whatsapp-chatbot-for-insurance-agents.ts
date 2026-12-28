@@ -436,6 +436,6 @@ export const whatsappChatbotForInsuranceAgents: Post = {
     "how-to-create-a-whatsapp-chatbot",
     "whatsapp-chatbot-for-car-dealerships",
     "whatsapp-chatbot-for-real-estate",
-    "chatgpt-whatsapp-business",
+    "whatsapp-chatbot-for-law-firms",
   ],
 };

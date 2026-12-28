@@ -209,7 +209,7 @@ export const howToCreateAWhatsappChatbot: Post = {
     },
     {
       type: "p",
-      text: "For prompts written for your industry, see our guides for [restaurants](/blog/whatsapp-chatbot-for-restaurants), [hotels](/blog/whatsapp-chatbot-for-hotels), [retail stores](/blog/whatsapp-chatbot-for-retail-stores), [ecommerce](/blog/whatsapp-chatbot-for-ecommerce), [real estate](/blog/whatsapp-chatbot-for-real-estate), [car dealerships](/blog/whatsapp-chatbot-for-car-dealerships), [insurance agents](/blog/whatsapp-chatbot-for-insurance-agents), [gyms](/blog/whatsapp-chatbot-for-gyms), [travel agencies](/blog/whatsapp-chatbot-for-travel-agency) and [education](/blog/whatsapp-chatbot-for-education).",
+      text: "For prompts written for your industry, see our guides for [restaurants](/blog/whatsapp-chatbot-for-restaurants), [hotels](/blog/whatsapp-chatbot-for-hotels), [retail stores](/blog/whatsapp-chatbot-for-retail-stores), [ecommerce](/blog/whatsapp-chatbot-for-ecommerce), [real estate](/blog/whatsapp-chatbot-for-real-estate), [car dealerships](/blog/whatsapp-chatbot-for-car-dealerships), [insurance agents](/blog/whatsapp-chatbot-for-insurance-agents), [gyms](/blog/whatsapp-chatbot-for-gyms), [travel agencies](/blog/whatsapp-chatbot-for-travel-agency), [education](/blog/whatsapp-chatbot-for-education), [law firms](/blog/whatsapp-chatbot-for-law-firms), [property management](/blog/whatsapp-chatbot-for-property-management), [vacation rentals](/blog/whatsapp-chatbot-for-vacation-rentals), [contractors](/blog/whatsapp-chatbot-for-contractors) and [logistics](/blog/whatsapp-chatbot-for-logistics).",
     },
     { type: "h3", text: "Step 4: Set your rules and the human handoff" },
     {

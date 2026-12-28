@@ -49,7 +49,7 @@ export const whatsappChatbotForEcommerce: Post = {
     },
     {
       type: "p",
-      text: "Sell mainly from a physical shop? Our [guide for retail stores](/blog/whatsapp-chatbot-for-retail-stores) covers stock questions, holds for pickup and local delivery.",
+      text: "Sell mainly from a physical shop? Our [guide for retail stores](/blog/whatsapp-chatbot-for-retail-stores) covers stock questions, holds for pickup and local delivery. Moving freight for other businesses? See the [logistics guide](/blog/whatsapp-chatbot-for-logistics).",
     },
 
     { type: "h2", id: "why", text: "Why online stores add a chatbot to WhatsApp" },
@@ -400,6 +400,6 @@ export const whatsappChatbotForEcommerce: Post = {
     "whatsapp-chatbot-for-restaurants",
     "whatsapp-chatbot-for-retail-stores",
     "whatsapp-chatbot-for-boutiques",
-    "chatgpt-whatsapp-business",
+    "whatsapp-chatbot-for-logistics",
   ],
 };
