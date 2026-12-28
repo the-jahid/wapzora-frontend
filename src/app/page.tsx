@@ -1,6 +1,7 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Bot, BookOpen, Plus, Smartphone } from "lucide-react";
+import { ArrowUpRight, Bot, BookOpen, Clock3, MessagesSquare, Plus, ShoppingBag, Smartphone, Sparkles } from "lucide-react";
+import { BrandMark } from "@/components/brand/BrandMark";
 import { SALES_WHATSAPP_URL, WhatsAppGlyph } from "@/components/nav/supportWhatsApp";
 import { siteConfig } from "@/lib/site";
 import { LandingHero } from "./LandingHero";
@@ -9,6 +10,7 @@ import { landingDescription, landingTitle, questions, whatIsWapzora } from "./la
 import { SiteFooter } from "./SiteFooter";
 import { organization, organizationRef, website, websiteRef } from "./structured-data";
 import styles from "./landing.module.css";
+import paper from "./paper.module.css";
 
 const { name, url } = siteConfig;
 const shareImage = {
@@ -115,15 +117,15 @@ export default function Home() {
           </div>
         </section>
         <BusinessExamples />
-        <section className={styles.steps} id="how-it-works">
+        <section className={`${paper.panel} ${paper.dots} ${styles.steps}`} id="how-it-works">
           <h2>
             How to automate <em>WhatsApp replies</em>
           </h2>
           <div className={styles.stepList}>
             {steps.map(({ icon: Icon, title, body }, index) => (
               <article key={title}>
-                <div className={styles.stepIcon}>
-                  <Icon size={25} />
+                <div className={`${paper.tile} ${styles.stepIcon}`}>
+                  <Icon size={30} />
                   <span>{index + 1}</span>
                 </div>
                 <h3>{title}</h3>
@@ -152,7 +154,15 @@ export default function Home() {
             ))}
           </div>
         </section>
-        <section className={styles.closing}>
+        <section className={`${paper.panel} ${styles.closing}`}>
+          {[MessagesSquare, ShoppingBag, Clock3, Sparkles].map((Icon, index) => (
+            <div key={index} className={`${paper.tile} ${styles.floating}`} aria-hidden="true">
+              <Icon strokeWidth={1.8} />
+            </div>
+          ))}
+          <div className={`${paper.tile} ${styles.closingMark}`} aria-hidden="true">
+            <BrandMark />
+          </div>
           <h2>
             Ready for your <em>first chat?</em>
           </h2>

@@ -1,0 +1,42 @@
+.cta {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 68px;
+  padding: 42px 28px 118px;
+  border-radius: 28px;
+  overflow: clip;
+  text-align: center;
+  color: var(--ink);
+  background: #cdebfd;
+  /* Leaves the meadow picture unloaded until the reader gets near. */
+  content-visibility: auto;
+  contain-intrinsic-height: auto 264px;
+  container-type: inline-size;
+}
+.cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(#ffffffb3, #ffffff73 45%, transparent 72%), url(/landing/meadow-mobile.webp) center 88% / cover;
+}
+/* The wide picture leaves more sky behind the words. */
+@container (min-width: 560px) {
+  .cta::before { background-image: linear-gradient(#ffffffa6, #ffffff59 45%, transparent 72%), url(/landing/meadow.webp); background-position: center 66%; }
+}
+.mark { font-size: 11px; padding: 1.3em; margin-bottom: 1.7em; }
+.cta h2 { font-size: clamp(27px, 3.1vw, 38px); font-weight: 560; line-height: 1.1; letter-spacing: -.05em; text-wrap: balance; }
+.cta p { max-width: 520px; margin-top: 12px; font-size: 16.5px; line-height: 1.55; color: #263c49; text-wrap: balance; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; }
+.actions > a { min-height: 48px; border-radius: 14px; }
+
+@media (max-width: 640px) {
+  .cta { padding: 34px 20px 104px; border-radius: 24px; contain-intrinsic-height: auto 388px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mark { animation: bob 6s ease-in-out infinite; }
+}
+@keyframes bob { 50% { transform: translateY(-.5em); } }

@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { BrandMark } from "@/components/brand/BrandMark";
 import { SUPPORT_WHATSAPP_URL } from "@/components/nav/supportWhatsApp";
 import type { Block } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
 import { BlogHeader } from "../blog/BlogHeader";
 import { PostBody } from "../blog/PostBody";
+import { PageIntro, TilesArt } from "../PageIntro";
+import { SiteCta } from "../SiteCta";
+import intro from "../page-intro.module.css";
 import styles from "../blog/blog.module.css";
 import { landingUpdated, whatIsWapzora } from "../landing-content";
 import { SiteFooter } from "../SiteFooter";
@@ -126,31 +129,33 @@ export default function AboutPage() {
       />
       <BlogHeader />
       <main>
-        <article className={styles.article}>
-          <nav className={styles.breadcrumb} aria-label="Breadcrumb">
-            <ol>
-              <li>
-                <Link href="/">Home</Link>
-              </li>
-            </ol>
-          </nav>
-          <header className={styles.postHeader}>
-            <h1>What is Wapzora?</h1>
-            <p className={styles.dek}>{whatIsWapzora}</p>
-          </header>
-          <div className={styles.prose}>
-            <PostBody blocks={body} />
-          </div>
-          <aside className={styles.cta} aria-labelledby="try-wapzora">
-            <h2 id="try-wapzora">Put an AI agent on your WhatsApp number</h2>
-            <p>Add your business details, link your number and test your agent with a real question.</p>
-            <div className={styles.ctaActions}>
-              <Link href="/dashboard/chat" prefetch={false}>
-                Get started free <ArrowRight size={17} aria-hidden="true" />
-              </Link>
-              <Link href="/#demo">Try the demo</Link>
+        <article>
+          <PageIntro icon={<BrandMark />} art={<TilesArt />}>
+            <nav className={intro.breadcrumb} aria-label="Breadcrumb">
+              <ol>
+                <li>
+                  <Link href="/">Home</Link>
+                </li>
+              </ol>
+            </nav>
+            <header>
+              <h1>
+                What is <em>Wapzora?</em>
+              </h1>
+              <p className={intro.lead}>{whatIsWapzora}</p>
+            </header>
+          </PageIntro>
+          <div className={`${styles.article} ${styles.about}`}>
+            <div className={styles.prose}>
+              <PostBody blocks={body} />
             </div>
-          </aside>
+            <SiteCta
+              title="Put an AI agent on your WhatsApp number"
+              text="Add your business details, link your number and test your agent with a real question."
+              start="Get started free"
+              demo="Try the demo"
+            />
+          </div>
         </article>
       </main>
       <div className={styles.footerSpace}>

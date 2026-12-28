@@ -2,7 +2,7 @@
 
 The [SVG](../public/brand/wapzora-mark.svg) is the source for the WZ monogram. A rounded teal Z (`#007573`) wraps around an emerald W (`#00A663`). The gaps between the letters are transparent so the mark works on light and dark backgrounds.
 
-The shared [BrandMark component](../src/components/brand/BrandMark.tsx) displays the SVG next to the Wapzora name. Blog covers use the [transparent PNG](../public/brand/wapzora-mark.png). The [social preview](../public/landing/whatsapp-ai-chatbot.jpg) is a 1200 × 630 capture of the landing artwork, logo and headline.
+The shared [BrandMark component](../src/components/brand/BrandMark.tsx) displays the SVG next to the Wapzora name. The share images of blog posts and tools ([coverImage.tsx](../src/app/coverImage.tsx)) use the [transparent PNG](../public/brand/wapzora-mark.png) and are drawn at build time in Geist, from the files in `src/assets/fonts`. The [social preview](../public/landing/whatsapp-ai-chatbot.jpg) is a 1200 × 630 capture of the landing hero, with the logo and name in place of the logo tile and no header or buttons. Take it again if the hero changes.
 
 ## Icon exports
 

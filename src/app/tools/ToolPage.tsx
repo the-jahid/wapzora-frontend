@@ -1,7 +1,7 @@
-import { Fragment, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { Check, Clock3, MessagesSquare, ShoppingBag, Sparkles } from "lucide-react";
 import { getPost, isoDate, plainText, postPath, smart, type Post } from "@/content/blog";
 import { getTool, toolPath, type Tool } from "@/content/tools";
 import { siteConfig } from "@/lib/site";
@@ -9,9 +9,12 @@ import { BlogHeader } from "../blog/BlogHeader";
 import { Inline } from "../blog/Inline";
 import { PostBody } from "../blog/PostBody";
 import blog from "../blog/blog.module.css";
+import { PageIntro, TilesArt } from "../PageIntro";
+import { SiteCta } from "../SiteCta";
 import { SiteFooter } from "../SiteFooter";
+import intro from "../page-intro.module.css";
 import { organization, organizationRef, website, websiteRef } from "../structured-data";
-import { ToolCard } from "./ToolCard";
+import { ToolCard, toolIcons } from "./ToolCard";
 import styles from "./tools.module.css";
 
 const { name, url } = siteConfig;
@@ -102,16 +105,12 @@ export function JsonLd({ data }: { data: object }) {
 /** Wapzora's own pitch, under every tool. */
 export function ToolsCta() {
   return (
-    <aside className={blog.cta} aria-labelledby="try-wapzora">
-      <h2 id="try-wapzora">Let an AI agent answer your WhatsApp</h2>
-      <p>{`${name} replies to customers from your own prices and policies, takes orders in the chat and follows up. It’s free, and setup takes about a minute.`}</p>
-      <div className={blog.ctaActions}>
-        <Link href="/dashboard/chat" prefetch={false}>
-          Get started free <ArrowRight size={17} aria-hidden="true" />
-        </Link>
-        <Link href="/#demo">Try the demo</Link>
-      </div>
-    </aside>
+    <SiteCta
+      title="Let an AI agent answer your WhatsApp"
+      text={`${name} replies to customers from your own prices and policies, takes orders in the chat and follows up. It’s free, and setup takes about a minute.`}
+      start="Get started free"
+      demo="Try the demo"
+    />
   );
 }
 
@@ -124,8 +123,8 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       <JsonLd data={structuredData(tool)} />
       <BlogHeader onTools />
       <main>
-        <div className={styles.main}>
-          <nav className={blog.breadcrumb} aria-label="Breadcrumb">
+        <PageIntro art={<TilesArt icons={[toolIcons[slug] ?? Clock3, MessagesSquare, ShoppingBag, Sparkles]} />} overlap>
+          <nav className={intro.breadcrumb} aria-label="Breadcrumb">
             <ol>
               <li>
                 <Link href="/">Home</Link>
@@ -135,10 +134,10 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
               </li>
             </ol>
           </nav>
-          <header className={styles.header}>
+          <header className={intro.title}>
             <h1>{smart(tool.title)}</h1>
-            <p>{smart(tool.intro)}</p>
-            <ul className={styles.perks}>
+            <p className={intro.lead}>{smart(tool.intro)}</p>
+            <ul className={intro.meta}>
               <li>
                 <Check size={16} aria-hidden="true" /> Free
               </li>
@@ -147,7 +146,9 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
               </li>
             </ul>
           </header>
+        </PageIntro>
 
+        <div className={styles.main}>
           {children}
 
           <article className={styles.article}>
@@ -164,15 +165,15 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
             </div>
             <ToolsCta />
             <div className={blog.prose}>
-              <section className={blog.faq} aria-labelledby="faq">
+              <section aria-labelledby="faq">
                 <h2 id="faq">Frequently asked questions</h2>
                 {tool.faqs.map((faq) => (
-                  <Fragment key={faq.question}>
+                  <div key={faq.question} className={blog.faqItem}>
                     <h3>{smart(faq.question)}</h3>
                     <p>
                       <Inline text={faq.answer} />
                     </p>
-                  </Fragment>
+                  </div>
                 ))}
               </section>
               {guides.length > 0 && (

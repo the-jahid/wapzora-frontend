@@ -1,32 +1,18 @@
-﻿"use client";
+"use client";
 
-import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useRef, useState, type PointerEvent } from "react";
 import { ArrowRight, ArrowUpRight, ChevronDown, LayoutDashboard, Menu, Play, X } from "lucide-react";
 import { LogInLink } from "@/components/auth/LogInLink";
 import { useSignedInHint } from "@/components/auth/useSignedInHint";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { FeatureShowcase } from "./FeatureShowcase";
+import { HeroCollage } from "./HeroCollage";
 import { WorkspacePreview, features, type Feature } from "./WorkspacePreview";
+import { useMenuDismiss } from "./useMenuDismiss";
+import hero from "./hero.module.css";
 import styles from "./landing.module.css";
-
-function WhatsAppMark() {
-  return (
-    <span className={styles.whatsapp} aria-hidden="true">
-      <svg viewBox="0 0 32 32" fill="currentColor">
-        <path
-          fillRule="evenodd"
-          d="M16 2a13.8 13.8 0 0 0-12 20.6L2 30l7.6-2a13.8 13.8 0 1 0 6.4-26Zm0 2.5a11.3 11.3 0 1 1-5.6 21.1l-.5-.3-4.4 1.2 1.2-4.3-.3-.5A11.3 11.3 0 0 1 16 4.5Z"
-        />
-        <path
-          d="M12.2 9.7c-.3-.7-.5-.7-1-.7h-.8c-.3 0-.7.1-1.1.5-.4.5-1.5 1.5-1.5 3.5s1.5 4.1 1.7 4.4c.3.3 3 4.6 7.4 6.1 3.7 1.3 4.5.7 5.3.6.8-.1 2.5-1.1 2.8-2.1.4-1 .4-1.9.3-2.1-.1-.2-.4-.3-.8-.5l-3-1.4c-.4-.1-.7-.2-1 .2l-1.4 1.7c-.2.3-.5.3-.9.1a11.5 11.5 0 0 1-5.5-4.8c-.3-.5 0-.7.2-.9l1-1.2c.2-.3.1-.6 0-.9Z"
-          transform="translate(.9 .4) scale(.91)"
-        />
-      </svg>
-    </span>
-  );
-}
+import paper from "./paper.module.css";
 
 const tour: { name: Feature; hint: string }[] = [
   { name: "Conversations", hint: "See how the shop assistant turns a question about a tote into a pickup order." },
@@ -35,6 +21,20 @@ const tour: { name: Feature; hint: string }[] = [
   { name: "Orders", hint: "Sarah’s tote is now order #1042. You can update it here." },
   { name: "Follow-ups", hint: "Emily hasn’t ordered yet. Try personalizing her reminder." },
 ];
+
+// How far the mouse is from the middle of the panel, from -1 to 1 each way. The
+// corner props read it in hero.module.css.
+function followPointer({ currentTarget: panel, clientX, clientY, pointerType }: PointerEvent<HTMLDivElement>) {
+  if (pointerType !== "mouse") return;
+  const { left, top, width, height } = panel.getBoundingClientRect();
+  panel.style.setProperty("--mx", (((clientX - left) / width) * 2 - 1).toFixed(3));
+  panel.style.setProperty("--my", (((clientY - top) / height) * 2 - 1).toFixed(3));
+}
+
+function resetPointer({ currentTarget: panel }: PointerEvent<HTMLDivElement>) {
+  panel.style.removeProperty("--mx");
+  panel.style.removeProperty("--my");
+}
 
 export function LandingHero() {
   const [selected, setSelected] = useState<Feature>("Conversations");
@@ -45,28 +45,8 @@ export function LandingHero() {
   const header = useRef<HTMLElement>(null);
   const preview = useRef<HTMLElement>(null);
 
-  useEffect(() => {
-    if (!menu) return;
-    const trigger = header.current?.querySelector<HTMLButtonElement>('button[aria-expanded="true"]');
-    if (menu === "mobile") header.current?.querySelector<HTMLAnchorElement>("nav a")?.focus();
-    function dismiss(event: Event) {
-      if (!header.current?.contains(event.target as Node)) setMenu(null);
-    }
-    function escape(event: KeyboardEvent) {
-      if (event.key === "Escape") {
-        setMenu(null);
-        trigger?.focus();
-      }
-    }
-    document.addEventListener("pointerdown", dismiss);
-    document.addEventListener("focusin", dismiss);
-    document.addEventListener("keydown", escape);
-    return () => {
-      document.removeEventListener("pointerdown", dismiss);
-      document.removeEventListener("focusin", dismiss);
-      document.removeEventListener("keydown", escape);
-    };
-  }, [menu]);
+  const closeMenu = useCallback(() => setMenu(null), []);
+  useMenuDismiss(header, menu !== null, closeMenu, menu === "mobile");
 
   function selectFeature(name: Feature) {
     setStep(null);
@@ -84,12 +64,6 @@ export function LandingHero() {
   return (
     <>
       <div className={styles.hero}>
-        <link rel="preload" as="image" href="/landing/meadow-mobile.webp" media="(max-width: 780px)" fetchPriority="high" />
-        <link rel="preload" as="image" href="/landing/meadow.webp" media="(width > 780px)" fetchPriority="high" />
-        <picture className={styles.scene}>
-          <source media="(max-width: 780px)" srcSet="/landing/meadow-mobile.webp" />
-          <Image src="/landing/meadow.webp" alt="" fill unoptimized loading="eager" fetchPriority="high" />
-        </picture>
         <header ref={header} className={styles.header}>
           <a href="#top" className={`${styles.brand} notranslate`} onClick={() => setMenu(null)}>
             <span>
@@ -159,21 +133,27 @@ export function LandingHero() {
           </div>
         </header>
 
-        <div className={styles.intro}>
-          <h1>
-            <span className="notranslate">
-              <WhatsAppMark /> WhatsApp
-            </span>{" "}
-            AI chatbot <em>for your business.</em>
-          </h1>
-          <p>Wapzora answers questions using your catalog, takes orders in chat and follows up with customers.</p>
-          <div className={styles.actions}>
-            <Link className={styles.primary} href="/dashboard/chat" prefetch={false}>
-              Get started free <ArrowRight size={19} />
-            </Link>
-            <button className={styles.secondary} onClick={() => showFeature("Conversations", true)}>
-              <Play size={16} fill="currentColor" /> See it in action
-            </button>
+        <div className={`${paper.panel} ${paper.dots} ${hero.panel}`} onPointerMove={followPointer} onPointerLeave={resetPointer}>
+          <HeroCollage />
+          <div className={hero.intro}>
+            <div className={`${paper.tile} ${hero.mark}`} aria-hidden="true">
+              <BrandMark />
+            </div>
+            <h1>
+              <span>
+                <span className="notranslate">WhatsApp</span> AI chatbot
+              </span>{" "}
+              <em>for your business.</em>
+            </h1>
+            <p>Wapzora answers questions using your catalog, takes orders in chat and follows up with customers.</p>
+            <div className={hero.actions}>
+              <Link className={styles.primary} href="/dashboard/chat" prefetch={false}>
+                Get started free <ArrowRight size={19} />
+              </Link>
+              <button className={styles.secondary} onClick={() => showFeature("Conversations", true)}>
+                <Play size={16} fill="currentColor" /> See it in action
+              </button>
+            </div>
           </div>
         </div>
 

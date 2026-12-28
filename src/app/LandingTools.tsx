@@ -1,36 +1,10 @@
-﻿"use client";
+"use client";
 
 import { useRef, useState } from "react";
 import { Check, Copy, RotateCcw, Sparkles } from "lucide-react";
+import { shops } from "./shop-examples";
+import { ShopStreet } from "./ShopStreet";
 import styles from "./showcase.module.css";
-
-const shops = [
-  {
-    title: "Florist",
-    request: "My sister loves sunflowers. What can I get for $30?",
-    response: "Our $28 sunshine bouquet has sunflowers and daisies. Would you like to add a note for her?",
-    reply: "Yes! Please write “Happy birthday, Ana!”",
-    prompt:
-      "You’re a florist’s WhatsApp assistant. Ask about the occasion, favorite flowers and budget. Suggest a bouquet from our catalog within that budget. Offer a gift note, then ask about pickup or delivery. If availability is unclear, ask the florist to check.",
-  },
-  {
-    title: "Bakery",
-    request: "I need breakfast for 12 people tomorrow. Can I pick it up at 9?",
-    response: "We open at 8 AM. How about a dozen pastries with six butter croissants and six chocolate twists?",
-    reply: "Sounds good. Could you pack them in two boxes?",
-    prompt:
-      "You’re our bakery’s WhatsApp assistant. Ask about group size, products and pickup time. Use our menu and opening hours to suggest a suitable order. Refer allergy questions and special requests to the baker. Confirm quantities with the customer before taking an order.",
-  },
-  {
-    title: "Boutique",
-    request: "I’m between sizes in the yellow dress. Does it stretch?",
-    response:
-      "The cotton fabric has no stretch, but the waist ties are adjustable. Which two sizes are you considering?",
-    reply: "Small and medium. Can I see the size chart?",
-    prompt:
-      "Help shoppers choose clothing over WhatsApp. Use the product description and size guide to explain fit, fabric and colors. Ask which size they usually wear. If the guide is missing, ask a teammate to confirm measurements. Check the item, size and color before taking an order.",
-  },
-];
 
 export function BusinessExamples() {
   const [selected, setSelected] = useState(0);
@@ -59,28 +33,16 @@ export function BusinessExamples() {
         Chatbot examples for <em>your shop</em>
       </h2>
       <p>Try a sample WhatsApp conversation and customize the starter prompt for your business.</p>
-      <div className={styles.shops} role="group" aria-label="Business examples">
-        {shops.map(({ title }, index) => (
-          <button
-            key={title}
-            aria-pressed={selected === index}
-            aria-controls={`example-${title.toLowerCase()}`}
-            onClick={() => {
-              setSelected(index);
-              setFeedback("");
-            }}
-          >
-            <span className={styles.storefront} style={{ backgroundPosition: `${index * 50}% center` }} />
-            <span>
-              {title}
-              {selected === index && <Check aria-hidden="true" size={17} />}
-            </span>
-          </button>
-        ))}
-      </div>
-      <div aria-live="polite">
+      <ShopStreet
+        selected={selected}
+        onSelect={(index) => {
+          setSelected(index);
+          setFeedback("");
+        }}
+      />
+      <div aria-live="polite" className={styles.exampleBodies}>
         {shops.map((shop, index) => {
-          const id = shop.title.toLowerCase();
+          const { id } = shop;
           const active = index === selected;
           return (
             <div key={id} id={`example-${id}`} className={styles.exampleBody} data-selected={active}>

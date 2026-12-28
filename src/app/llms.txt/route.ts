@@ -26,7 +26,7 @@ ${languageGuides.map(({ aboutLabel, about }) => `${aboutLabel}: ${about}`).join(
 - [Wapzora](${url})
 - [Interactive WhatsApp conversation and order demo](${url}#demo)
 - [Sales and customer support features](${url}#features)
-- [Starter prompts for florists, bakeries and boutiques](${url}#use-cases)
+- [Starter prompts for florists, bakeries, boutiques, restaurants, hair salons, pet shops, gyms, hotels, real estate agencies and phone repair shops](${url}#use-cases)
 - [How to automate WhatsApp replies](${url}#how-it-works)
 - [Time savings calculator](${url}#calculator)
 

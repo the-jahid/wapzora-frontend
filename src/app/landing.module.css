@@ -1,4 +1,4 @@
-﻿.page {
+.page {
   color-scheme: light;
   --paper: #fff;
   --ink: #0d151b;
@@ -7,9 +7,13 @@
   --green: #057958;
   --mint: #e4f7ef;
   --soft: #f7f9fa;
-  --display: "Times New Roman", Times, serif;
+  /* The second half of each heading. Dark enough for large text only. */
+  --faded: #768893;
+  --lift: 0 0 0 1px #0d364a0d, 0 1px 3px #0d364a0f, 0 18px 40px -18px #0d364a2e;
   color: var(--ink);
   background: var(--paper);
+  /* The demo tilts in slightly wider than the screen. */
+  overflow-x: clip;
   font-family: var(--font-geist-sans), Arial, sans-serif;
   letter-spacing: -.015em;
 }
@@ -21,30 +25,15 @@
   outline-offset: 2px;
 }
 .page svg { flex-shrink: 0; }
-.hero { position: relative; isolation: isolate; padding-inline: 5%; }
-.scene {
-  position: absolute;
-  inset: 0 0 auto;
-  height: clamp(820px, 63vw, 970px);
-  z-index: -1;
-  background: #bfe8ff;
-  mask-image: linear-gradient(black 82%, transparent 100%);
-}
-.scene::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(#ffffff70, #ffffff2e 40%, transparent 72%);
-}
+.hero { position: relative; isolation: isolate; }
 .header, .account, .nav, .brand, .actions, .primary, .secondary, .footer, .footer a, .tour, .tour button, .features button {
   display: flex;
   align-items: center;
 }
 .header {
   position: relative;
-  max-width: 1240px;
-  margin: auto;
-  height: 90px;
+  padding-inline: clamp(22px, 2.9vw, 44px);
+  height: 76px;
   justify-content: space-between;
   font-size: 15px;
   font-weight: 520;
@@ -99,59 +88,35 @@
   border: 1px solid var(--ink);
   box-shadow: inset 0 1px #ffffff35, 0 3px 6px #13232c15;
 }
-.secondary { background: #ffffffd9; box-shadow: inset 0 0 0 1px #fff, 0 2px 5px #1330500d; }
+.secondary { background: #fffffff2; box-shadow: 0 0 0 1px #0d364a1a, 0 2px 5px #1330500d; }
 .primary:hover, .secondary:hover { transform: translateY(-2px); box-shadow: 0 5px 14px #13232c26; }
-.account .primary { min-height: 43px; padding: 0 18px; font-size: 14px; gap: 8px; }
+/* The blog and tools headers share .primary and keep it round. */
+.page :is(.primary, .secondary) { border-radius: 14px; }
+.page .primary svg { transition: transform .25s cubic-bezier(.2, .8, .3, 1); }
+.page .primary:hover svg { transform: translateX(3px); }
+.account .primary {
+  min-height: 42px;
+  padding: 0 17px;
+  font-size: 14px;
+  gap: 8px;
+  color: var(--ink);
+  background: var(--paper);
+  border-color: #d5dee2;
+  box-shadow: 0 1px 2px #13232c12;
+}
+.account .primary:hover { border-color: #aebcc3; }
 
-.intro { text-align: center; margin: clamp(52px, 4.6vw, 82px) auto 0; }
-.intro h1 {
-  font-size: clamp(64px, 6.5vw, 100px);
-  font-weight: 580;
-  line-height: 1.04;
-  letter-spacing: -.068em;
-}
-.intro h1 > span { white-space: nowrap; }
-.page em {
-  font-family: var(--display);
-  font-weight: 400;
-  letter-spacing: -.058em;
-  font-size: 1.16em;
-}
-.intro em { display: block; line-height: .96; padding-right: .07em; }
-.whatsapp {
-  display: inline-grid;
-  vertical-align: .002em;
-  place-items: center;
-  width: .81em;
-  height: .81em;
-  margin: 0 .04em 0 .05em;
-  background: linear-gradient(155deg, #61ee79, #1fce55 52%, #0ab948);
-  border-radius: 26%;
-  color: var(--paper);
-  transform: rotate(-10deg);
-  box-shadow: inset 0 2px 3px #ffffffa1, inset 0 -3px 5px #007a463d, 0 2px 0 #079e4b, 0 7px 12px #066a4230;
-}
-.whatsapp svg { width: 86%; filter: drop-shadow(0 1px 1px #0d873c36); }
-.intro p {
-  max-width: 555px;
-  font-size: clamp(18px, 1.36vw, 21px);
-  color: #263c49;
-  line-height: 1.5;
-  letter-spacing: -.02em;
-  text-wrap: balance;
-  margin: 21px auto 0;
-}
-.actions { justify-content: center; gap: 13px; margin-top: 29px; }
+.page em { font-style: normal; color: var(--faded); }
+
+/* ---------- Demo ---------- */
 .preview {
   position: relative;
-  max-width: clamp(990px, 80vw, 1080px);
-  margin: clamp(48px, 4.3vw, 70px) auto 0;
-  padding: 9px;
+  width: min(1120px, calc(100% - 48px));
+  margin: clamp(56px, 6vw, 88px) auto 0;
+  padding: 10px;
   border-radius: 28px;
-  background: #ffffff78;
-  border: 1px solid #ffffffcf;
-  box-shadow: 0 24px 65px #10293819, 0 4px 15px #1029380d;
-  backdrop-filter: blur(12px);
+  background: linear-gradient(#d3eefd, #dcf4ea);
+  box-shadow: inset 0 0 0 1px #0d364a12, 0 30px 70px -20px #0d364a33;
   scroll-margin-top: 30px;
   outline: none;
 }
@@ -159,65 +124,97 @@
 .tour span { flex: 1; }
 .tour button { gap: 6px; padding: 6px; }
 .tour button:first-of-type { border-radius: 30px; padding: 6px 12px; background: var(--paper); color: var(--ink); }
-.steps, .faq, .footer, .whatIs { max-width: 1100px; margin: auto; width: 88%; }
-.steps { padding: 117px 0 100px; text-align: center; }
-.page h2 { font-size: clamp(40px, 4vw, 60px); font-weight: 550; line-height: 1.04; letter-spacing: -.056em; text-wrap: balance; }
-.stepList { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin: 54px 0 42px; }
-.stepList article { position: relative; }
+
+/* ---------- Sections ---------- */
+.faq, .footer, .whatIs { max-width: 1100px; margin: auto; width: 88%; }
+.page h2 { font-size: clamp(38px, 3.9vw, 58px); font-weight: 550; line-height: 1.06; letter-spacing: -.056em; text-wrap: balance; }
+
+.whatIs { display: grid; grid-template-columns: 36% 1fr; gap: 60px; align-items: start; padding: 130px 0 10px; }
+.whatIs em { display: block; }
+.whatIs p { color: #263c49; font-size: clamp(20px, 1.75vw, 25px); line-height: 1.5; letter-spacing: -.025em; text-wrap: pretty; }
+.whatIs a { display: inline-flex; align-items: center; gap: 6px; margin-top: 24px; font-weight: 600; }
+.whatIs a:hover { color: var(--green); }
+.whatIs a svg { transition: transform .25s; }
+.whatIs a:hover svg { transform: translate(2px, -2px); }
+
+.steps {
+  --glow: #f3faf8;
+  margin-top: 130px;
+  padding: 92px 5% 88px;
+  text-align: center;
+  background: linear-gradient(#eaf6fd, #ecf8f3);
+  box-shadow: inset 0 0 0 1px #0d364a0f;
+}
+.stepList { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; max-width: 1100px; margin: 86px auto 48px; }
+.stepList article {
+  position: relative;
+  padding: 0 30px 34px;
+  border-radius: 24px;
+  background: var(--paper);
+  box-shadow: var(--lift);
+}
+/* The dashes run from one step's icon to the next, behind the cards. */
 .stepList article + article::before {
   content: "";
   position: absolute;
-  top: 28px;
-  width: 70%;
-  right: calc(65% + 20px);
-  border-top: 1px dashed #bdceca;
+  z-index: -1;
+  top: -14px;
+  right: calc(50% + 48px);
+  width: calc(100% - 70px);
+  height: 2px;
+  background: linear-gradient(90deg, #0ba671a6 55%, transparent 0) 0 0 / 14px 2px;
 }
-.stepIcon {
-  position: relative;
-  margin: 0 auto 22px;
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  background: var(--mint);
-  color: var(--green);
-  border-radius: 18px;
-}
+.stepIcon { position: relative; margin: -42px auto 24px; font-size: 13.5px; color: var(--green); }
 .stepIcon span {
   position: absolute;
-  top: -6px;
-  right: -6px;
+  top: -7px;
+  right: -7px;
   border-radius: 50%;
   background: var(--green);
   color: var(--paper);
-  width: 22px;
-  line-height: 22px;
-  font-size: 12px;
+  width: 25px;
+  line-height: 25px;
+  font-size: 13px;
   font-weight: 600;
 }
 .stepList h3 { font-size: 21px; font-weight: 600; margin-bottom: 10px; letter-spacing: -.035em; }
-.stepList p, .faq p { color: var(--muted); line-height: 1.65; font-size: 16px; text-wrap: pretty; }
+.stepList p, .faq p { color: var(--muted); line-height: 1.6; font-size: 16px; text-wrap: pretty; }
 .steps .primary { display: inline-flex; }
-.whatIs { display: grid; grid-template-columns: 40% 1fr; gap: 60px; align-items: start; padding: 100px 0 0; }
-.whatIs em { display: block; }
-.whatIs p { color: var(--muted); font-size: 19px; line-height: 1.65; text-wrap: pretty; }
-.whatIs a { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; font-weight: 600; }
-.whatIs a:hover { color: var(--green); }
-.faq { display: grid; grid-template-columns: 40% 1fr; gap: 60px; padding: 100px 0; }
+
+.faq { display: grid; grid-template-columns: 40% 1fr; gap: 50px; padding: 130px 0; }
+.faq h2 { position: sticky; top: 44px; align-self: start; }
 .faq em { display: block; }
-.faq details { border-bottom: 1px solid var(--line); }
-.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 22px 0; font-size: 18px; font-weight: 520; letter-spacing: -.025em; }
-.faq details:first-child summary { padding-top: 6px; }
+.faq details { border-radius: 18px; background: var(--soft); transition: background .25s, box-shadow .25s; }
+.faq details + details { margin-top: 10px; }
+.faq details:hover { background: #f0f5f6; }
+.faq details[open] { background: var(--paper); box-shadow: var(--lift); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 19px 22px; border-radius: inherit; font-size: 17.5px; font-weight: 520; letter-spacing: -.025em; }
 .page summary::-webkit-details-marker { display: none; }
+.faq summary svg { color: var(--green); transition: transform .3s cubic-bezier(.2, .8, .3, 1); }
 .faq details[open] svg { transform: rotate(45deg); }
-.faq p { padding: 0 18px 22px 0; scroll-margin-top: 115px; }
+.faq p { padding: 0 60px 22px 22px; scroll-margin-top: 115px; }
+
 .closing {
   --meadow: url(/landing/meadow.webp);
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: min(620px, 86svh);
+  padding: 80px 6% 150px;
   text-align: center;
-  padding: 100px 6% 145px;
-  background: linear-gradient(white, #ffffff3d 52%, transparent 80%), var(--meadow) center 61% / cover;
+  background: linear-gradient(#ffffff73, #ffffff24 50%, transparent 75%), var(--meadow) center 72% / cover;
 }
+.closingMark { font-size: clamp(12px, 1.05vw, 15px); padding: 1.3em; margin-bottom: 2em; }
+/* The sky behind this heading is darker than the panels, so its second half is too. */
+.closing em { color: #47606e; }
 .closing .primary { display: inline-flex; margin-top: 28px; }
+.floating { position: absolute; font-size: clamp(9px, 1.05vw, 15px); color: var(--green); }
+.floating > * { width: 50%; height: auto; }
+.floating:nth-of-type(1) { left: 15%; top: 24%; rotate: -8deg; }
+.floating:nth-of-type(2) { left: 24%; top: 56%; rotate: 6deg; color: #2c60af; }
+.floating:nth-of-type(3) { right: 15%; top: 22%; rotate: 8deg; color: #b86a00; }
+.floating:nth-of-type(4) { right: 24%; top: 55%; rotate: -6deg; color: #6947c5; }
+
 .footer { align-items: flex-start; justify-content: space-between; padding: 55px 0 68px; font-size: 14px; color: var(--muted); }
 .footer nav { display: grid; gap: 10px; }
 .footer h3 { color: var(--ink); font-weight: 600; margin-bottom: 5px; }
@@ -227,10 +224,7 @@
 .footer a { gap: 6px; }
 
 @media (max-width: 1100px) {
-  .preview { max-width: 100%; }
-  .header { height: 78px; }
   .nav { gap: 22px; }
-  .scene { height: 795px; }
   .faq, .whatIs { gap: 35px; }
 }
 @media (min-width: 851px) and (max-width: 1010px) {
@@ -242,7 +236,7 @@
   .nav > a[href="#calculator"] { display: none; }
 }
 @media (max-width: 850px) {
-  .header { height: 72px; }
+  .header { height: 70px; }
   .brand { font-size: 23px; }
   .brand span { width: 29px; }
   .nav { display: none; }
@@ -250,7 +244,7 @@
   .nav[data-mobile="true"] {
     display: block;
     top: 94%;
-    width: 100%;
+    width: calc(100% - 24px);
     max-height: 75dvh;
     overflow-y: auto;
   }
@@ -258,44 +252,39 @@
   .dropdown { position: static; box-shadow: none; grid-template-columns: repeat(2,1fr); padding: 0 0 10px; border-bottom: 1px solid var(--line); margin-bottom: 8px; max-height: none; }
   .nav a { display: block; padding: 10px; }
   .account { gap: 16px; }
-  .intro h1 { font-size: 8.3vw; }
-  .intro p { font-size: 17px; max-width: 490px; }
-  .stepList { gap: 15px; }
-  .stepList article + article::before { width: 60%; right: calc(70% + 7px); }
+  .stepList { gap: 14px; }
+  .stepList article { padding-inline: 18px; }
   .faq, .whatIs { grid-template-columns: 1fr; }
+  .faq h2 { position: static; }
   .faq em, .whatIs em { display: inline; }
 }
-@media (min-width: 1101px) and (max-height: 800px) {
-  .intro { margin-top: 34px; }
-  .intro h1 { font-size: min(6.5vw, 82px); }
-  .preview { margin-top: 46px; }
-  .scene { height: 780px; }
-}
 @media (max-width: 780px) {
-  .scene { height: 650px; }
-  .scene img { object-fit: cover; object-position: center 75%; }
   .closing { --meadow: url(/landing/meadow-mobile.webp); background-position: center 85%; }
 }
 @media (max-width: 680px) {
-  .scene { height: 578px; }
-  .intro { margin-top: 58px; }
-  .intro p { font-size: 16px; max-width: 420px; line-height: 1.5; }
-  .intro h1 { font-size: 8.55vw; line-height: 1.14; }
-  .intro em { font-size: 1.24em; }
-  .actions { gap: 9px; margin-top: 24px; }
-  .actions > * { min-height: 47px; font-size: 14px; gap: 7px; padding: 0 16px; }
-  .preview { margin: 44px -1.2vw 0; max-width: none; padding: 6px; border-radius: 23px; scroll-margin-top: 12px; }
+  .preview { width: calc(100% - 24px); margin-top: 44px; padding: 6px; border-radius: 23px; scroll-margin-top: 12px; }
   .tour { font-size: 12px; gap: 5px; padding: 9px 8px 9px 12px; }
-  .steps { padding: 80px 0 68px; }
-  .stepList { grid-template-columns: 1fr; gap: 40px; margin-inline: auto; max-width: 350px; }
-  .stepList article + article::before { display: none; }
-  .stepIcon { margin-bottom: 14px; }
-  .faq { padding: 60px 0; }
-  .whatIs { padding-top: 60px; gap: 20px; }
-  .whatIs p { font-size: 17px; }
-  .faq summary { font-size: 16px; }
-  .faq p { font-size: 15px; }
-  .closing { padding: 65px 6% 110px; }
+  .whatIs { padding: 84px 0 0; gap: 20px; }
+  .steps { margin-top: 84px; padding: 64px 20px 60px; }
+  .stepList { grid-template-columns: 1fr; gap: 62px; margin: 80px auto 38px; max-width: 380px; }
+  .stepList article { padding: 0 24px 28px; }
+  .stepIcon { margin-bottom: 18px; }
+  /* The cards are stacked, so the dashes run down between them. */
+  .stepList article + article::before {
+    top: -58px;
+    right: calc(50% - 1px);
+    width: 2px;
+    height: 14px;
+    background: linear-gradient(#0ba671a6 55%, transparent 0) 0 0 / 2px 7px;
+  }
+  .faq { padding: 84px 0; gap: 28px; }
+  .faq summary { font-size: 16px; padding: 16px 18px; gap: 16px; }
+  .faq p { font-size: 15px; padding: 0 18px 18px; }
+  .closing { min-height: 560px; padding: 60px 6% 190px; }
+  .floating:nth-of-type(1) { left: 7%; top: 9%; }
+  .floating:nth-of-type(2) { left: 13%; top: 66%; }
+  .floating:nth-of-type(3) { right: 7%; top: 11%; }
+  .floating:nth-of-type(4) { right: 13%; top: 68%; }
   .footer { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px 10px; font-size: 13px; }
   .footer > div { order: 1; }
 }
@@ -304,7 +293,7 @@
   .brand { font-size: 21px; gap: 5px; }
   .brand span { width: 26px; }
   .account { font-size: 14px; gap: 12px; }
-  .account .primary { min-height: 36px; padding: 0 14px; font-size: 13px; }
+  .account .primary { min-height: 36px; padding: 0 14px; font-size: 13px; border-radius: 11px; }
   .account .primary svg { display: none; }
   .account .dashboard svg { display: block; }
   .dropdown button { padding: 10px 5px; font-size: 13px; gap: 6px; }
@@ -313,10 +302,56 @@
   .account .primary { display: none; }
   /* Signed in there is no Log in link beside it, so the Dashboard button stays. */
   .account .dashboard { display: flex; }
-  .actions > * { font-size: 13px; padding: 0 12px; }
-  .actions .primary svg { display: none; }
   .dropdown { grid-template-columns: 1fr; }
 }
+
+/* ---------- Motion ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .closingMark { animation: bob 6s ease-in-out infinite; }
+  .floating { animation: bob 5.4s ease-in-out infinite; }
+  .floating:nth-of-type(2) { animation-duration: 6.6s; animation-delay: -2s; }
+  .floating:nth-of-type(3) { animation-duration: 6s; animation-delay: -3.4s; }
+  .floating:nth-of-type(4) { animation-duration: 7s; animation-delay: -1.2s; }
+
+  /* FAQ answers open smoothly where the browser can animate to an auto height. */
+  .faq details { interpolate-size: allow-keywords; }
+  .faq details::details-content {
+    height: 0;
+    overflow: clip;
+    opacity: 0;
+    transition: height .32s cubic-bezier(.2, .8, .3, 1), opacity .25s, content-visibility .32s allow-discrete;
+  }
+  .faq details[open]::details-content { height: auto; opacity: 1; }
+
+  /* Sections come in as they scroll into view. The scroll position drives the
+     animation, so without support, or without scripts, everything just shows. */
+  @supports (animation-timeline: view()) {
+    .preview {
+      animation: tilt linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 85%;
+      transform-origin: 50% 0;
+    }
+    .page h2, .whatIs > div, .stepList article, .faq details, .steps > a {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+    .preview h2 { animation: none; }
+    .stepList article:nth-child(2) { animation-range-end: cover 31%; }
+    .stepList article:nth-child(3) { animation-range-end: cover 38%; }
+    .stepList article + article::before {
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: cover 26% cover 48%;
+    }
+  }
+}
+@keyframes bob { 50% { transform: translateY(-.5em); } }
+@keyframes rise { from { opacity: 0; transform: translateY(44px); } }
+@keyframes tilt { from { opacity: .4; transform: perspective(1500px) rotateX(20deg) scale(.93); } }
+@keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
 /* "Chat on WhatsApp" tab pinned to the right edge of the landing page. The green
    is darker than WhatsApp's #25D366 so the white label stays readable (5:1). */
 .whatsappTab {
@@ -348,7 +383,8 @@
 .whatsappTab:hover { background: #116b32; padding-right: 15px; }
 .page .whatsappTab:focus-visible { outline-color: #0b2e1a; }
 @media (max-width: 780px) {
-  .whatsappTab { padding: 12px 9px; border-radius: 12px 0 0 12px; }
+  /* Lower on phones, so it doesn't open on top of the headline. */
+  .whatsappTab { top: 84%; padding: 12px 9px; border-radius: 12px 0 0 12px; }
   .whatsappTab span { display: none; }
 }
 @media print {

@@ -1,4 +1,5 @@
-﻿import {
+import type { CSSProperties } from "react";
+import {
   ArrowUpRight,
   Check,
   Clock3,
@@ -10,6 +11,7 @@
   Sparkles,
 } from "lucide-react";
 import type { Feature } from "./WorkspacePreview";
+import paper from "./paper.module.css";
 import styles from "./showcase.module.css";
 
 const highlights = [
@@ -39,7 +41,7 @@ const highlights = [
           <span className={styles.wave}>
             {[8, 16, 10, 22, 11, 27, 19, 9, 12, 22, 7, 8, 18, 12, 25, 16, 9, 5, 17, 24, 12, 20, 15, 8, 13, 6].map(
               (height, i) => (
-                <i key={i} style={{ height }} />
+                <i key={i} style={{ height, "--i": i } as CSSProperties} />
               ),
             )}
           </span>
@@ -93,7 +95,7 @@ export function FeatureShowcase({ open }: { open: (feature: Feature) => void }) 
       </h2>
       <div className={styles.tiles}>
         {highlights.map(({ feature, title, text, example }) => (
-          <article key={feature}>
+          <article key={feature} className={paper.folder}>
             <div aria-hidden="true" className={styles.art}>
               {example}
             </div>

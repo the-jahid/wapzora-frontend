@@ -1,4 +1,3 @@
-import { Fragment } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -25,6 +24,10 @@ import { aboutUrl, organization, organizationRef, website, websiteRef } from "..
 import { BlogHeader } from "../BlogHeader";
 import { Inline } from "../Inline";
 import { PostBody } from "../PostBody";
+import { PageIntro, TilesArt } from "../../PageIntro";
+import { SiteCta } from "../../SiteCta";
+import intro from "../../page-intro.module.css";
+import paper from "../../paper.module.css";
 import styles from "../blog.module.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -163,111 +166,107 @@ export default async function PostPage({ params }: Props) {
       />
       <BlogHeader lang={lang} />
       <main>
-        <article className={styles.article}>
-          <nav className={styles.breadcrumb} aria-label={text.breadcrumb}>
-            <ol>
-              <li>
-                <Link href="/">{text.home}</Link>
-              </li>
-              <li>
-                <Link href="/blog">{text.blog}</Link>
-              </li>
-            </ol>
-          </nav>
-          <header className={styles.postHeader}>
-            <span className={styles.kicker}>{post.section}</span>
-            <h1>{smart(post.title)}</h1>
-            <p className={styles.dek}>{smart(post.description)}</p>
-            <p className={styles.meta}>
-              <span>{text.byline(name)}</span>
-              <span>
-                {text.updated} <time dateTime={isoDate(post.updated)}>{displayDate(post.updated, lang)}</time>
-              </span>
-              <span>{text.minRead(readingMinutes(post))}</span>
-            </p>
-          </header>
-
-          <section className={styles.answer} aria-labelledby="short-answer">
-            <h2 id="short-answer" className={styles.answerLabel}>
-              {text.shortAnswer}
-            </h2>
-            <p>
-              <Inline text={post.answer} />
-            </p>
-          </section>
-
-          <section className={`${styles.box} ${styles.takeaways}`} aria-labelledby="key-takeaways">
-            <h2 id="key-takeaways" className={styles.boxTitle}>
-              {text.keyTakeaways}
-            </h2>
-            <ul>
-              {post.takeaways.map((takeaway) => (
-                <li key={takeaway}>
-                  <CircleCheck size={18} aria-hidden="true" />
+        <article>
+          <PageIntro art={<TilesArt />}>
+            <nav className={intro.breadcrumb} aria-label={text.breadcrumb}>
+              <ol>
+                <li>
+                  <Link href="/">{text.home}</Link>
+                </li>
+                <li>
+                  <Link href="/blog">{text.blog}</Link>
+                </li>
+              </ol>
+            </nav>
+            <header className={intro.title}>
+              <span className={intro.chip}>{post.section}</span>
+              <h1>{smart(post.title)}</h1>
+              <p className={intro.lead}>{smart(post.description)}</p>
+              <ul className={intro.meta}>
+                <li>{text.byline(name)}</li>
+                <li>
                   <span>
-                    <Inline text={takeaway} />
+                    {text.updated} <time dateTime={isoDate(post.updated)}>{displayDate(post.updated, lang)}</time>
                   </span>
                 </li>
-              ))}
-            </ul>
-          </section>
+                <li>{text.minRead(readingMinutes(post))}</li>
+              </ul>
+            </header>
+          </PageIntro>
 
-          <nav className={`${styles.box} ${styles.toc}`} aria-labelledby="on-this-page">
-            <h2 id="on-this-page" className={styles.boxTitle}>
-              {text.onThisPage}
-            </h2>
-            <ol>
-              {sections.map((section) => (
-                <li key={section.id}>
-                  <a href={`#${section.id}`}>{plainText(section.text)}</a>
-                </li>
-              ))}
-              <li>
-                <a href="#faq">{text.faq}</a>
-              </li>
-            </ol>
-          </nav>
-
-          <div className={styles.prose}>
-            <PostBody blocks={post.body} lang={lang} />
-          </div>
-
-          <aside className={styles.cta} aria-labelledby="try-wapzora">
-            <h2 id="try-wapzora">{text.ctaTitle}</h2>
-            <p>{text.ctaText(name)}</p>
-            <div className={styles.ctaActions}>
-              <Link href="/dashboard/chat" prefetch={false}>
-                {text.ctaStart} <ArrowRight size={17} aria-hidden="true" />
-              </Link>
-              <Link href="/#demo">{text.ctaDemo}</Link>
-            </div>
-          </aside>
-
-          <div className={styles.prose}>
-            <section className={styles.faq} aria-labelledby="faq">
-              <h2 id="faq">{text.faq}</h2>
-              {post.faqs.map((faq) => (
-                <Fragment key={faq.question}>
-                  <h3>{smart(faq.question)}</h3>
-                  <p>
-                    <Inline text={faq.answer} />
-                  </p>
-                </Fragment>
-              ))}
+          <div className={styles.article}>
+            <section className={styles.answer} aria-labelledby="short-answer">
+              <span className={`${paper.pin} ${styles.pin}`} aria-hidden="true" />
+              <h2 id="short-answer">{text.shortAnswer}</h2>
+              <p>
+                <Inline text={post.answer} />
+              </p>
             </section>
-            <section className={styles.sources} aria-labelledby="sources">
-              <h2 id="sources">{text.sources}</h2>
-              <ol>
-                {post.sources.map((source) => (
-                  <li key={source.url}>
-                    <a href={source.url} target="_blank" rel="noopener">
-                      {smart(source.title)}
-                    </a>{" "}
-                    ({source.publisher})
+
+            <section className={`${paper.folder} ${styles.box} ${styles.takeaways}`} aria-labelledby="key-takeaways">
+              <h2 id="key-takeaways" className={paper.tab}>
+                {text.keyTakeaways}
+              </h2>
+              <ul>
+                {post.takeaways.map((takeaway) => (
+                  <li key={takeaway}>
+                    <CircleCheck size={18} aria-hidden="true" />
+                    <span>
+                      <Inline text={takeaway} />
+                    </span>
                   </li>
                 ))}
-              </ol>
+              </ul>
             </section>
+
+            <nav className={`${paper.folder} ${styles.box} ${styles.toc}`} aria-labelledby="on-this-page">
+              <h2 id="on-this-page" className={paper.tab}>
+                {text.onThisPage}
+              </h2>
+              <ol>
+                {sections.map((section) => (
+                  <li key={section.id}>
+                    <a href={`#${section.id}`}>{plainText(section.text)}</a>
+                  </li>
+                ))}
+                <li>
+                  <a href="#faq">{text.faq}</a>
+                </li>
+              </ol>
+            </nav>
+
+            <div className={styles.prose}>
+              <PostBody blocks={post.body} lang={lang} />
+            </div>
+
+            <SiteCta title={text.ctaTitle} text={text.ctaText(name)} start={text.ctaStart} demo={text.ctaDemo} />
+
+            <div className={styles.prose}>
+              <section aria-labelledby="faq">
+                <h2 id="faq">{text.faq}</h2>
+                {post.faqs.map((faq) => (
+                  <div key={faq.question} className={styles.faqItem}>
+                    <h3>{smart(faq.question)}</h3>
+                    <p>
+                      <Inline text={faq.answer} />
+                    </p>
+                  </div>
+                ))}
+              </section>
+              <section className={styles.sources} aria-labelledby="sources">
+                <h2 id="sources">{text.sources}</h2>
+                <ol>
+                  {post.sources.map((source) => (
+                    <li key={source.url}>
+                      <a href={source.url} target="_blank" rel="noopener">
+                        {smart(source.title)}
+                      </a>{" "}
+                      ({source.publisher})
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            </div>
           </div>
         </article>
 
@@ -279,8 +278,8 @@ export default async function PostPage({ params }: Props) {
             </h2>
             <ul className={styles.relatedCards}>
               {related.map((item) => (
-                <li key={item.slug} className={styles.card}>
-                  <span className={styles.kicker}>{item.section}</span>
+                <li key={item.slug} className={`${paper.folder} ${styles.card}`}>
+                  <span className={paper.tab}>{item.section}</span>
                   <h3>
                     <Link href={postPath(item.slug)}>{smart(item.title)}</Link>
                   </h3>

@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import { Wrench } from "lucide-react";
 import { isoDate, smart } from "@/content/blog";
 import { latestToolUpdate, toolGroups, toolPath, tools, toolsDescription, toolsTitle } from "@/content/tools";
 import { siteConfig } from "@/lib/site";
 import { BlogHeader } from "../blog/BlogHeader";
 import blog from "../blog/blog.module.css";
+import { PageIntro, ToolsArt } from "../PageIntro";
 import { SiteFooter } from "../SiteFooter";
+import intro from "../page-intro.module.css";
+import paper from "../paper.module.css";
 import { organization, organizationRef, website, websiteRef } from "../structured-data";
 import { ToolCard } from "./ToolCard";
 import { JsonLd, ToolsCta } from "./ToolPage";
@@ -71,14 +75,23 @@ export default function ToolsIndex() {
       <JsonLd data={structuredData} />
       <BlogHeader onTools />
       <main>
-        <header className={blog.intro}>
-          <h1>
-            Free WhatsApp tools for <em>your business</em>
-          </h1>
-          <p>Write messages, send quotes, take orders and see how fast you reply. No sign-up.</p>
-        </header>
+        <PageIntro icon={<Wrench strokeWidth={1.8} />} art={<ToolsArt />}>
+          <header>
+            <h1>
+              Free WhatsApp tools for <em>your business</em>
+            </h1>
+            <p className={intro.lead}>
+              Write messages, send quotes, take orders and see how fast you reply. No sign-up.
+            </p>
+          </header>
+        </PageIntro>
         {toolGroups.map(({ group, heading }) => (
-          <section key={group} className={styles.group} aria-labelledby={`tools-${group.toLowerCase()}`}>
+          <section
+            key={group}
+            className={`${paper.folder} ${styles.folder}`}
+            data-group={group}
+            aria-labelledby={`tools-${group.toLowerCase()}`}
+          >
             <h2 id={`tools-${group.toLowerCase()}`}>{heading}</h2>
             <ul className={styles.cards}>
               {tools

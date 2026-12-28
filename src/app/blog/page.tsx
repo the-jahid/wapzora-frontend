@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, BookOpen } from "lucide-react";
 import {
   blogDescription,
   blogTitle,
@@ -21,6 +21,9 @@ import { siteConfig } from "@/lib/site";
 import { SiteFooter } from "../SiteFooter";
 import { organization, organizationRef, website, websiteRef } from "../structured-data";
 import { BlogHeader } from "./BlogHeader";
+import { BlogArt, PageIntro } from "../PageIntro";
+import intro from "../page-intro.module.css";
+import paper from "../paper.module.css";
 import styles from "./blog.module.css";
 
 const { name, url } = siteConfig;
@@ -99,8 +102,8 @@ function PostCards({ list, lang, heading: Heading }: { list: Post[]; lang: Lang;
   return (
     <ul className={styles.postList}>
       {list.map((post) => (
-        <li key={post.slug} className={styles.card}>
-          <span className={styles.kicker}>{post.section}</span>
+        <li key={post.slug} className={`${paper.folder} ${styles.card}`}>
+          <span className={paper.tab}>{post.section}</span>
           <Heading>
             <Link href={postPath(post.slug)}>{smart(post.title)}</Link>
           </Heading>
@@ -126,14 +129,16 @@ export default function BlogIndex() {
       />
       <BlogHeader onIndex />
       <main>
-        <header className={styles.intro}>
-          <h1>
-            WhatsApp guides for <em>small businesses</em>
-          </h1>
-          <p>{blogDescription}</p>
-        </header>
+        <PageIntro icon={<BookOpen strokeWidth={1.8} />} art={<BlogArt />}>
+          <header>
+            <h1>
+              WhatsApp guides for <em>small businesses</em>
+            </h1>
+            <p className={intro.lead}>{blogDescription}</p>
+          </header>
+        </PageIntro>
         <PostCards list={postsIn("en")} lang="en" heading="h2" />
-        {languageGuides.map(({ lang, id, headingId, title, intro }) => (
+        {languageGuides.map(({ lang, id, headingId, title, intro: about }) => (
           // A <section>, not a <div>: the site translator skips whole pages
           // that contain div[lang][translate="no"], and this page is English.
           <section
@@ -148,7 +153,7 @@ export default function BlogIndex() {
               {title[0]}
               <em>{title[1]}</em>
             </h2>
-            <p>{intro}</p>
+            <p>{about}</p>
             <PostCards list={postsIn(lang)} lang={lang} heading="h3" />
           </section>
         ))}

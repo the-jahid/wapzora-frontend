@@ -5,13 +5,15 @@ import { BrandMark } from "@/components/brand/BrandMark";
 import type { Lang } from "@/content/blog";
 import { menuLang, type MenuLang } from "@/content/blog/locale";
 import landing from "../landing.module.css";
+import { HeaderShell } from "./HeaderShell";
 import styles from "./blog.module.css";
 
 // The links lead to the English landing page, which the site translator shows
 // in the visitor's language; only the labels here follow the post.
-const labels: Record<MenuLang, { nav: string; features: string; useCases: string; tools: string; faq: string; logIn: string; start: string }> = {
+const labels: Record<MenuLang, { nav: string; menu: string; features: string; useCases: string; tools: string; faq: string; logIn: string; start: string }> = {
   en: {
     nav: "Main",
+    menu: "Menu",
     features: "Features",
     useCases: "Use cases",
     tools: "Free tools",
@@ -21,6 +23,7 @@ const labels: Record<MenuLang, { nav: string; features: string; useCases: string
   },
   "pt-BR": {
     nav: "Principal",
+    menu: "Menu",
     features: "Recursos",
     useCases: "Casos de uso",
     tools: "Ferramentas",
@@ -30,6 +33,7 @@ const labels: Record<MenuLang, { nav: string; features: string; useCases: string
   },
   "es-MX": {
     nav: "Principal",
+    menu: "Menú",
     features: "Funciones",
     useCases: "Casos de uso",
     tools: "Herramientas",
@@ -39,6 +43,7 @@ const labels: Record<MenuLang, { nav: string; features: string; useCases: string
   },
   "it-IT": {
     nav: "Principale",
+    menu: "Menu",
     features: "Funzionalità",
     useCases: "Casi d'uso",
     tools: "Strumenti",
@@ -51,30 +56,40 @@ const labels: Record<MenuLang, { nav: string; features: string; useCases: string
 export function BlogHeader({ onIndex = false, onTools = false, lang = "en" }: { onIndex?: boolean; onTools?: boolean; lang?: Lang }) {
   const text = labels[menuLang(lang)];
   return (
-    <header className={styles.header}>
-      <Link href="/" className={`${landing.brand} notranslate`}>
-        <span>
-          <BrandMark priority />
-        </span>
-        Wapzora
-      </Link>
-      <nav className={styles.nav} aria-label={text.nav}>
-        <Link href="/#features">{text.features}</Link>
-        <Link href="/#use-cases">{text.useCases}</Link>
-        <Link href="/blog" aria-current={onIndex ? "page" : undefined}>
-          Blog
+    <HeaderShell
+      navLabel={text.nav}
+      menuLabel={text.menu}
+      brand={
+        <Link href="/" className={`${landing.brand} notranslate`}>
+          <span>
+            <BrandMark priority />
+          </span>
+          Wapzora
         </Link>
-        <Link href="/tools" aria-current={onTools ? "page" : undefined}>
-          {text.tools}
-        </Link>
-        <Link href="/#faq">{text.faq}</Link>
-      </nav>
-      <div className={styles.account}>
-        <LogInLink>{text.logIn}</LogInLink>
-        <Link href="/dashboard/chat" prefetch={false} className={`${landing.primary} ${styles.headerCta}`}>
-          {text.start} <ArrowUpRight size={17} />
-        </Link>
-      </div>
-    </header>
+      }
+      links={
+        <>
+          <Link href="/#features">{text.features}</Link>
+          <Link href="/#use-cases">{text.useCases}</Link>
+          <Link href="/blog" aria-current={onIndex ? "page" : undefined}>
+            Blog
+          </Link>
+          <Link href="/tools" aria-current={onTools ? "page" : undefined}>
+            {text.tools}
+          </Link>
+          <Link href="/#faq">{text.faq}</Link>
+          {/* The bar has no room for this one on narrow phones. */}
+          <LogInLink className={styles.menuLogIn}>{text.logIn}</LogInLink>
+        </>
+      }
+      account={
+        <>
+          <LogInLink className={styles.barLogIn}>{text.logIn}</LogInLink>
+          <Link href="/dashboard/chat" prefetch={false} className={`${landing.primary} ${styles.headerCta}`}>
+            {text.start} <ArrowUpRight size={17} />
+          </Link>
+        </>
+      }
+    />
   );
 }

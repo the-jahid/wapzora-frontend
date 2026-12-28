@@ -9,7 +9,7 @@ export const whatIsWapzora =
   "Wapzora is a free, no-code AI chatbot maker for WhatsApp. It links to the WhatsApp number your business already uses and answers customers from your own catalog, prices and policies. It also takes orders in the chat, drafts follow-ups and alerts your team when a customer needs a person.";
 
 /** When the homepage or /about copy last changed, for the sitemap (YYYY-MM-DD). */
-export const landingUpdated = "2026-12-26";
+export const landingUpdated = "2026-12-28";
 
 export const questions = [
   {

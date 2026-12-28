@@ -24,8 +24,12 @@ Create a 3-column x 2-row rectangular contact sheet, exact 3:2 aspect ratio, SIX
 
 ## Business examples
 
+`public/landing/shops/`
+
+Since 28 December 2026 the examples are a street of ten shops. Each storefront is an SVG drawn in code on a 300 × 340 canvas, with the ground at the bottom edge and the space from 110 to 150 left clear for the shop's name. `tree.svg` and `lamp.svg` stand between them. To add a shop, add its drawing here and its text to `src/app/shop-examples.ts`; the drawing's file name is the shop's `id`.
+
 `public/landing/shops.webp`
 
-The built-in image generation tool created a panorama. The three shop buttons each show one third of the same WebP.
+The first version of the section, no longer shown. The built-in image generation tool created this panorama, and three shop buttons each showed one third of it.
 
 A very wide horizontal panoramic illustration, a precise triptych of THREE EQUALLY WIDE square panels, edge to edge NO margins, NO borders or lines, no white space. Exactly 3:1 aspect ratio. Each third is a distinct illustrated shop storefront seen up close and straight on from the street at eye level. All three are set on the same charming sunny shopping street, same scale. Each storefront centered in its own square, full bleed. Elegant storybook hand-painted Japanese anime landscape background, gouache, beautiful light and warm sunshine, richly textured and lush, atmospheric shadows from trees, full of fine details. Each shop has a richly decorated awning across the upper quarter, large beautiful glass display windows reflecting blue sky, pots of greenery and abundant merchandise at street level, vines and hanging baskets on top. Strong beautiful composition, inspiring entrepreneurs. Left third: dreamy flower shop with a striped sage green and creamy white awning, deep teal paneled wood doors and a profusion of pink garden roses, bright yellow sunflowers, and pale peonies in metal buckets, bouquets spill out onto sidewalk. Center third: French artisan bakery with a warm golden ochre stripe awning, warm caramel timber frame, hanging pendant lights, overflowing baskets and shelves of crusty baguettes and sourdough breads and croissants in window. Right third: elegant fashion boutique with a dusty pale pink scalloped awning, a powder blue door, summer dresses on hangers, and clearly visible headless dress forms displaying beautiful light sundresses behind shop glass. NO LETTERING or text or labels anywhere, no signs, no humans, no vehicles, no logos, no typography, no graphics.
