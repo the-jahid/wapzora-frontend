@@ -5,7 +5,7 @@ export const whatsappChatbotForEcommerce: Post = {
   title: "WhatsApp chatbot for ecommerce: answer product questions, take orders and recover lost sales",
   seoTitle: "WhatsApp Chatbot for Ecommerce (Free, No Code)",
   description:
-    "A free WhatsApp chatbot for ecommerce answers product, size and shipping questions, takes orders in chat and follows up on lost sales. Setup and templates.",
+    "A free WhatsApp chatbot for ecommerce answers product and shipping questions, takes orders and recovers sales. Plus how to sell on WhatsApp Business free.",
   section: "Ecommerce",
   keywords: [
     "whatsapp chatbot for ecommerce",
@@ -16,6 +16,10 @@ export const whatsappChatbotForEcommerce: Post = {
     "whatsapp chatbot for online store",
     "whatsapp integration for ecommerce",
     "whatsapp order status chatbot",
+    "how to sell on whatsapp business",
+    "how to sell on whatsapp for free",
+    "ecommerce chatbot examples",
+    "whatsapp business e commerce",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -23,13 +27,13 @@ export const whatsappChatbotForEcommerce: Post = {
     { name: "E-commerce", sameAs: "https://en.wikipedia.org/wiki/E-commerce" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "A WhatsApp chatbot for ecommerce answers shoppers' questions about products, sizes, stock, shipping and returns, takes orders in the chat and follows up with people who asked but didn't buy. Wapzora is a free, no-code option: upload your product catalog, link your store's WhatsApp number, and the AI agent starts answering in about a minute.",
   takeaways: [
     "Most online carts never become orders: Baymard Institute's average of 50 studies puts cart abandonment at 70.22%. A quick answer on WhatsApp can clear up the doubt that stops a sale.",
     "Upload your catalog as a CSV file with names, prices, sizes, colors, stock and links, so the chatbot answers from facts.",
-    "The chatbot can take orders in the chat and save them to a dashboard, which matters now that WhatsApp is removing order tools from the Business app.",
+    "The chatbot can take orders in the chat and save them to a dashboard, which matters now that WhatsApp has removed order tools from the Business app.",
     "If your store has an API, an API Request tool lets the chatbot look up an order, so “where is my order?” gets an instant answer.",
     "Wapzora is free and needs no code. It runs on the WhatsApp number your shoppers already message.",
   ],
@@ -109,7 +113,7 @@ export const whatsappChatbotForEcommerce: Post = {
     { type: "h2", id: "orders", text: "How to take orders in the chat" },
     {
       type: "p",
-      text: "Shoppers can still browse your WhatsApp catalog and send a cart. But since November 15, 2026, WhatsApp has been [removing order tools from the Business app](https://faq.whatsapp.com/945451233102323), including the **Orders** tab and the built-in actions for accepting carts and updating order status. You now confirm and track orders yourself.",
+      text: "Shoppers can still browse your WhatsApp catalog and send a cart. But WhatsApp [removed order tools from the Business app](https://faq.whatsapp.com/945451233102323) between November 15 and December 28, 2026, including the **Orders** tab and the built-in actions for accepting carts and updating order status. You now confirm and track orders yourself.",
     },
     {
       type: "p",
@@ -169,6 +173,47 @@ export const whatsappChatbotForEcommerce: Post = {
       text: "Follow up only with people who messaged you, and stop when someone asks. WhatsApp has [tested a limit on messages that get no reply](https://techcrunch.com/2025/10/17/whatsapp-will-curb-the-number-of-messages-people-and-businesses-can-send-without-a-response/), so one helpful message beats three reminders.",
     },
 
+    { type: "h2", id: "sell-on-whatsapp", text: "How to sell on WhatsApp Business for free, in 6 steps" },
+    {
+      type: "p",
+      text: "You can start selling before you have a website, and a chatbot is the last step, not the first. This order works for a new shop:",
+    },
+    {
+      type: "ol",
+      items: [
+        "**Set up the free WhatsApp Business app.** Fill in your description, hours, address and return policy, because buyers check whether you're real.",
+        "**Add 10 to 20 products to the catalog,** with one clear photo, the price and the sizes or options in stock.",
+        "**Give people a way in.** Add your WhatsApp link to your Instagram bio, your packaging and your website.",
+        "**Post to your status with a price.** “New in: linen shirt, [price], sizes S to XL. Reply to reserve” sells better than a photo alone.",
+        "**Confirm every order in writing.** Repeat the items, address, total and delivery day before you take payment. Our guide to [taking orders on WhatsApp](/blog/how-to-take-orders-on-whatsapp) has the message.",
+        "**Add the chatbot when questions repeat.** Once you type the same size and shipping answers every day, let the AI answer them.",
+      ],
+    },
+    { type: "h3", text: "Ecommerce chatbot examples" },
+    {
+      type: "table",
+      caption: "What an ecommerce chatbot says on WhatsApp",
+      head: ["The shopper writes", "The chatbot replies"],
+      rows: [
+        [
+          "“Does this run small?”",
+          "“It's a slim fit. If you're between sizes, most people take the larger one. What size do you usually wear?”",
+        ],
+        [
+          "“How long to get it to [city]?”",
+          "“Delivery to [city] takes [number] days and costs [fee]. Would you like me to note your order?”",
+        ],
+        [
+          "A screenshot from your Instagram",
+          "“That's the [product], [price]. We have it in black and sand. Which one would you like?”",
+        ],
+        [
+          "“It arrived broken”",
+          "“I'm sorry. Could you send a photo? I'm passing this to our team now so they can fix it.”",
+        ],
+      ],
+    },
+
     { type: "h2", id: "templates", text: "WhatsApp message templates for online stores" },
     {
       type: "p",
@@ -219,7 +264,7 @@ export const whatsappChatbotForEcommerce: Post = {
           "Free",
           "Minutes",
           "Catalog, carts, quick replies and labels",
-          "Fixed replies only; order tools are leaving the app",
+          "Fixed replies only; order tools have left the app",
         ],
         [
           "Meta Business Agent",
@@ -306,6 +351,16 @@ export const whatsappChatbotForEcommerce: Post = {
       answer:
         "Yes. Wapzora connects as a linked device, like WhatsApp Web, so you keep your number, your chats and the app on your phone. You can reply to any chat yourself and pause the AI in a chat when you take over.",
     },
+    {
+      question: "How can I sell on WhatsApp for free?",
+      answer:
+        "Use the free WhatsApp Business app with a catalog, share your chat link where customers already see you, and confirm each order and payment in the chat. Add Wapzora, which is also free, when you want AI to answer questions and save orders for you.",
+    },
+    {
+      question: "Do I need a website to sell on WhatsApp?",
+      answer:
+        "No. A catalog, clear prices, a delivery policy and a trusted payment method are enough to start. A website helps later, when you want card checkout and people finding you on Google.",
+    },
   ],
   sources: [
     {
@@ -339,5 +394,12 @@ export const whatsappChatbotForEcommerce: Post = {
       url: "https://whatsappbusiness.com/policy/",
     },
   ],
-  related: ["how-to-take-orders-on-whatsapp", "whatsapp-follow-up-messages", "whatsapp-chatbot-for-restaurants"],
+  related: [
+    "how-to-take-orders-on-whatsapp",
+    "whatsapp-follow-up-messages",
+    "whatsapp-chatbot-for-restaurants",
+    "whatsapp-chatbot-for-retail-stores",
+    "whatsapp-chatbot-for-boutiques",
+    "chatgpt-whatsapp-business",
+  ],
 };

@@ -6,7 +6,7 @@ export const chatbotWhatsappParaEscolas: Post = {
   title: "Chatbot para escolas: responda às famílias no WhatsApp e agende visitas na época de matrícula",
   seoTitle: "Chatbot para escolas no WhatsApp (grátis)",
   description:
-    "Um chatbot para escolas responde sobre vagas, mensalidade e documentos no WhatsApp, agenda visitas e faz follow-up na campanha de matrícula. Grátis.",
+    "Um chatbot para escolas responde sobre vagas e mensalidade no WhatsApp e agenda visitas. Com mensagens para pais de alunos o ano todo. Grátis.",
   section: "Escolas",
   keywords: [
     "chatbot para escolas",
@@ -16,6 +16,11 @@ export const chatbotWhatsappParaEscolas: Post = {
     "mensagem de rematrícula",
     "como captar alunos para escola particular",
     "mensagem para pais de alunos",
+    "mensagem para pais de alunos início do ano letivo",
+    "mensagem para pais de alunos final de ano",
+    "mensagem para pais de alunos agradecimento",
+    "texto para campanha de matrícula escolar",
+    "mensagem para pais de alunos da educação infantil",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +29,7 @@ export const chatbotWhatsappParaEscolas: Post = {
     { name: "Matrícula escolar" },
   ],
   published: "2026-12-25",
-  updated: "2026-12-25",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para escolas responde às famílias sobre séries, vagas, horários, mensalidade, documentos e uniforme, envia o calendário e a proposta pedagógica, anota pedidos de visita e de matrícula e passa para a secretaria tudo o que envolve um aluno específico. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe as informações da escola, conecta o número da secretaria e começa em cerca de um minuto.",
   takeaways: [
@@ -235,6 +240,61 @@ export const chatbotWhatsappParaEscolas: Post = {
       ],
     },
 
+    { type: "h2", id: "mensagens-pais", text: "Mensagem para pais de alunos: 10 modelos para o ano todo" },
+    {
+      type: "p",
+      text: "Os pais leem no ônibus ou entre duas reuniões. Coloque a data e o que eles precisam fazer logo na primeira linha, e guarde o carinho para o fim.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Volta às aulas",
+          text: "Queridas famílias, as aulas voltam em [data], às [hora]. No primeiro dia, tragam [itens]. Os professores recebem as crianças na porta da sala. Que seja um ano lindo para todos!",
+        },
+        {
+          label: "Adaptação na educação infantil",
+          text: "Oi, [nome]! Na primeira semana, [criança] fica das [hora] às [hora], com alguém da família por perto. Chorar na despedida é comum. A gente manda notícias no meio da manhã.",
+        },
+        {
+          label: "Boas-vindas à família nova",
+          text: "Sejam bem-vindos à [escola], família [sobrenome]! A professora de [criança] é a [nome]. Dúvidas do dia a dia, falem por aqui. Assuntos delicados, marcamos uma conversa.",
+        },
+        {
+          label: "Convite para reunião",
+          text: "Famílias da turma [turma]: reunião em [data], às [hora], em [local]. Vamos falar de [assunto]. Quem não puder vir recebe o resumo no dia seguinte.",
+        },
+        {
+          label: "Criança que faltou",
+          text: "Oi, [nome]! [Criança] não veio hoje. Está tudo bem? Se for ficar em casa mais dias, me avise para a professora separar as atividades.",
+        },
+        {
+          label: "Boa notícia",
+          text: "Oi, [nome]! Passei só para contar que [criança] hoje [conquista]. Ficamos orgulhosos e achamos que vocês iam gostar de saber.",
+        },
+        {
+          label: "Dia da Família",
+          text: "Famílias, no dia [data] a escola é de vocês! Teremos [atividades], das [hora] às [hora]. Cada criança preparou uma surpresa. Contamos com um adulto por aluno.",
+        },
+        {
+          label: "Festa junina",
+          text: "Arraiá marcado: [data], das [hora] às [hora]. A turma [turma] dança às [hora]. Cada família traz [prato]. Traje caipira é bem-vindo, mas não é obrigatório.",
+        },
+        {
+          label: "Agradecimento no fim do ano",
+          text: "Queridas famílias, obrigado por mais um ano. Vimos cada criança crescer, e isso só acontece com vocês ao nosso lado. As aulas terminam em [data] e a secretaria atende até [data].",
+        },
+        {
+          label: "Natal e férias",
+          text: "Boas festas, famílias! A escola fecha em [data] e volta em [data]. Descansem, brinquem e leiam uma boa história juntos. Até o ano que vem!",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Assuntos de um aluno só vão na conversa particular, nunca no grupo da turma. E a boa notícia vale o minuto que leva: é a mensagem que as famílias menos esperam da escola.",
+    },
+
     { type: "h2", id: "follow-up", text: "Como retomar famílias que não responderam" },
     {
       type: "p",
@@ -310,6 +370,16 @@ export const chatbotWhatsappParaEscolas: Post = {
       answer:
         "Que a escola quer conhecer a criança, e chama a coordenação. Pela Lei 13.146/2015, a escola particular não pode cobrar valores adicionais de alunos com deficiência. Por isso o robô nunca fala em custo extra nem em falta de vaga por causa de um laudo.",
     },
+    {
+      question: "O que escrever para os pais no início do ano letivo?",
+      answer:
+        "A data e o horário da volta, o que levar no primeiro dia, quem recebe as crianças e por onde falar com a escola. Por exemplo: “As aulas voltam em [data], às [hora]. No primeiro dia, tragam [itens]. Os professores recebem as crianças na porta da sala.”",
+    },
+    {
+      question: "Qual mensagem de agradecimento enviar aos pais no final do ano?",
+      answer:
+        "Uma curta e verdadeira, com as datas de encerramento. Por exemplo: “Obrigado por mais um ano. Vimos cada criança crescer, e isso só acontece com vocês ao nosso lado. As aulas terminam em [data].”",
+    },
   ],
   sources: [
     { title: "Censo Escolar 2025: para ir além da cobertura dos números gerais", publisher: "Jeduca, com dados do MEC e do Inep", url: "https://jeduca.org.br/noticia/censo-escolar-2025-para-ir-alem-da-cobertura-dos-numeros-gerais" },
@@ -319,5 +389,12 @@ export const chatbotWhatsappParaEscolas: Post = {
     { title: "About using Meta Business Agent to chat with customers", publisher: "WhatsApp Help Center", url: "https://faq.whatsapp.com/291930066973116" },
     { title: "Upcoming pricing updates for Meta Business Agent, service and utility messages", publisher: "Meta for Developers", url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/" },
   ],
-  related: ["chatbot-whatsapp-para-academia", "chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-agencia-de-viagens"],
+  related: [
+    "chatbot-whatsapp-para-academia",
+    "chatbot-whatsapp-para-contabilidade",
+    "chatbot-whatsapp-para-agencia-de-viagens",
+    "chatbot-whatsapp-para-provedor-de-internet",
+    "chatbot-whatsapp-para-advogados",
+    "chatbot-whatsapp-para-hotel",
+  ],
 };

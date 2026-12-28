@@ -2,8 +2,9 @@
 // renders the article, its structured data and the Markdown copy in /llms-full.txt.
 //
 // Inline text supports two Markdown marks: **bold** and [label](url). Links that
-// start with "/" are internal. Message templates are plain text: they are copied
-// into WhatsApp as written.
+// start with "/" are internal, and "#id" links to an h2 on the same page. Marks
+// don't nest: a link inside **bold** prints its brackets. Message templates are
+// plain text: they are copied into WhatsApp as written.
 
 export type Block =
   | { type: "h2"; id: string; text: string }

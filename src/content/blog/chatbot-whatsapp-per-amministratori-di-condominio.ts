@@ -6,7 +6,7 @@ export const chatbotWhatsappPerAmministratoriDiCondominio: Post = {
   title: "Chatbot per amministratori di condominio: segnalazioni, guasti e domande dei condòmini su WhatsApp",
   seoTitle: "Chatbot WhatsApp per amministratori di condominio",
   description:
-    "Un chatbot WhatsApp per amministratori di condominio risponde ai condòmini, registra i guasti con foto e avvisa in caso di urgenza. Gratis e senza codice.",
+    "Un chatbot WhatsApp per amministratori di condominio registra i guasti e risponde ai condòmini. Con avvisi e regolamento del gruppo da copiare. Gratis.",
   section: "Condominio",
   keywords: [
     "chatbot per amministratori di condominio",
@@ -17,6 +17,10 @@ export const chatbotWhatsappPerAmministratoriDiCondominio: Post = {
     "gruppo whatsapp condominio",
     "convocazione assemblea condominiale whatsapp",
     "amministratore di condominio non risponde",
+    "regolamento gruppo whatsapp condominio",
+    "messaggio ai condomini per lavori di ristrutturazione",
+    "convocazione assemblea condominiale tramite whatsapp",
+    "avviso ai condomini",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://it.wikipedia.org/wiki/WhatsApp" },
@@ -26,7 +30,7 @@ export const chatbotWhatsappPerAmministratoriDiCondominio: Post = {
     { name: "Assemblea di condominio", sameAs: "https://it.wikipedia.org/wiki/Assemblea_di_condominio" },
   ],
   published: "2026-12-21",
-  updated: "2026-12-21",
+  updated: "2026-12-28",
   answer:
     "Un chatbot per amministratori di condominio è un assistente sul WhatsApp dello studio che risponde ai condòmini su rate, IBAN, orari e regolamento, registra le segnalazioni di guasti con la foto e avvisa subito l'amministratore o il manutentore quando c'è un'urgenza. Non sostituisce PEC e raccomandata per le convocazioni. Con Wapzora, una piattaforma per creare chatbot con IA su WhatsApp, gratis e senza codice, lo studio lo configura in circa un minuto sul numero che usa già.",
   takeaways: [
@@ -245,6 +249,51 @@ export const chatbotWhatsappPerAmministratoriDiCondominio: Post = {
       ],
     },
 
+    { type: "h2", id: "regolamento-gruppo", text: "Regolamento del gruppo WhatsApp del condominio: 8 regole" },
+    {
+      type: "p",
+      text: "Un gruppo senza regole diventa una bacheca di litigi in due settimane. Fissa queste nella descrizione del gruppo e chiedi a ognuno di accettarle prima di entrare:",
+    },
+    {
+      type: "ol",
+      items: [
+        "**Si entra solo se si vuole.** Il numero di telefono diventa visibile a tutti: chiedi il consenso prima di aggiungere qualcuno.",
+        "**Solo avvisi utili a tutti:** acqua, luce, ascensore, pulizie, lavori, sicurezza.",
+        "**I guasti si segnalano allo studio,** non nel gruppo, così vengono registrati.",
+        "**Niente nomi di chi è in ritardo con le rate,** nemmeno per allusione.",
+        "**Niente foto di persone, targhe o minori.**",
+        "**Niente offese.** Anche un messaggio cancellato può essere già stato letto e salvato.",
+        "**Silenzio dalle 21 alle 8,** tranne emergenze.",
+        "**Il gruppo non decide nulla.** Lavori, spese e regole si votano in assemblea, e le convocazioni arrivano con i canali previsti dalla legge.",
+      ],
+    },
+    { type: "h3", text: "Avvisi e messaggi ai condòmini da copiare" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Lavori in un appartamento",
+          text: "Gentili condòmini, dal [data] al [data] nell'appartamento al piano [piano] ci saranno lavori di ristrutturazione, nei giorni feriali dalle [ora] alle [ora]. I lavori più rumorosi sono previsti il [data]. Per problemi: [nome], [numero].",
+        },
+        {
+          label: "Ascensore fermo",
+          text: "L'ascensore della scala [scala] è fermo dalle [ora]. Il tecnico arriva entro le [ora]. Se qualcuno ha bisogno di aiuto con la spesa o con le scale, scriva qui. Aggiorneremo appena riparte.",
+        },
+        {
+          label: "Interruzione dell'acqua",
+          text: "Il [data], dalle [ora] alle [ora], mancherà l'acqua per lavori alla colonna. Consigliamo di fare scorta la sera prima e di chiudere i rubinetti per evitare allagamenti al ritorno.",
+        },
+        {
+          label: "Pulizie e parti comuni",
+          text: "Ricordiamo che bici, passeggini e scatole non possono restare nell'androne: le vie di fuga devono rimanere libere. Chi non sa dove metterli scriva allo studio e cerchiamo una soluzione.",
+        },
+        {
+          label: "Fine lavori",
+          text: "I lavori a [parte dell'edificio] sono finiti. Se nota un difetto, mandi una foto allo studio entro il [data], così lo segnaliamo all'impresa. Grazie per la pazienza.",
+        },
+      ],
+    },
+
     { type: "h2", id: "opzioni", text: "Gruppo WhatsApp, app per condomini o chatbot: cosa conviene" },
     {
       type: "table",
@@ -313,6 +362,16 @@ export const chatbotWhatsappPerAmministratoriDiCondominio: Post = {
       question: "Quanto costa un chatbot per un amministratore di condominio?",
       answer:
         "Wapzora è gratis. Le app per condomini dei gestionali sono spesso incluse nel canone o a pagamento, e servono soprattutto per documenti e rendiconti.",
+    },
+    {
+      question: "Come scrivere un regolamento per il gruppo WhatsApp del condominio?",
+      answer:
+        "Bastano otto righe: ingresso volontario, solo avvisi utili a tutti, guasti allo studio, niente nomi dei morosi, niente foto di persone, niente offese, orari di silenzio e nessuna decisione presa in chat. Mettile nella descrizione del gruppo e falle accettare prima dell'ingresso.",
+    },
+    {
+      question: "Come avvisare i condòmini di lavori di ristrutturazione?",
+      answer:
+        "Indica piano, date, orari, giorni più rumorosi e un contatto. Per esempio: “Dal [data] al [data] ci saranno lavori al piano [piano], nei giorni feriali dalle [ora] alle [ora]. Per problemi: [nome], [numero].” Affiggi l'avviso anche in bacheca, perché non tutti sono nel gruppo.",
     },
   ],
   sources: [

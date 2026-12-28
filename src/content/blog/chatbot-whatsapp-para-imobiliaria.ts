@@ -3,10 +3,10 @@ import type { Post } from "./types";
 export const chatbotWhatsappParaImobiliaria: Post = {
   slug: "chatbot-whatsapp-para-imobiliaria",
   lang: "pt-BR",
-  title: "Chatbot para imobiliária no WhatsApp: atenda cada lead na hora, de graça",
+  title: "Chatbot para imobiliária: como usar no WhatsApp Business para atender cada lead na hora",
   seoTitle: "Chatbot para imobiliária e corretores no WhatsApp",
   description:
-    "Um chatbot de WhatsApp para imobiliária responde leads sobre os imóveis, qualifica o interesse e registra pedidos de visita. Configure grátis, sem código.",
+    "Como usar um chatbot no WhatsApp Business no mercado imobiliário: responder leads, qualificar, registrar visitas e um script para corretor. Grátis.",
   section: "Imobiliárias",
   keywords: [
     "chatbot para imobiliária",
@@ -17,6 +17,11 @@ export const chatbotWhatsappParaImobiliaria: Post = {
     "crm imobiliário",
     "mensagem para whatsapp corretor de imóveis",
     "automação whatsapp imobiliária",
+    "como usar o chatbot do whatsapp business no mercado imobiliário",
+    "script para whatsapp corretor de imóveis",
+    "whatsapp business para corretor de imóveis",
+    "mensagem de saudação whatsapp para corretor de imóveis",
+    "melhor ia para imobiliária",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -25,7 +30,7 @@ export const chatbotWhatsappParaImobiliaria: Post = {
     { name: "Mercado imobiliário", sameAs: "https://pt.wikipedia.org/wiki/Mercado_imobili%C3%A1rio" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para imobiliária responde o lead na hora sobre preço, bairro, metragem, condomínio e condições de cada imóvel, entende o que a pessoa procura (compra ou aluguel, região, faixa de preço) e registra o pedido de visita para o corretor confirmar. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe a planilha de imóveis, conecta o número da imobiliária e começa em cerca de um minuto.",
   takeaways: [
@@ -63,6 +68,36 @@ export const chatbotWhatsappParaImobiliaria: Post = {
     {
       type: "p",
       text: "O WhatsApp já é o principal canal de comunicação e vendas de 82% dos pequenos negócios brasileiros, segundo o [Sebrae](https://agenciasebrae.com.br/dados/whatsapp-se-consolida-nas-vendas-on-line-enquanto-facebook-e-lojas-proprias-perdem-folego/). É ali que o cliente espera ser atendido, inclusive quando procura imóvel.",
+    },
+
+    { type: "h2", id: "mercado-imobiliario", text: "Como usar o chatbot do WhatsApp Business no mercado imobiliário" },
+    {
+      type: "p",
+      text: "O WhatsApp Business sozinho manda mensagens fixas. Para conversar sobre imóveis, você liga um chatbot com IA ao mesmo número. Na prática, ele entra em cinco momentos do funil:",
+    },
+    {
+      type: "table",
+      caption: "O chatbot em cada etapa da venda ou do aluguel",
+      head: ["Etapa", "O que o chatbot faz", "O que fica com o corretor"],
+      rows: [
+        [
+          "Chegada do lead",
+          "Responde na hora ao “ainda está disponível?”, com valor e características",
+          "Nada: o lead não espera",
+        ],
+        [
+          "Qualificação",
+          "Pergunta compra ou aluguel, região, faixa de preço e prazo, uma coisa de cada vez",
+          "Ler o resumo antes de ligar",
+        ],
+        ["Visita", "Anota o imóvel e os horários preferidos", "Confirmar com o proprietário"],
+        ["Proposta", "Avisa que valores e condições são com o corretor", "Negociar"],
+        ["Pós-visita", "Prepara um follow-up com o imóvel que a pessoa viu", "Revisar e enviar"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Comece pelo primeiro momento. Um arquivo com código, endereço, valor, condomínio, quartos e vagas de cada imóvel já responde a maior parte das primeiras mensagens.",
     },
 
     { type: "h2", id: "o-que-faz", text: "O que o chatbot da imobiliária faz" },
@@ -271,6 +306,28 @@ export const chatbotWhatsappParaImobiliaria: Post = {
       ],
     },
 
+    { type: "h2", id: "script-corretor", text: "Script de WhatsApp para corretor de imóveis" },
+    {
+      type: "p",
+      text: "Este roteiro serve para você e para o chatbot. Cada passo faz uma pergunta só, e o próximo depende da resposta:",
+    },
+    {
+      type: "ol",
+      items: [
+        "**Responda o que a pessoa perguntou.** “Está disponível, sim. R$ [valor], com [quartos] quartos e [vagas] vaga(s).”",
+        "**Descubra o motivo.** “É para morar ou para investir?”",
+        "**Entenda o limite.** “Até que valor, com condomínio, fica confortável para você?”",
+        "**Pergunte o prazo.** “Você precisa se mudar até quando?”",
+        "**Ofereça duas opções, não dez.** “Com isso, separei estes dois. Qual faz mais sentido?”",
+        "**Convide para a visita com horários.** “Consigo te mostrar na quinta às 18h ou no sábado às 10h. Qual prefere?”",
+        "**Feche a conversa.** “Combinado. Te mando a localização no dia.”",
+      ],
+    },
+    {
+      type: "p",
+      text: "Se a pessoa sumir entre um passo e outro, retome pelo último ponto da conversa. “Oi, tudo bem?” sem assunto quase nunca recebe resposta.",
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para imobiliária" },
     {
       type: "table",
@@ -370,6 +427,16 @@ export const chatbotWhatsappParaImobiliaria: Post = {
       answer:
         "Sim. O Wapzora se conecta ao seu WhatsApp ou WhatsApp Business pelos **Dispositivos conectados**, como o WhatsApp Web. Você continua usando o celular normalmente e pode assumir qualquer conversa.",
     },
+    {
+      question: "Como usar o chatbot do WhatsApp Business no mercado imobiliário?",
+      answer:
+        "Ligue um chatbot com IA ao número da imobiliária, suba a lista de imóveis com valores e características, escreva as perguntas de qualificação e defina quando chamar o corretor. Ele responde aos leads na hora e registra pedidos de visita. O corretor confirma e negocia.",
+    },
+    {
+      question: "Qual é um bom script de WhatsApp para corretor de imóveis?",
+      answer:
+        "Responda primeiro à pergunta do lead, depois descubra o motivo, o limite de valor e o prazo, ofereça duas opções e convide para a visita com dois horários. Uma pergunta por mensagem funciona melhor do que um formulário.",
+    },
   ],
   sources: [
     {
@@ -413,5 +480,12 @@ export const chatbotWhatsappParaImobiliaria: Post = {
       url: "https://whatsappbusiness.com/policy/",
     },
   ],
-  related: ["chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-loja-de-roupas", "chatbot-whatsapp-para-delivery"],
+  related: [
+    "chatbot-whatsapp-para-advogados",
+    "chatbot-whatsapp-para-corretora-de-seguros",
+    "chatbot-whatsapp-para-concessionaria",
+    "chatbot-whatsapp-para-hotel",
+    "chatbot-whatsapp-para-contabilidade",
+    "chatbot-whatsapp-para-loja-de-roupas",
+  ],
 };

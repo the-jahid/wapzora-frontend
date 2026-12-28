@@ -6,7 +6,7 @@ export const chatbotWhatsappPerHotel: Post = {
   title: "Chatbot per hotel e B&B: rispondi agli ospiti su WhatsApp nella loro lingua e aumenta le prenotazioni dirette",
   seoTitle: "Chatbot per hotel e B&B su WhatsApp, gratis",
   description:
-    "Un chatbot per hotel, B&B e case vacanza risponde agli ospiti su WhatsApp nella loro lingua e raccoglie richieste di prenotazione per la reception. Gratis.",
+    "Un chatbot per hotel, B&B e case vacanza risponde agli ospiti su WhatsApp nella loro lingua. Con messaggi di benvenuto per B&B pronti da copiare. Gratis.",
   section: "Hotel e B&B",
   keywords: [
     "chatbot per hotel",
@@ -17,6 +17,9 @@ export const chatbotWhatsappPerHotel: Post = {
     "chatbot ai per hotel",
     "messaggio di benvenuto per ospiti hotel",
     "self check in b&b",
+    "messaggio di benvenuto b&b",
+    "messaggio di benvenuto casa vacanze",
+    "messaggio conferma prenotazione b&b",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://it.wikipedia.org/wiki/WhatsApp" },
@@ -26,7 +29,7 @@ export const chatbotWhatsappPerHotel: Post = {
     { name: "Struttura ricettiva", sameAs: "https://it.wikipedia.org/wiki/Struttura_ricettiva" },
   ],
   published: "2026-12-21",
-  updated: "2026-12-21",
+  updated: "2026-12-28",
   answer:
     "Un chatbot per hotel è un receptionist automatico sul WhatsApp della struttura: risponde subito su camere, prezzi, check-in, colazione, parcheggio e come arrivare, nella lingua dell'ospite, raccoglie le richieste di prenotazione e passa alla reception quello che richiede una persona. Con Wapzora, una piattaforma per creare chatbot con IA su WhatsApp, gratis e senza codice, carichi le informazioni della struttura, colleghi il numero che usi già e parti in circa un minuto.",
   takeaways: [
@@ -242,6 +245,45 @@ export const chatbotWhatsappPerHotel: Post = {
       ],
     },
 
+    { type: "h2", id: "benvenuto-bb", text: "Messaggio di benvenuto per B&B e casa vacanze: 6 esempi" },
+    {
+      type: "p",
+      text: "Chi arriva in un B&B spesso non trova una reception. Il messaggio di benvenuto fa quel lavoro: come si entra, dove si parcheggia, chi chiamare. Tutto il resto può aspettare il giorno dopo.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Conferma della prenotazione",
+          text: "Gentile [nome], la Sua prenotazione è confermata: [camera], dal [data] al [data], [numero] ospiti. Totale [importo] euro, tassa di soggiorno [inclusa/esclusa]. A che ora pensa di arrivare?",
+        },
+        {
+          label: "Benvenuto in B&B",
+          text: "Benvenuti da [struttura]! La camera è [nome o numero], al piano [piano]. Wi-Fi: [rete], password [password]. La colazione è dalle [ora] alle [ora]. Io sono [nome]: per qualsiasi cosa mi scriva qui.",
+        },
+        {
+          label: "Casa vacanze",
+          text: "Ciao [nome], la casa è pronta! Indirizzo: [indirizzo]. Per il parcheggio: [indicazioni]. Ci vediamo alle [ora] per le chiavi e i documenti. Se fai tardi, basta un messaggio.",
+        },
+        {
+          label: "Arrivo in tarda serata",
+          text: "Gentile [nome], La aspettiamo anche se arriva tardi. Mi scriva quando esce dall'aeroporto: ci vogliono circa [minuti] minuti. Il mio numero è [numero].",
+        },
+        {
+          label: "Guida della zona",
+          text: "Buongiorno [nome]! Vicino a voi: il forno [nome] apre alle [ora], la farmacia è in [via], e per cena consiglio [ristorante]. Preferite mare, musei o una passeggiata?",
+        },
+        {
+          label: "Giorno della partenza",
+          text: "Buongiorno [nome], il check-out è entro le [ora]. Lasci le chiavi [luogo]. Se vuole tenere i bagagli da noi fino a sera, nessun problema. Buon viaggio!",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Manda codici e password solo nella chat privata dell'ospite e tienili fuori dalla base di conoscenza del chatbot. Per gli ospiti stranieri, il chatbot risponde nella loro lingua.",
+    },
+
     { type: "h2", id: "follow-up", text: "Follow-up: recupera chi ha chiesto un preventivo" },
     {
       type: "p",
@@ -349,6 +391,11 @@ export const chatbotWhatsappPerHotel: Post = {
       question: "Posso offrire su WhatsApp un prezzo più basso di Booking.com?",
       answer:
         "In Italia sì: dal 29 agosto 2017 la legge annuale sulla concorrenza rende nulli i patti che vietano a una struttura di offrire prezzi e condizioni migliori sui propri canali. Molte strutture usano WhatsApp proprio per proporre una tariffa diretta con un vantaggio in più, come la colazione inclusa.",
+    },
+    {
+      question: "Cosa scrivere nel messaggio di benvenuto di un B&B?",
+      answer:
+        "Camera, Wi-Fi, orario della colazione e un contatto. Per esempio: “Benvenuti da [struttura]! La camera è [numero]. Wi-Fi: [rete], password [password]. Colazione dalle [ora]. Per qualsiasi cosa mi scriva qui.” I consigli sulla zona possono aspettare il giorno dopo.",
     },
   ],
   sources: [

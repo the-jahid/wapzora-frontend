@@ -6,7 +6,7 @@ export const chatbotWhatsappParaVarejo: Post = {
   title: "Chatbot para varejo: responda sobre estoque e preços e separe pedidos pelo WhatsApp",
   seoTitle: "Chatbot para varejo e lojas físicas no WhatsApp",
   description:
-    "Um chatbot para varejo responde sobre estoque e preços no WhatsApp, reconhece produtos por foto e separa pedidos para retirada e entrega. Grátis e sem código.",
+    "Um chatbot para varejo responde sobre estoque e preço no WhatsApp, reconhece produtos por foto e separa pedidos. Com mensagens para clientes. Grátis.",
   section: "Varejo",
   keywords: [
     "chatbot para varejo",
@@ -16,6 +16,11 @@ export const chatbotWhatsappParaVarejo: Post = {
     "atendimento automático no whatsapp para loja",
     "pedidos pelo whatsapp para mercado",
     "chatbot para loja física",
+    "mensagem para clientes de loja",
+    "mensagem de aniversário para clientes de loja",
+    "mensagem de aviso para clientes loja fechada",
+    "mensagem de ano novo para clientes de loja",
+    "mensagem de pós venda whatsapp",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -25,14 +30,14 @@ export const chatbotWhatsappParaVarejo: Post = {
     { name: "Pix", sameAs: "https://pt.wikipedia.org/wiki/Pix" },
   ],
   published: "2026-12-17",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para varejo responde na hora se a loja tem o produto, quanto custa e até que horas abre, reconhece produtos por foto, separa itens para retirada e anota pedidos de entrega, e avisa a equipe. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe a planilha de produtos, conecta o número que os clientes já usam e começa em cerca de um minuto.",
   takeaways: [
     "82% dos pequenos negócios brasileiros usam o WhatsApp como principal canal de comunicação e vendas, segundo o Sebrae. O cliente pergunta “tem?” antes de sair de casa.",
     "Só o varejo alimentar faturou R$ 1,14 trilhão em 2025, 9,02% do PIB, em 439.728 lojas, segundo o Ranking ABRAS 2026. A disputa é de bairro, e quem responde primeiro vende.",
     "Preço informado no WhatsApp vale como oferta (art. 30 do CDC), e compra com entrega permite desistência em até 7 dias (art. 49). A planilha precisa estar certa, e o robô explica as regras sem inventar.",
-    "Desde 15 de novembro de 2026, o WhatsApp está retirando as ferramentas de pedidos do app WhatsApp Business. A loja precisa de outro jeito de registrar e acompanhar pedidos.",
+    "Em 2026, o WhatsApp retirou as ferramentas de pedidos do app WhatsApp Business. A loja precisa de outro jeito de registrar e acompanhar pedidos.",
     "O Wapzora é grátis e sem código: o robô responde pela planilha de produtos, separa itens para retirada, anota entregas e nunca confirma pagamento por comprovante de Pix.",
   ],
   body: [
@@ -104,7 +109,7 @@ export const chatbotWhatsappParaVarejo: Post = {
       items: [
         "**Preço informado vale como oferta.** Pelo [art. 30 do Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm), toda informação suficientemente precisa sobre produtos e preços obriga a loja e integra o contrato. Por isso o robô usa só os preços da planilha atualizada.",
         "**Direito de arrependimento na entrega.** O art. 49 do CDC permite desistir da compra feita fora do estabelecimento em até 7 dias a contar do recebimento. Na compra retirada na loja, a troca é cortesia da loja, conforme a sua política. O robô repete as suas regras, sem inventar.",
-        "**Ferramentas de pedido saindo do app.** Em 15 de novembro de 2026, o WhatsApp começou a retirar as ferramentas de pedidos do app WhatsApp Business: a aba de pedidos e as ações para aceitar carrinhos e atualizar o status. Os clientes ainda veem o catálogo e enviam carrinhos, e os pedidos em andamento podem ser concluídos até 28 de dezembro de 2026, segundo a [Central de Ajuda do WhatsApp](https://faq.whatsapp.com/945451233102323). Um robô que salva cada pedido num painel resolve isso.",
+        "**Ferramentas de pedido fora do app.** Em 15 de novembro de 2026, o WhatsApp começou a retirar as ferramentas de pedidos do app WhatsApp Business: a aba de pedidos e as ações para aceitar carrinhos e atualizar o status. Os clientes ainda veem o catálogo e enviam carrinhos, mas o acesso para concluir pedidos em andamento terminou em 28 de dezembro de 2026, segundo a [Central de Ajuda do WhatsApp](https://faq.whatsapp.com/945451233102323). Um robô que salva cada pedido num painel resolve isso.",
         "**Produtos restritos.** A Política de Comércio do WhatsApp [não permite vender bebida alcoólica, suplementos ou medicamentos com o catálogo e os pagamentos do app](https://faq.whatsapp.com/933578044281252), e bebida alcoólica não pode ser promovida nas mensagens. Deixe esses itens fora do catálogo e das promoções, e passe perguntas sobre produtos para maiores de 18 anos para a equipe.",
       ],
     },
@@ -240,6 +245,49 @@ export const chatbotWhatsappParaVarejo: Post = {
       ],
     },
 
+    { type: "h2", id: "mensagens-clientes", text: "Mensagem para clientes de loja: aniversário, aviso e pós-venda" },
+    {
+      type: "p",
+      text: "Além das respostas automáticas, toda loja escreve as mesmas mensagens várias vezes por ano. Salve estas como respostas rápidas:",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Loja fechada",
+          text: "Olá! Hoje a [nome da loja] está fechada por [motivo]. Voltamos [dia], às [hora]. Deixe o seu pedido aqui e a gente separa logo na abertura.",
+        },
+        {
+          label: "Loja aberta em feriado",
+          text: "[Nome], neste feriado estamos abertos das [hora] às [hora]. Se precisar de algo, mande a lista que já deixamos separado.",
+        },
+        {
+          label: "Aniversário",
+          text: "Parabéns, [nome]! A equipe da [nome da loja] deseja um ótimo dia. Passe aqui até [data] e retire [presente ou desconto].",
+        },
+        {
+          label: "Natal",
+          text: "[Nome], obrigado por comprar no bairro. Feliz Natal para você e sua família! Funcionamos até [data] e voltamos em [data].",
+        },
+        {
+          label: "Ano-novo",
+          text: "Feliz ano novo, [nome]! Voltamos em [data], no horário normal. Que [ano] seja leve. Conte com a gente.",
+        },
+        {
+          label: "Pós-venda",
+          text: "Oi, [nome]! Deu tudo certo com [produto]? Se tiver dúvida na instalação ou no uso, me chama que eu explico.",
+        },
+        {
+          label: "Agradecimento",
+          text: "Obrigado pela compra, [nome]! Sua garantia vai até [data]. Guarde esta mensagem com a foto da nota.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Aniversário, Natal e promoções só para quem aceitou receber. E mande o pós-venda antes de pedir avaliação: quem teve um problema precisa de solução primeiro.",
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para varejo" },
     {
       type: "table",
@@ -251,7 +299,7 @@ export const chatbotWhatsappParaVarejo: Post = {
           "Grátis",
           "Minutos",
           "Mostrar produtos, saudação, ausência e respostas rápidas",
-          "Só texto fixo; as ferramentas de pedido estão saindo do app",
+          "Só texto fixo; as ferramentas de pedido saíram do app",
         ],
         [
           "IA da Meta no WhatsApp Business (“IA para Empresas”)",
@@ -339,6 +387,16 @@ export const chatbotWhatsappParaVarejo: Post = {
       answer:
         "Não para lojas que usam IA para atender os próprios clientes. A mudança nos termos que a Meta anunciou em outubro de 2025 mira empresas de IA que oferecem assistentes de uso geral na Plataforma WhatsApp Business, e a Meta [afirmou ao TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) que empresas que usam IA no atendimento não são afetadas. No Brasil, o Cade suspendeu a aplicação desses termos e, [em março de 2026, manteve a suspensão](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) enquanto investiga o caso.",
     },
+    {
+      question: "Como avisar os clientes que a loja está fechada?",
+      answer:
+        "Use a mensagem de ausência do WhatsApp Business com o motivo, a data de volta e o que o cliente pode fazer enquanto isso. Por exemplo: “Hoje estamos fechados por [motivo]. Voltamos [dia], às [hora]. Deixe o seu pedido aqui e a gente separa na abertura.”",
+    },
+    {
+      question: "Como fazer uma mensagem de pós-venda pelo WhatsApp?",
+      answer:
+        "Escreva alguns dias depois da compra, cite o produto e faça uma pergunta só: “Deu tudo certo com [produto]?” Resolva o que aparecer antes de pedir avaliação ou oferecer outra coisa.",
+    },
   ],
   sources: [
     {
@@ -392,5 +450,12 @@ export const chatbotWhatsappParaVarejo: Post = {
       url: "https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/",
     },
   ],
-  related: ["chatbot-whatsapp-para-loja-de-roupas", "chatbot-whatsapp-para-ecommerce", "chatbot-whatsapp-para-delivery"],
+  related: [
+    "chatbot-whatsapp-para-loja-de-roupas",
+    "chatbot-whatsapp-para-ecommerce",
+    "chatbot-whatsapp-para-delivery",
+    "chatbot-whatsapp-para-oficina-mecanica",
+    "chatbot-whatsapp-para-concessionaria",
+    "chatbot-whatsapp-para-provedor-de-internet",
+  ],
 };

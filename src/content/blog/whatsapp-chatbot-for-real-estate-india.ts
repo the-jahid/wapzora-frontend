@@ -6,7 +6,7 @@ export const whatsappChatbotForRealEstateIndia: Post = {
   title: "WhatsApp chatbot for real estate in India: qualify property leads day and night, free",
   seoTitle: "WhatsApp Chatbot for Real Estate in India (Free)",
   description:
-    "A free WhatsApp chatbot for real estate agents and builders in India: reply to portal leads instantly, ask budget and BHK, collect site visits, follow RERA.",
+    "A free WhatsApp chatbot for real estate in India replies to portal leads, asks budget and BHK and collects site visits. Plus short messages to clients.",
   section: "Real estate",
   keywords: [
     "whatsapp chatbot for real estate in india",
@@ -17,6 +17,9 @@ export const whatsappChatbotForRealEstateIndia: Post = {
     "whatsapp marketing for real estate",
     "whatsapp greeting message for real estate",
     "free whatsapp chatbot india",
+    "real estate messages to clients sample",
+    "short real estate messages to clients",
+    "real estate whatsapp message",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -28,7 +31,7 @@ export const whatsappChatbotForRealEstateIndia: Post = {
     },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "A WhatsApp chatbot for real estate in India answers buyers and tenants within seconds: price, carpet area, possession, RERA number and location. It asks BHK, budget, area and timeline, saves site visit requests and alerts the right agent. Wapzora, a free, no-code AI chatbot maker for WhatsApp, does this on the number already printed on your hoardings and portal listings, and links in about a minute.",
   takeaways: [
@@ -202,6 +205,53 @@ export const whatsappChatbotForRealEstateIndia: Post = {
       ],
     },
 
+    { type: "h2", id: "client-messages", text: "Short real estate messages to clients: 8 samples" },
+    {
+      type: "p",
+      text: "Clients skim. Keep each message to one point: one property, one update or one question. These are for people who already contacted you.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "New match",
+          text: "Hello [name], a [2 BHK] in [locality] has just come up at ₹[price], [carpet area] sq ft carpet, [floor] floor. It fits what you told me. Shall I send photos?",
+        },
+        {
+          label: "Price changed",
+          text: "Hello [name], the [3 BHK] you liked in [project] is now ₹[price]. The owner is meeting buyers this weekend. Do you want a slot?",
+        },
+        {
+          label: "Visit reminder",
+          text: "Reminder: site visit at [project], tomorrow at [time]. Location: [map link]. I'll meet you at the main gate. My number: [number].",
+        },
+        {
+          label: "Loan documents",
+          text: "Hello [name], for the home loan the bank usually asks for PAN, address proof, salary slips and bank statements. Please don't send them on WhatsApp. I'll share the bank's upload link.",
+        },
+        {
+          label: "RERA details",
+          text: "[Project] is registered with RERA, number [number]. You can check it on the [state] RERA website before you visit.",
+        },
+        {
+          label: "No reply after visit",
+          text: "Hello [name], no hurry on [project]. What's holding you back: price, location or loan? I'll look for something closer.",
+        },
+        {
+          label: "Owner update",
+          text: "Hello [name], this week [number] people asked about your flat and [number] visited. Most said the price is [feedback]. Can we talk for 5 minutes today?",
+        },
+        {
+          label: "Festive greeting",
+          text: "Happy [festival], [name]! Wishing you and your family a wonderful year in your home. From [your name], [agency].",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Send prices only if they're current, and carpet area rather than “super built-up”, because that's what buyers will compare.",
+    },
+
     { type: "h2", id: "options", text: "Options and cost in India" },
     {
       type: "table",
@@ -258,6 +308,11 @@ export const whatsappChatbotForRealEstateIndia: Post = {
       question: "Is Wapzora free for brokers?",
       answer:
         "Yes, fully free, with no charge per message. You can use it as a single broker or for an agency.",
+    },
+    {
+      question: "How do you write a real estate message to a client?",
+      answer:
+        "Mention one property, with the configuration, locality, carpet area and price, and end with one question. For example: “Hello [name], a 2 BHK in [locality] at ₹[price], [area] sq ft carpet, fits your budget. Shall I send photos?”",
     },
   ],
   sources: [

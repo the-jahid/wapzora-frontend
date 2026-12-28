@@ -6,7 +6,7 @@ export const chatbotWhatsappPerRistoranti: Post = {
   title: "Chatbot per ristoranti e pizzerie: ordini su WhatsApp con l'IA, gratis e senza commissioni",
   seoTitle: "Chatbot per ristoranti e pizzerie su WhatsApp",
   description:
-    "Un chatbot per ristoranti e pizzerie risponde su WhatsApp, invia il menù, prende ordini da asporto e a domicilio e avvisa la cucina. Gratis e senza commissioni.",
+    "Un chatbot per ristoranti e pizzerie risponde su WhatsApp, invia il menù e prende ordini. Con messaggi di benvenuto e di assenza da copiare. Gratis.",
   section: "Ristoranti",
   keywords: [
     "chatbot per ristoranti",
@@ -17,6 +17,9 @@ export const chatbotWhatsappPerRistoranti: Post = {
     "ia per ristoranti",
     "prenotazioni ristorante whatsapp",
     "commissioni deliveroo per ristoranti",
+    "messaggio di benvenuto whatsapp business esempi",
+    "messaggio di assenza whatsapp business esempi",
+    "messaggio whatsapp ristorante",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://it.wikipedia.org/wiki/WhatsApp" },
@@ -26,7 +29,7 @@ export const chatbotWhatsappPerRistoranti: Post = {
     { name: "Cibo da asporto", sameAs: "https://it.wikipedia.org/wiki/Cibo_da_asporto" },
   ],
   published: "2026-12-21",
-  updated: "2026-12-21",
+  updated: "2026-12-28",
   answer:
     "Un chatbot per ristoranti è un assistente che risponde al WhatsApp del locale: invia il menù, dice orari, zone di consegna e metodi di pagamento, prende ordini da asporto e a domicilio e avvisa la cucina. Con Wapzora, una piattaforma per creare chatbot con IA su WhatsApp, gratis e senza codice, carichi il menù, colleghi il numero che usi già e parti in circa un minuto, senza commissioni sugli ordini.",
   takeaways: [
@@ -80,7 +83,7 @@ export const chatbotWhatsappPerRistoranti: Post = {
     {
       type: "note",
       title: "Gestivi gli ordini dentro WhatsApp Business?",
-      text: "WhatsApp ha iniziato a [rimuovere gli strumenti per gli ordini dall'app Business](https://faq.whatsapp.com/945451233102323) il 15 novembre 2026, e gli ordini attivi si possono completare solo fino al 28 dicembre 2026. Catalogo e carrello restano. Se usavi quella funzione, ti serve un altro posto dove registrare gli ordini.",
+      text: "WhatsApp ha iniziato a [rimuovere gli strumenti per gli ordini dall'app Business](https://faq.whatsapp.com/945451233102323) il 15 novembre 2026, e l'accesso per completare gli ordini attivi è terminato il 28 dicembre 2026. Catalogo e carrello restano. Se usavi quella funzione, ti serve un altro posto dove registrare gli ordini.",
     },
 
     { type: "h2", id: "cosa-fa", text: "Cosa può fare il chatbot del tuo ristorante" },
@@ -248,6 +251,55 @@ export const chatbotWhatsappPerRistoranti: Post = {
       ],
     },
 
+    { type: "h2", id: "benvenuto", text: "Messaggio di benvenuto di WhatsApp Business: esempi per ristoranti" },
+    {
+      type: "p",
+      text: "Il messaggio di benvenuto parte da solo quando un cliente ti scrive per la prima volta. Deve dire tre cose: cosa può chiedere, fino a che ora e cosa ti serve per rispondere.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Pizzeria d'asporto",
+          text: "Ciao! Qui [pizzeria]. Stasera sforniamo fino alle [ora], attesa di circa [minuti] minuti. Scrivi le pizze, l'orario e un nome, oppure chiedi il menù.",
+        },
+        {
+          label: "Ristorante con prenotazioni",
+          text: "Benvenuto da [ristorante]! Per un tavolo scrivi giorno, ora e numero di persone. Ti confermiamo qui in pochi minuti. Allergie o seggiolone? Diccelo subito.",
+        },
+        {
+          label: "Trattoria a pranzo",
+          text: "Buongiorno! Il pranzo di oggi: [primo], [secondo] e contorno a [prezzo] euro. Teniamo i tavoli fino alle [ora]. In quanti siete?",
+        },
+        {
+          label: "Consegna a domicilio",
+          text: "Ciao! Consegniamo a [zone] dalle [ora] alle [ora]. Mandaci piatti, indirizzo e nome sul campanello. Il costo della consegna è [importo] euro.",
+        },
+      ],
+    },
+    { type: "h3", text: "Messaggio di assenza: esempi" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Giorno di chiusura",
+          text: "Oggi siamo chiusi per riposo. Riapriamo [giorno] alle [ora]. Lascia qui la richiesta e ti rispondiamo appena accendiamo il forno.",
+        },
+        {
+          label: "Durante il servizio",
+          text: "Siamo in pieno servizio e non riusciamo a leggere tutto. Per ordinare adesso chiama il [numero]. Per le prenotazioni dei prossimi giorni scrivi pure: rispondiamo entro le [ora].",
+        },
+        {
+          label: "Ferie",
+          text: "Siamo in ferie dal [data] al [data]. Per un tavolo dopo la riapertura scrivi giorno, ora e numero di persone: ti confermiamo al rientro.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Per impostarli, apri **Strumenti** in WhatsApp Business e scegli **Messaggio di benvenuto** o **Messaggio d'assenza**. Se il messaggio di assenza non parte, controlla l'orario impostato, i destinatari e che il telefono sia connesso a internet.",
+    },
+
     { type: "h2", id: "follow-up", text: "Recupera chi ha chiesto il menù e non ha ordinato" },
     {
       type: "p",
@@ -356,6 +408,11 @@ export const chatbotWhatsappPerRistoranti: Post = {
       question: "Mi possono bloccare il numero se uso un chatbot?",
       answer:
         "WhatsApp può limitare o bloccare qualsiasi numero che riceve molte segnalazioni o invia messaggi di massa, con o senza bot. Rispondi a chi ti scrive, chiedi il permesso prima di mandare promozioni e offri sempre di parlare con una persona. Wapzora si collega da **Dispositivi collegati** e non fa parte della piattaforma ufficiale di Meta; per le campagne di massa serve l'API ufficiale.",
+    },
+    {
+      question: "Qual è un buon messaggio di benvenuto per il WhatsApp di un ristorante?",
+      answer:
+        "Breve, con una richiesta chiara. Per esempio: “Benvenuto da [ristorante]! Per un tavolo scrivi giorno, ora e numero di persone. Per l'asporto chiedi il menù. Rispondiamo fino alle [ora].”",
     },
   ],
   sources: [

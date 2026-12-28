@@ -6,7 +6,7 @@ export const chatbotWhatsappParaInmobiliarias: Post = {
   title: "Chatbot para inmobiliarias: atiende y califica prospectos por WhatsApp con IA, gratis",
   seoTitle: "Chatbot para inmobiliarias en WhatsApp (gratis)",
   description:
-    "Un chatbot para inmobiliarias contesta al momento, pregunta zona, presupuesto y tipo de crédito, manda fichas y anota visitas. Gratis y sin código.",
+    "Un chatbot para inmobiliarias contesta al momento, pregunta zona, presupuesto y crédito y anota visitas. Con embudo de ventas por WhatsApp. Gratis.",
   section: "Inmobiliarias",
   keywords: [
     "chatbot para inmobiliarias",
@@ -17,6 +17,10 @@ export const chatbotWhatsappParaInmobiliarias: Post = {
     "ia para bienes raíces",
     "agente ia para inmobiliarias",
     "crm inmobiliario gratis",
+    "whatsapp business para inmobiliarias",
+    "funnel whatsapp para inmobiliarias",
+    "mejor ia para agentes inmobiliarios",
+    "ia para ventas inmobiliarias",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://es.wikipedia.org/wiki/WhatsApp" },
@@ -29,7 +33,7 @@ export const chatbotWhatsappParaInmobiliarias: Post = {
     },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "Un chatbot para inmobiliarias contesta al momento a quien pregunta por una casa, un departamento o un terreno: da el precio y los datos de la ficha, pregunta zona, presupuesto y forma de pago, anota solicitudes de visita y avisa al asesor. Con Wapzora, un creador de chatbots con IA para WhatsApp, gratis y sin código, subes tus propiedades, conectas el número que ya usas y empiezas en cerca de un minuto.",
   takeaways: [
@@ -222,6 +226,44 @@ export const chatbotWhatsappParaInmobiliarias: Post = {
       ],
     },
 
+    { type: "h2", id: "embudo", text: "Embudo de WhatsApp para inmobiliarias: del anuncio a la visita" },
+    {
+      type: "p",
+      text: "Un embudo no es un programa caro. Es saber en qué paso está cada persona y qué mensaje le toca. Con las etiquetas de WhatsApp Business puedes armarlo hoy:",
+    },
+    {
+      type: "table",
+      caption: "Embudo de ventas inmobiliario en WhatsApp",
+      head: ["Etiqueta", "Qué pasó", "Mensaje que toca", "Quién lo manda"],
+      rows: [
+        ["Nuevo", "Preguntó por un anuncio", "Respuesta con precio, zona y una pregunta", "Chatbot"],
+        ["Calificado", "Ya dijo zona, presupuesto y forma de pago", "Dos opciones que sí le quedan", "Chatbot o asesor"],
+        ["Visita agendada", "Confirmó día y hora", "Ubicación y recordatorio el día anterior", "Asesor"],
+        ["Visitó", "Ya conoció la propiedad", "“¿Qué te gustó y qué no?”", "Asesor"],
+        [
+          "En pausa",
+          "Dejó de contestar",
+          "Un solo seguimiento, con algo nuevo",
+          "Borrador del chatbot, revisado por ti",
+        ],
+        ["Cerrado", "Compró, rentó o dijo que no", "Gracias y, si aplica, pedir una referencia", "Asesor"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Revisa el embudo los lunes. Si se te juntan muchos en “Calificado” y pocos en “Visita agendada”, el problema no son los anuncios: es que nadie está proponiendo día y hora.",
+    },
+    { type: "h3", text: "Cómo dejar listo WhatsApp Business para una inmobiliaria" },
+    {
+      type: "ul",
+      items: [
+        "**Descripción:** “[Inmobiliaria], venta y renta en [zonas]. Mándanos la clave de la propiedad o tu presupuesto. Horario: [días y horas].”",
+        "**Catálogo:** entre cinco y diez propiedades destacadas, con precio total y metros.",
+        "**Respuestas rápidas:** /requisitos, /credito, /ubicacion y /visita.",
+        "**Enlace directo:** ponlo en tus lonas y anuncios con la clave ya escrita, para saber de cuál viene cada persona.",
+      ],
+    },
+
     { type: "h2", id: "mensajes", text: "Mensajes de WhatsApp para clientes inmobiliarios" },
     {
       type: "p",
@@ -371,6 +413,11 @@ export const chatbotWhatsappParaInmobiliarias: Post = {
       question: "¿Funciona con anuncios de Facebook e Instagram que abren WhatsApp?",
       answer:
         "Sí. El agente contesta los mensajes que llegan a tu número, vengan de un anuncio, de un portal o de una lona. Pon la clave de la propiedad en el mensaje del anuncio, para que el bot sepa de cuál le hablan.",
+    },
+    {
+      question: "¿Cómo hacer un embudo de WhatsApp para una inmobiliaria?",
+      answer:
+        "Usa etiquetas para cada etapa: nuevo, calificado, visita agendada, visitó, en pausa y cerrado. Define un mensaje para cada una y revisa cada semana dónde se atoran los prospectos. El chatbot atiende las primeras dos etapas, y el asesor, el resto.",
     },
   ],
   sources: [

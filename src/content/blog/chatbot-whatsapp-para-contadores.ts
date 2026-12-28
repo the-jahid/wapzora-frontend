@@ -6,7 +6,7 @@ export const chatbotWhatsappParaContadores: Post = {
   title: "Chatbot para contadores: IA en WhatsApp para despachos contables en México",
   seoTitle: "Chatbot para contadores: WhatsApp con IA gratis",
   description:
-    "Cómo un chatbot con IA atiende el WhatsApp de tu despacho contable: fechas del SAT, documentos, facturas y prospectos. Gratis, sin código y con mensajes.",
+    "IA para contadores en México: un chatbot gratis atiende el WhatsApp de tu despacho con fechas del SAT, documentos y facturas. Con mensajes listos.",
   section: "Despachos contables",
   keywords: [
     "chatbot para contadores",
@@ -17,6 +17,10 @@ export const chatbotWhatsappParaContadores: Post = {
     "whatsapp para contadores",
     "asistente virtual para contadores",
     "ia para contadores gratis",
+    "mensaje para clientes de despacho contable",
+    "mejor ia para contadores",
+    "ia para contadores públicos",
+    "whatsapp business para contadores",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://es.wikipedia.org/wiki/WhatsApp" },
@@ -29,7 +33,7 @@ export const chatbotWhatsappParaContadores: Post = {
     },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "Un chatbot para contadores atiende el WhatsApp del despacho: contesta las dudas que se repiten sobre fechas, documentos y facturas, registra a los prospectos con su giro y su régimen, y le pasa al contador lo que pide criterio profesional. No calcula impuestos ni pide contraseñas del SAT. Con Wapzora, un creador de chatbots con IA para WhatsApp, gratis y sin código, se configura en cerca de un minuto.",
   takeaways: [
@@ -271,6 +275,62 @@ export const chatbotWhatsappParaContadores: Post = {
       text: "¿Llevas la contabilidad de comercios? Compárteles las guías para [recibir pedidos en un restaurante](/blog/chatbot-whatsapp-para-restaurantes) y para [vender ropa por WhatsApp](/blog/como-vender-ropa-por-whatsapp): explican qué datos pedir para facturar y cómo confirmar una transferencia.",
     },
 
+    { type: "h2", id: "ia-gratis", text: "IA para contadores gratis: qué usar para cada tarea" },
+    {
+      type: "p",
+      text: "Ninguna herramienta gratis hace todo el trabajo de un despacho. Lo que sí puedes hacer es combinar tres y dejar cada una en lo suyo:",
+    },
+    {
+      type: "table",
+      caption: "IA gratis para un despacho contable",
+      head: ["Tarea", "Herramienta", "Lo que debes cuidar"],
+      rows: [
+        [
+          "Contestar a clientes en WhatsApp",
+          "Wapzora, gratis, con los documentos de tu despacho",
+          "Que no calcule impuestos ni opine sobre un caso",
+        ],
+        [
+          "Redactar correos, avisos y explicaciones",
+          "Versión gratuita de ChatGPT, Claude o Gemini",
+          "No pegues RFC, estados de cuenta ni CFDI de clientes",
+        ],
+        [
+          "Entender una regla nueva",
+          "El mismo asistente, y luego el DOF o el portal del SAT",
+          "Que la regla exista y siga vigente",
+        ],
+        [
+          "Ordenar datos en una hoja de cálculo",
+          "Asistente general, para armar fórmulas",
+          "Pruébalas con cifras inventadas primero",
+        ],
+        ["Contabilidad, nómina y declaraciones", "Tu software contable", "La firma y la responsabilidad son tuyas"],
+      ],
+    },
+    { type: "h3", text: "Tres instrucciones para probar hoy en un asistente general" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Explicar algo a un cliente",
+          text: "Explica en 5 frases, para el dueño de una tienda que no sabe de contabilidad, qué es [tema]. No des cifras ni fechas. Termina con lo que debe preguntarle a su contador.",
+        },
+        {
+          label: "Pedir documentos sin sonar a regaño",
+          text: "Escribe un mensaje de WhatsApp de máximo 4 líneas para pedir [documentos] antes del [fecha]. Tono amable, de usted, y di por qué urge.",
+        },
+        {
+          label: "Revisar un aviso",
+          text: "Revisa este aviso para clientes. Señala frases confusas, promesas que no debería hacer y datos que faltan. No inventes fundamentos legales: [texto]",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Para la parte de atención, el paso siguiente es [crear el chatbot de tu despacho](#como-crear). Si también llevas asuntos con abogados, la [guía para despachos jurídicos](/blog/chatbot-whatsapp-para-abogados) sigue la misma lógica.",
+    },
+
     { type: "h2", id: "opciones", text: "Opciones y costos para automatizar el WhatsApp del despacho" },
     {
       type: "table",
@@ -347,6 +407,11 @@ export const chatbotWhatsappParaContadores: Post = {
       question: "¿Cuánto cuesta un chatbot para un despacho contable?",
       answer:
         "Wapzora es gratis. Las plataformas con la API oficial de WhatsApp cobran una mensualidad y las tarifas de Meta por mensaje, y convienen a firmas que necesitan enviar avisos masivos con plantillas aprobadas.",
+    },
+    {
+      question: "¿Cómo puede usar la IA un contador público?",
+      answer:
+        "Para contestar preguntas repetidas de clientes, redactar avisos, resumir reglas y armar fórmulas. No conviene usarla para calcular impuestos sin revisión ni pegar en ella datos de clientes. Todo lo que cite una ley se confirma en el DOF o en el portal del SAT.",
     },
   ],
   sources: [

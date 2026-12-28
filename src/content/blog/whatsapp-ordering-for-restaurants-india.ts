@@ -6,7 +6,7 @@ export const whatsappOrderingForRestaurantsIndia: Post = {
   title: "WhatsApp ordering for restaurants and cloud kitchens in India: a free AI chatbot guide",
   seoTitle: "WhatsApp Ordering for Restaurants in India (Free)",
   description:
-    "Take WhatsApp orders for your restaurant or cloud kitchen in India with a free AI chatbot: share the menu, confirm the bill, alert the kitchen. No commission.",
+    "Set up WhatsApp ordering for your restaurant or cloud kitchen in India, free: share the menu, confirm the bill, alert the kitchen. No commission per order.",
   section: "Restaurants and cloud kitchens",
   keywords: [
     "whatsapp ordering for restaurants",
@@ -17,6 +17,9 @@ export const whatsappOrderingForRestaurantsIndia: Post = {
     "whatsapp food ordering india",
     "swiggy zomato commission for cloud kitchen",
     "free whatsapp chatbot india",
+    "whatsapp food ordering",
+    "whatsapp ordering system for restaurants",
+    "whatsapp business description for restaurant sample",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -25,7 +28,7 @@ export const whatsappOrderingForRestaurantsIndia: Post = {
     { name: "Online food ordering", sameAs: "https://en.wikipedia.org/wiki/Online_food_ordering" },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "WhatsApp ordering for restaurants lets customers send their order to your own number instead of an app. An AI chatbot shares the menu, notes items, address and payment mode, repeats the total and alerts the kitchen. Wapzora, a free, no-code AI chatbot maker for WhatsApp, does this on your existing number with no commission per order, and links in about a minute. Your team confirms the payment and delivery.",
   takeaways: [
@@ -110,7 +113,7 @@ export const whatsappOrderingForRestaurantsIndia: Post = {
     {
       type: "note",
       title: "WhatsApp has removed its own order tools",
-      text: "WhatsApp began [removing order tools from the Business app](https://faq.whatsapp.com/945451233102323) on 15 November 2026. Active orders can be finished there only until 28 December 2026. The catalogue and cart still work, but you need another place to track orders.",
+      text: "WhatsApp began [removing order tools from the Business app](https://faq.whatsapp.com/945451233102323) on 15 November 2026. Access for active orders ended on 28 December 2026. The catalogue and cart still work, but you need another place to track orders.",
     },
 
     { type: "h2", id: "rules", text: "Food rules and payments to get right" },
@@ -208,6 +211,40 @@ export const whatsappOrderingForRestaurantsIndia: Post = {
       ],
     },
 
+    { type: "h2", id: "get-orders", text: "How to get customers to order on WhatsApp instead of an app" },
+    {
+      type: "p",
+      text: "The chatbot can only take orders that reach your number. Most of the work is moving regulars, one parcel at a time:",
+    },
+    {
+      type: "ol",
+      items: [
+        "**Put a QR code on every parcel.** “Order direct next time: scan, send your order, get [benefit].” Check your aggregator agreement first, because some limit what you can put in the bag.",
+        "**Print it on the bill and the table.** People who already like the food are the easiest to move.",
+        "**Add the number to your Google Business Profile and Instagram bio,** where people search for your name.",
+        "**Post the day's special on your status before lunch and dinner,** with the price and the last order time.",
+        "**Give a reason that isn't only a discount:** a free papad, a hot-packed curry or a saved address so reorders take ten seconds.",
+      ],
+    },
+    { type: "h3", text: "WhatsApp Business description for a restaurant: samples" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Restaurant",
+          text: "[Restaurant name], [area], [city]. [North Indian, Chinese] food for dine-in, takeaway and delivery within [number] km. Open [time] to [time]. Send HI for the menu. FSSAI: [number].",
+        },
+        {
+          label: "Cloud kitchen",
+          text: "[Kitchen name] delivers [biryani, rolls, thali] in [areas]. Order directly here from [time] to [time]. Pay by UPI or cash. Pure veg / non-veg: [choose]. FSSAI: [number].",
+        },
+        {
+          label: "Tiffin service",
+          text: "Home-style tiffin in [area]: [veg/non-veg], lunch and dinner. Daily, weekly and monthly plans from ₹[price]. Message your location and start date.",
+        },
+      ],
+    },
+
     { type: "h2", id: "options", text: "Ordering options in India compared" },
     {
       type: "table",
@@ -260,6 +297,16 @@ export const whatsappOrderingForRestaurantsIndia: Post = {
       question: "Can it take table bookings?",
       answer:
         "It collects the date, time, number of guests and name, and your team confirms the table. For parties and catering it passes the chat to you.",
+    },
+    {
+      question: "How do customers order food on WhatsApp?",
+      answer:
+        "They open your chat, ask for the menu or send a cart from your catalog, and write what they want. You or the chatbot repeat the items, the total and the address, and they confirm. They pay by UPI or cash, and nobody needs a new app.",
+    },
+    {
+      question: "How do I move Swiggy and Zomato customers to WhatsApp?",
+      answer:
+        "Focus on people who already know your food. Add a QR code to the bill and your tables, list your number on Google and Instagram, and make reordering quicker than the app. Read your aggregator agreement before you put anything in their parcels.",
     },
   ],
   sources: [

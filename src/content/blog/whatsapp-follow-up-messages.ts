@@ -2,10 +2,10 @@ import type { Post } from "./types";
 
 export const whatsappFollowUpMessages: Post = {
   slug: "whatsapp-follow-up-messages",
-  title: "WhatsApp follow-up messages: 20 templates, timing rules and automation",
-  seoTitle: "WhatsApp Follow-Up Messages: 20 Templates + Timing",
+  title: "WhatsApp follow-up messages: 26 templates, timing rules and automation",
+  seoTitle: "WhatsApp Follow-Up Messages: 26 Templates",
   description:
-    "20 WhatsApp follow-up message templates for leads, quotes, orders, payments and reviews, plus when to send them, WhatsApp's rules and how to automate them.",
+    "26 WhatsApp follow-up message templates for clients who went quiet, quotations, payments and reviews, plus when to send them and how to automate them.",
   section: "Sales",
   keywords: [
     "whatsapp follow up message",
@@ -15,13 +15,17 @@ export const whatsappFollowUpMessages: Post = {
     "whatsapp lead follow up",
     "follow up message after no response",
     "follow up message to customer",
+    "payment follow up message whatsapp",
+    "quotation follow up message",
+    "sales follow up message",
+    "follow up message to client",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
     { name: "Lead management", sameAs: "https://en.wikipedia.org/wiki/Lead_management" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "A good WhatsApp follow-up is short, personal and specific. Mention what the customer asked about, add something useful (an answer, a photo, a deadline) and end with one easy question. Send it after a natural pause, usually the next day, stop after one or two tries, and only message people who contacted you or agreed to hear from you.",
   takeaways: [
@@ -206,6 +210,52 @@ export const whatsappFollowUpMessages: Post = {
       ],
     },
 
+    { type: "h2", id: "payment-quotation", text: "Payment and quotation follow-up messages, from polite to firm" },
+    {
+      type: "p",
+      text: "Unpaid invoices and unanswered quotations are the two follow-ups people put off the longest. The trick is to change the message each time, instead of sending “any update?” three times. These six continue where the templates above stop:",
+    },
+    { type: "h3", text: "Quotation follow-up: day 2, day 5 and day 10" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Quotation, day 2",
+          text: "Hi [Name], I sent the quotation for [service] on [day]. Is there anything in it you'd like me to explain or change?",
+        },
+        {
+          label: "Quotation, day 5",
+          text: "Hi [Name], to help you compare: our price for [service] includes [item 1], [item 2] and [item 3]. Would a smaller option at [amount] suit you better?",
+        },
+        {
+          label: "Quotation, day 10",
+          text: "Hi [Name], I'll close this quotation on [date] so I can plan the team's week. If you still want to go ahead, just reply YES. If not, no problem at all.",
+        },
+      ],
+    },
+    { type: "h3", text: "Payment follow-up: before, on and after the due date" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Before the due date",
+          text: "Hi [Name], a heads-up that invoice [number] for [amount] is due on [date]. Here are the payment details: [details]. Thanks!",
+        },
+        {
+          label: "One week late",
+          text: "Hi [Name], invoice [number] for [amount] was due on [date], and we haven't seen the payment yet. If you've already paid, could you send me the receipt? If not, what day works for you?",
+        },
+        {
+          label: "Final reminder",
+          text: "Hi [Name], invoice [number] is now [number] days late. Please pay [amount] by [date], or call me on [phone] today so we can agree on a plan.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Send payment messages privately, never in a group, and stick to facts: invoice, amount, date. Many countries have rules against pressuring people over debts, so if a polite reminder and a call don't work, move the conversation off WhatsApp.",
+    },
+
     { type: "h2", id: "write", text: "How to write follow-ups that get replies" },
     {
       type: "ul",
@@ -292,6 +342,16 @@ export const whatsappFollowUpMessages: Post = {
       answer:
         "A follow-up is a personal message to one customer about their own conversation. A broadcast sends the same message to many contacts at once. Broadcasts suit announcements to customers who opted in; follow-ups work better for closing a specific sale.",
     },
+    {
+      question: "How do I write a payment follow-up message on WhatsApp?",
+      answer:
+        "Name the invoice, the amount and the due date, say how to pay, and ask one question. For example: “Hi [Name], invoice [number] for [amount] was due on [date]. Have you had a chance to pay it, or is there a day that suits you better?”",
+    },
+    {
+      question: "How do I follow up after sending a quotation?",
+      answer:
+        "Wait about two days, then ask whether anything needs explaining or changing. If there's no answer, send one message that adds something new, such as what's included or a smaller option, and one final message with a closing date. Three messages in ten days is enough.",
+    },
   ],
   sources: [
     {
@@ -305,5 +365,12 @@ export const whatsappFollowUpMessages: Post = {
       url: "https://techcrunch.com/2025/10/17/whatsapp-will-curb-the-number-of-messages-people-and-businesses-can-send-without-a-response/",
     },
   ],
-  related: ["how-to-take-orders-on-whatsapp", "whatsapp-auto-reply", "how-to-create-a-whatsapp-chatbot"],
+  related: [
+    "how-to-take-orders-on-whatsapp",
+    "whatsapp-auto-reply",
+    "how-to-create-a-whatsapp-chatbot",
+    "whatsapp-chatbot-for-car-dealerships",
+    "whatsapp-chatbot-for-travel-agency",
+    "whatsapp-chatbot-for-insurance-agents",
+  ],
 };

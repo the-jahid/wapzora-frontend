@@ -6,7 +6,7 @@ export const chatbotWhatsappParaHotel: Post = {
   title: "Chatbot para hotel e pousada: atenda hóspedes e receba pedidos de reserva no WhatsApp",
   seoTitle: "Chatbot para hotel e pousada no WhatsApp (grátis)",
   description:
-    "Um chatbot para hotel e pousada responde hóspedes no WhatsApp, anota pedidos de reserva e de serviço de quarto e avisa a recepção. Grátis e sem código.",
+    "Um chatbot para hotel e pousada responde hóspedes no WhatsApp e anota pedidos de reserva. Com mensagem de boas-vindas para hóspedes e Airbnb. Grátis.",
   section: "Hotelaria",
   keywords: [
     "chatbot para hotel",
@@ -16,6 +16,10 @@ export const chatbotWhatsappParaHotel: Post = {
     "atendimento automático para hotel no whatsapp",
     "mensagem automática para pousada",
     "chatbot para hotel grátis",
+    "mensagem de boas vindas para hóspedes",
+    "mensagem de boas vindas para hóspedes airbnb",
+    "chatbot hotelaria",
+    "agente de ia para hotelaria",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -25,7 +29,7 @@ export const chatbotWhatsappParaHotel: Post = {
     { name: "Turismo", sameAs: "https://pt.wikipedia.org/wiki/Turismo" },
   ],
   published: "2026-12-17",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para hotel e pousada responde na hora sobre quartos, diárias, check-in, café da manhã, estacionamento e como chegar, anota pedidos de reserva e de serviço de quarto e passa para a recepção o que precisa de atenção. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe as informações da hospedagem, conecta o número que os hóspedes já usam e começa em cerca de um minuto.",
   takeaways: [
@@ -246,6 +250,49 @@ export const chatbotWhatsappParaHotel: Post = {
       ],
     },
 
+    { type: "h2", id: "boas-vindas", text: "Mensagem de boas-vindas para hóspedes: 7 modelos" },
+    {
+      type: "p",
+      text: "O hóspede lê essa mensagem na porta, com a mala na mão. Coloque primeiro o que ele precisa agora: como entrar, o Wi-Fi e quem chamar. As dicas de passeio podem esperar.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Hotel ou pousada, no check-in",
+          text: "Bem-vindo à [nome da hospedagem], [nome]! Seu quarto é o [número]. Wi-Fi: [rede], senha [senha]. Café da manhã das [hora] às [hora]. Precisou de algo, é só escrever aqui.",
+        },
+        {
+          label: "Airbnb ou casa de temporada",
+          text: "Olá, [nome]! A casa já está pronta. Endereço: [endereço]. A chave está [local], código [código]. O Wi-Fi é [rede], senha [senha]. Chegou bem? Me avise.",
+        },
+        {
+          label: "Chegada de madrugada",
+          text: "[Nome], sabemos que você chega tarde. A recepção fecha às [hora]; depois disso, [instruções de entrada]. Deixamos [item] no quarto. Boa viagem!",
+        },
+        {
+          label: "Família com crianças",
+          text: "Que bom receber vocês, [nome]! O berço já está no quarto, e a piscina infantil abre às [hora]. O jantar das crianças pode sair mais cedo: é só avisar até as [hora].",
+        },
+        {
+          label: "Casal em comemoração",
+          text: "Bem-vindos, [nomes]! Soubemos que é uma data especial. Deixamos um mimo no quarto. Se quiserem jantar a dois hoje, reservo a mesa até as [hora].",
+        },
+        {
+          label: "Hóspede que voltou",
+          text: "[Nome], que alegria ter você de volta! Reservamos o mesmo tipo de quarto da última vez. Quer mudar alguma coisa?",
+        },
+        {
+          label: "Cartão curto para o quarto",
+          text: "Seja bem-vindo! Este é o nosso WhatsApp: [número]. Toalhas, café, passeios ou um problema no chuveiro, escreva a qualquer hora. Equipe [nome da hospedagem].",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Mande código de porta e senha só na conversa particular do hóspede, e deixe essas informações fora da base do chatbot. Na manhã seguinte, pergunte se dormiu bem. Um problema que você descobre no primeiro dia ainda dá para resolver; na avaliação, não.",
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para hotel e pousada" },
     {
       type: "table",
@@ -349,6 +396,16 @@ export const chatbotWhatsappParaHotel: Post = {
       answer:
         "Não para hotéis e pousadas que usam IA para atender os próprios hóspedes. A mudança nos termos que a Meta anunciou em outubro de 2025 mira empresas de IA que oferecem assistentes de uso geral na Plataforma WhatsApp Business, e a Meta [afirmou ao TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) que empresas que usam IA no atendimento não são afetadas. No Brasil, o Cade suspendeu a aplicação desses termos e, [em março de 2026, manteve a suspensão](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) enquanto investiga o caso.",
     },
+    {
+      question: "Qual é uma boa mensagem de boas-vindas para hóspedes?",
+      answer:
+        "Uma mensagem curta com nome, quarto, Wi-Fi, horário do café e contato. Por exemplo: “Bem-vindo, [nome]! Seu quarto é o [número]. Wi-Fi: [rede], senha [senha]. Café das [hora] às [hora]. Precisou de algo, escreva aqui.”",
+    },
+    {
+      question: "O que escrever na mensagem de boas-vindas do Airbnb?",
+      answer:
+        "O endereço, como pegar a chave, o Wi-Fi, as regras principais da casa e o seu contato, nessa ordem. Mande no dia da chegada e peça para o hóspede avisar que entrou.",
+    },
   ],
   sources: [
     {
@@ -402,5 +459,12 @@ export const chatbotWhatsappParaHotel: Post = {
       url: "https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/",
     },
   ],
-  related: ["chatbot-whatsapp-para-agencia-de-viagens", "chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-imobiliaria"],
+  related: [
+    "chatbot-whatsapp-para-agencia-de-viagens",
+    "chatbot-whatsapp-para-delivery",
+    "chatbot-whatsapp-para-imobiliaria",
+    "chatbot-whatsapp-para-academia",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-escolas",
+  ],
 };

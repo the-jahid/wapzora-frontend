@@ -6,7 +6,7 @@ export const chatbotWhatsappParaAbogados: Post = {
   title: "Chatbot para abogados: IA en WhatsApp para despachos jurídicos en México",
   seoTitle: "Chatbot para abogados: WhatsApp con IA gratis",
   description:
-    "Cómo usar un chatbot con IA en el WhatsApp de tu despacho: filtrar asuntos, detectar urgencias y cuidar el secreto profesional. Gratis y sin código.",
+    "IA para abogados en México: un chatbot gratis filtra asuntos en WhatsApp, detecta urgencias y cuida el secreto profesional. Cómo elegir y configurarla.",
   section: "Abogados",
   keywords: [
     "chatbot para abogados",
@@ -17,6 +17,10 @@ export const chatbotWhatsappParaAbogados: Post = {
     "asistente virtual para abogados",
     "ia para abogados gratis",
     "chatbot legal",
+    "mejor ia para abogados méxico",
+    "ia para abogados méxico gratis",
+    "mejores ia para despachos de abogados",
+    "asistente virtual para firma de abogados",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://es.wikipedia.org/wiki/WhatsApp" },
@@ -26,7 +30,7 @@ export const chatbotWhatsappParaAbogados: Post = {
     { name: "Inteligencia artificial", sameAs: "https://es.wikipedia.org/wiki/Inteligencia_artificial" },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "Un chatbot para abogados es una recepción automática en WhatsApp: saluda, pregunta de qué materia es el asunto, en qué ciudad y qué tan urgente es, explica cómo funciona la primera consulta y avisa al abogado. No da asesoría jurídica ni promete resultados. Con Wapzora, un creador de chatbots con IA para WhatsApp, gratis y sin código, el despacho lo configura en cerca de un minuto con el número que ya usa.",
   takeaways: [
@@ -259,6 +263,42 @@ export const chatbotWhatsappParaAbogados: Post = {
       text: "El último mensaje lo puede preparar **Follow-ups** (seguimientos) con una regla simple: “Escribe, después de 3 días, a quien preguntó por una consulta y no la agendó. Menciona solo la materia, sin detalles del caso”. Revisa cada borrador: el celular del cliente lo puede leer alguien más.",
     },
 
+    { type: "h2", id: "como-elegir", text: "Cuál es la mejor IA para un despacho de abogados: 6 preguntas antes de elegir" },
+    {
+      type: "p",
+      text: "No hay una mejor IA para todos los despachos. Hay una que resiste estas preguntas y otra que no. Hazlas antes de pagar una suscripción o de subir un expediente:",
+    },
+    {
+      type: "ol",
+      items: [
+        "**¿Qué tarea me quita hoy?** Si pierdes prospectos, necesitas atención. Si se te van las tardes buscando criterios, necesitas un buscador jurídico.",
+        "**¿De dónde saca la respuesta?** Una IA para WhatsApp debe contestar solo con tus documentos. Una de investigación debe enlazar la fuente original.",
+        "**¿Qué hace cuando no sabe?** Pregúntale algo que no pueda saber. Si inventa, descártala.",
+        "**¿Quién puede leer lo que subo?** Revisa si usan tus datos para entrenar modelos y cómo se borran. Si no queda claro, no subas nada de un cliente.",
+        "**¿Se adapta a México?** Muchas herramientas en español citan leyes de España, Colombia o Argentina. Pruébala con un tema de tu estado.",
+        "**¿Cuánto cuesta cuando crece?** Compara el precio por usuario y no solo el plan de entrada.",
+      ],
+    },
+    {
+      type: "table",
+      caption: "Qué IA conviene según el problema del despacho",
+      head: ["Tu problema", "Lo que conviene", "¿Hay opción gratis?"],
+      rows: [
+        ["Los prospectos escriben y nadie contesta", "Chatbot en WhatsApp", "Sí, Wapzora"],
+        [
+          "Escritos y contratos toman demasiado",
+          "Asistente general para borradores, sin datos del cliente",
+          "Sí, con límites",
+        ],
+        [
+          "Buscar jurisprudencia",
+          "El Semanario Judicial de la Federación y un buscador jurídico",
+          "El Semanario es gratuito",
+        ],
+        ["Plazos y expedientes en desorden", "Software de gestión para despachos", "Depende del proveedor"],
+      ],
+    },
+
     { type: "h2", id: "opciones", text: "WhatsApp Business, API o chatbot: qué le conviene a un despacho" },
     {
       type: "table",
@@ -339,6 +379,11 @@ export const chatbotWhatsappParaAbogados: Post = {
       question: "¿Cuánto cuesta un chatbot para un despacho de abogados?",
       answer:
         "Wapzora es gratis. Las plataformas con la API oficial de WhatsApp cobran una mensualidad más las tarifas de Meta por mensaje, y tienen sentido para firmas con varias oficinas.",
+    },
+    {
+      question: "¿Qué IA pueden usar gratis los abogados en México?",
+      answer:
+        "Para atender WhatsApp, Wapzora es gratis y contesta con la información de tu despacho. Para borradores, ChatGPT, Claude y Gemini tienen versiones gratuitas con límites. Para jurisprudencia, consulta el Semanario Judicial de la Federación, que es público, y verifica ahí cualquier criterio que cite una IA.",
     },
   ],
   sources: [

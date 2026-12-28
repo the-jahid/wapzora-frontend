@@ -2,10 +2,10 @@ import type { Post } from "./types";
 
 export const howToCreateAWhatsappChatbot: Post = {
   slug: "how-to-create-a-whatsapp-chatbot",
-  title: "How to create a WhatsApp chatbot for your business (no code)",
-  seoTitle: "How to Create a WhatsApp Chatbot (No Code, 2026)",
+  title: "How to create a WhatsApp chatbot for free (no code)",
+  seoTitle: "How to Create a WhatsApp Chatbot Free (No Code)",
   description:
-    "How to create a WhatsApp chatbot without code: compare Meta Business Agent, the WhatsApp API and AI agents for your own number, then build one step by step.",
+    "How to create a WhatsApp chatbot for free, without code or Python: compare 4 free options, then build an AI chatbot for your business number step by step.",
   section: "Chatbots",
   keywords: [
     "how to create a whatsapp chatbot",
@@ -15,13 +15,17 @@ export const howToCreateAWhatsappChatbot: Post = {
     "how to create a whatsapp chatbot for business",
     "how does a whatsapp chatbot work",
     "whatsapp ai chatbot",
+    "how to create a whatsapp chatbot for free",
+    "how to create whatsapp bot",
+    "whatsapp bot free",
+    "whatsapp ai chatbot price",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
     { name: "Chatbot", sameAs: "https://en.wikipedia.org/wiki/Chatbot" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "To create a WhatsApp chatbot without code, pick how it connects to WhatsApp, give it your business information, write its instructions, connect your number and test it with real questions. Small businesses can use Meta Business Agent where it's available, a WhatsApp Business Platform (API) provider, or a tool like Wapzora that links to the number they already use.",
   takeaways: [
@@ -121,6 +125,43 @@ export const howToCreateAWhatsappChatbot: Post = {
       type: "note",
       title: "If you're a developer",
       text: "You can also code a chatbot with the WhatsApp Cloud API, a webhook server and a language model API. Plan for hosting, message templates, error handling and keeping the bot's knowledge up to date.",
+    },
+
+    { type: "h2", id: "free", text: "How to make a WhatsApp chatbot for free" },
+    {
+      type: "p",
+      text: "“Free” means different things from one tool to the next. Some are free but only send fixed text, some are free up to a limit, and some are free to download but cost you a server and your evenings. Here's what each free route gives you:",
+    },
+    {
+      type: "table",
+      caption: "Free ways to create a WhatsApp bot",
+      head: ["Free route", "What you get", "What it still costs you"],
+      rows: [
+        [
+          "WhatsApp Business app tools",
+          "Greeting messages, away messages and quick replies",
+          "Your time: a person still answers every real question",
+        ],
+        [
+          "Meta Business Agent",
+          "AI answers inside the WhatsApp Business app, where it's available",
+          "Paid plans once you pass the free monthly allowance",
+        ],
+        [
+          "Your own bot in Python or n8n",
+          "Full control over every reply",
+          "Coding, a server that stays online, AI usage and Meta's message fees on the API",
+        ],
+        [
+          "Wapzora",
+          "An AI chatbot on your current number, with order taking and follow-ups",
+          "Nothing: it's fully free and needs no code",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: "You don't need Python, GitHub projects or a paid ChatGPT plan to get a working bot. Code makes sense when you want a custom workflow and have a developer to look after it. If you want customers to get answers from your price list tonight, use a no-code tool and spend the time on your business information instead.",
     },
 
     { type: "h2", id: "step-by-step", text: "How to create a WhatsApp AI chatbot, step by step" },
@@ -251,6 +292,21 @@ export const howToCreateAWhatsappChatbot: Post = {
       answer:
         "Yes, for businesses serving their own customers. Meta's 2026 terms bar AI companies from offering general-purpose assistants like ChatGPT on the WhatsApp Business Platform, except where Meta is legally required to allow them. Whatever tool you use, follow the WhatsApp Business Messaging Policy: only message people who opted in, and respect anyone who asks you to stop.",
     },
+    {
+      question: "How does a WhatsApp chatbot work?",
+      answer:
+        "A customer writes to your number, and the chatbot reads the message, finds the answer in the information you gave it and replies in the same chat. A rule-based bot matches keywords or menu numbers. An AI chatbot understands the question itself, so “how much is the blue one?” works as well as a menu choice.",
+    },
+    {
+      question: "Do I need Python to create a WhatsApp bot?",
+      answer:
+        "No. Python is one way to build a bot on the WhatsApp API, and you'd also host and maintain it. No-code tools such as Wapzora let you upload your business information, write instructions in plain language and link your number, with no programming.",
+    },
+    {
+      question: "How much does a WhatsApp AI chatbot cost?",
+      answer:
+        "It depends on the route. API providers usually charge a subscription plus Meta's per-message fees, and Meta Business Agent has a free monthly allowance with paid plans above it. Wapzora is free.",
+    },
   ],
   sources: [
     {
@@ -279,5 +335,12 @@ export const howToCreateAWhatsappChatbot: Post = {
       url: "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/",
     },
   ],
-  related: ["whatsapp-auto-reply", "chatgpt-whatsapp-business", "how-to-take-orders-on-whatsapp"],
+  related: [
+    "whatsapp-auto-reply",
+    "chatgpt-whatsapp-business",
+    "how-to-take-orders-on-whatsapp",
+    "whatsapp-chatbot-for-restaurants",
+    "whatsapp-chatbot-for-ecommerce",
+    "whatsapp-chatbot-for-real-estate",
+  ],
 };

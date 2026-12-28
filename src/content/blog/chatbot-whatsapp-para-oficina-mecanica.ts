@@ -6,7 +6,7 @@ export const chatbotWhatsappParaOficinaMecanica: Post = {
   title: "Chatbot para oficina mecânica: atenda no WhatsApp sem sair de baixo do carro",
   seoTitle: "Chatbot para oficina mecânica (grátis)",
   description:
-    "Um chatbot para oficina mecânica responde no WhatsApp, anota carro, placa, defeito e o melhor dia para a avaliação e avisa o mecânico. Grátis e sem código.",
+    "Um chatbot para oficina mecânica responde no WhatsApp e anota carro, placa e defeito. Com modelo de orçamento de oficina para copiar. Grátis.",
   section: "Oficinas",
   keywords: [
     "chatbot para oficina mecânica",
@@ -16,6 +16,10 @@ export const chatbotWhatsappParaOficinaMecanica: Post = {
     "mensagem para clientes de oficina mecânica",
     "como atrair clientes para oficina mecânica",
     "orçamento de oficina mecânica",
+    "modelo de orçamento oficina mecânica",
+    "como fazer um orçamento de oficina mecânica",
+    "modelo de orçamento de serviço oficina",
+    "mensagem para cliente de oficina",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +28,7 @@ export const chatbotWhatsappParaOficinaMecanica: Post = {
     { name: "Manutenção automotiva" },
   ],
   published: "2026-12-25",
-  updated: "2026-12-25",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para oficina mecânica responde enquanto a equipe trabalha: informa serviços, horários e endereço, anota modelo, ano, placa e o que o carro está fazendo, recebe fotos e áudios, registra o dia preferido para a avaliação e avisa o mecânico. Ele não dá diagnóstico nem fecha orçamento. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe a lista de serviços, conecta o número da oficina e começa em cerca de um minuto.",
   takeaways: [
@@ -105,6 +109,40 @@ export const chatbotWhatsappParaOficinaMecanica: Post = {
     {
       type: "p",
       text: "Aqui o WhatsApp ajuda a oficina: o orçamento enviado e o “pode fazer” ficam por escrito, com data e hora. Apareceu outro defeito com o carro desmontado? Mande foto, novo valor e espere o novo “sim”. Depois de aprovado, o orçamento só muda se os dois concordarem (art. 40, § 2º). E o cliente tem 90 dias para reclamar de defeito aparente em serviço durável (art. 26, II).",
+    },
+
+    { type: "h2", id: "modelo-orcamento", text: "Modelo de orçamento de oficina mecânica para copiar" },
+    {
+      type: "p",
+      text: "Você não precisa de planilha para mandar um orçamento correto. Este modelo cabe numa mensagem e traz o que o art. 40 do Código de Defesa do Consumidor pede: mão de obra, materiais, condições de pagamento e datas.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Orçamento completo",
+          text: "ORÇAMENTO nº [número] – [nome da oficina]\nCNPJ: [número] | Data: [data] | Válido até: [data]\n\nCliente: [nome]\nVeículo: [modelo, ano] | Placa: [placa] | Km: [km]\n\nProblema relatado: [descrição]\nO que encontramos: [diagnóstico]\n\nPeças\n• [peça, marca] – [quantidade] × R$ [valor]\n• [peça, marca] – [quantidade] × R$ [valor]\nSubtotal: R$ [valor]\n\nMão de obra\n• [serviço] – R$ [valor]\nSubtotal: R$ [valor]\n\nTOTAL: R$ [valor]\nPagamento: [condições]\nInício: [data] | Entrega: [data]\nGarantia: [prazo]\n\nPara autorizar, responda: APROVO o orçamento [número].",
+        },
+        {
+          label: "Orçamento de funilaria e pintura",
+          text: "ORÇAMENTO nº [número] – [nome da oficina]\nVeículo: [modelo] | Placa: [placa]\n\n• Desamassar [peça] – R$ [valor]\n• Pintura de [peça], cor [código] – R$ [valor]\n• Polimento – R$ [valor]\n• Peças: [lista] – R$ [valor]\n\nTOTAL: R$ [valor] | Prazo: [número] dias úteis\nFotos do antes em anexo. Responda APROVO para começar.",
+        },
+      ],
+    },
+    { type: "h3", text: "Como fazer um orçamento de oficina mecânica em 5 passos" },
+    {
+      type: "ol",
+      items: [
+        "**Anote os dados antes de abrir o capô:** cliente, telefone, modelo, placa e quilometragem.",
+        "**Fotografe o defeito.** A foto explica o preço melhor do que o nome da peça.",
+        "**Separe peça de mão de obra.** O cliente compara, e a lei pede.",
+        "**Coloque prazo e validade.** Sem prazo combinado, o orçamento vale por 10 dias.",
+        "**Espere o “aprovo” por escrito.** Apareceu outro defeito? Faça um orçamento novo só para ele.",
+      ],
+    },
+    {
+      type: "p",
+      text: "O chatbot não monta o orçamento, porque não viu o carro. Ele adianta o passo 1: quando o cliente chega, os dados já estão em **Orders** (pedidos).",
     },
 
     { type: "h2", id: "nunca-sozinho", text: "O que o robô da oficina nunca deve fazer sozinho" },
@@ -320,6 +358,16 @@ export const chatbotWhatsappParaOficinaMecanica: Post = {
       answer:
         "Quem avisa é a oficina, com uma mensagem pronta. Se o cliente perguntar, o robô chama você. Se o seu sistema de gestão tiver API, uma ferramenta **API Request** permite que ele consulte a situação da ordem de serviço.",
     },
+    {
+      question: "Como fazer um orçamento de oficina mecânica?",
+      answer:
+        "Identifique o cliente e o carro, descreva o defeito, liste peças e mão de obra separadas, some o total e informe pagamento, prazo de início, entrega e validade. Mande por escrito e só comece depois do “aprovo” do cliente.",
+    },
+    {
+      question: "O que não pode faltar no orçamento da oficina?",
+      answer:
+        "Valor da mão de obra, peças e materiais, condições de pagamento e datas de início e término do serviço. É o que pede o art. 40 do Código de Defesa do Consumidor.",
+    },
   ],
   sources: [
     { title: "Frota brasileira envelhece e achar peças de reposição vira um desafio", publisher: "Vrum, com dados do Sindipeças", url: "https://www.vrum.com.br/mercado/2026/07/7453060-frota-brasileira-envelhece-e-achar-pecas-de-reposicao-vira-um-desafio.html" },
@@ -330,5 +378,12 @@ export const chatbotWhatsappParaOficinaMecanica: Post = {
     { title: "About using Meta Business Agent to chat with customers", publisher: "WhatsApp Help Center", url: "https://faq.whatsapp.com/291930066973116" },
     { title: "WhatsApp Business Messaging Policy", publisher: "WhatsApp", url: "https://whatsappbusiness.com/policy/" },
   ],
-  related: ["chatbot-whatsapp-para-concessionaria", "chatbot-whatsapp-para-provedor-de-internet", "chatbot-whatsapp-para-varejo"],
+  related: [
+    "chatbot-whatsapp-para-concessionaria",
+    "chatbot-whatsapp-para-provedor-de-internet",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-corretora-de-seguros",
+    "chatbot-whatsapp-para-contabilidade",
+    "chatbot-whatsapp-para-delivery",
+  ],
 };

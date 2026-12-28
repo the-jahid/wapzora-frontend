@@ -363,11 +363,83 @@ These change often. Recheck them, then update the post’s `updated` date.
 
 The posts describe Wapzora as connecting through Linked devices. Keep it that way: Wapzora isn’t part of Meta’s WhatsApp Business Platform, so don’t describe it as an official API or Meta partner.
 
+## Refresh of all 45 posts, 28 December 2026
+
+Search Console, 15–27 December 2026 (the site’s first two weeks): 201 impressions, 3 clicks, average position 31.9. The daily average ran between 33 and 64 from 23 December. A handful of broad searches cause the poor average:
+
+| Search | Post | Impressions | Position |
+| --- | --- | --- | --- |
+| how to take orders on whatsapp business | how-to-take-orders-on-whatsapp | 43 | 69.7 |
+| whatsapp ordering | how-to-take-orders-on-whatsapp | 13 | 92.1 |
+| auto message whatsapp, and variants | whatsapp-auto-reply | 13 | 80–91 |
+| whatsapp chatbot for restaurants | whatsapp-chatbot-for-restaurants | 10 | 31.9 |
+| whatsapp ordering india | whatsapp-ordering-for-restaurants-india | 6 | 62.5 |
+| como usar o chatbot do whatsapp business no mercado imobiliario | chatbot-whatsapp-para-imobiliaria | 6 | 11.0 |
+| how can ca firms use chat pdf to answer client queries from tax rule pdfs? | whatsapp-chatbot-for-ca-firms | 4 | 5.5 |
+
+Specific questions already rank from 4 to 11; broad phrases rank from 60 to 92. So each post got a new section, and one or two FAQ answers, for a specific phrase that Google’s autocomplete suggests in the post’s country. Search Console’s two near-page-one questions got their own headings. Track these phrases, not only the site average: the average gets worse whenever Google tries a page on a new broad search.
+
+Volumes are SEOData’s monthly estimates; “–” means below its threshold.
+
+| Post | New section targets | Volume |
+| --- | --- | --- |
+| how-to-create-a-whatsapp-chatbot | how to create a whatsapp chatbot for free, whatsapp bot free | – |
+| whatsapp-auto-reply | auto message whatsapp | 90 (US); “whatsapp auto reply message” 390 (India) |
+| how-to-take-orders-on-whatsapp | how to take orders on whatsapp business, how to place an order on whatsapp | – |
+| whatsapp-follow-up-messages | payment and quotation follow-up messages | – |
+| chatgpt-whatsapp-business | chatgpt whatsapp business number, link | – |
+| whatsapp-chatbot-for-restaurants | restaurant chatbot (examples) | 140 (US) |
+| whatsapp-chatbot-for-real-estate | real estate chatbot (examples) | 260 (US) |
+| whatsapp-chatbot-for-ecommerce | how to sell on whatsapp business | – |
+| whatsapp-chatbot-for-travel-agency | travel chatbot examples | – |
+| whatsapp-chatbot-for-education | whatsapp business description for education | 880 (India) |
+| whatsapp-chatbot-for-hotels | hotel welcome message sample | – |
+| whatsapp-chatbot-for-retail-stores | retail chatbot examples | – |
+| whatsapp-chatbot-for-car-dealerships | car dealership chatbot sold a car for $1 | – |
+| whatsapp-chatbot-for-insurance-agents | insurance chatbot examples, whatsapp status for insurance agent | – |
+| whatsapp-chatbot-for-gyms | gym follow up message, best ai chatbot for gym | – |
+| whatsapp-chatbot-for-coaching-institutes | whatsapp business description for coaching classes | “whatsapp business description” 590 (India) |
+| whatsapp-chatbot-for-real-estate-india | short real estate messages to clients | – |
+| whatsapp-ordering-for-restaurants-india | how customers order on whatsapp, business description for a restaurant | – |
+| whatsapp-chatbot-for-boutiques | description and group names for a clothing business | – |
+| whatsapp-chatbot-for-ca-firms | ai for ca firms, tax rule PDFs, ITR reminder messages | – |
+| chatbot-whatsapp-para-delivery | imprimir pedidos do whatsapp | – |
+| chatbot-whatsapp-para-advogados | whatsapp business para advogados | – |
+| chatbot-whatsapp-para-imobiliaria | chatbot no mercado imobiliário, script para corretor | – |
+| chatbot-whatsapp-para-loja-de-roupas | mensagem para clientes de loja de roupas | – |
+| chatbot-whatsapp-para-contabilidade | mensagem de final de ano para clientes contabilidade | – |
+| chatbot-whatsapp-para-hotel | mensagem de boas vindas para hóspedes | 260 (Brazil) |
+| chatbot-whatsapp-para-varejo | mensagem para clientes de loja, pós-venda | “mensagem pós venda” 140 (Brazil) |
+| chatbot-whatsapp-para-concessionaria | mensagem de pós-venda para loja de carros | – |
+| chatbot-whatsapp-para-corretora-de-seguros | mensagem de renovação de seguro | – |
+| chatbot-whatsapp-para-academia | mensagem para alunos de academia ausentes | – |
+| chatbot-whatsapp-para-provedor-de-internet | mensagem de cobrança whatsapp | 260 (Brazil) |
+| chatbot-whatsapp-para-escolas | mensagem para pais de alunos | 720 (Brazil) |
+| chatbot-whatsapp-para-agencia-de-viagens | mensagem para cliente de agência de viagens | – |
+| chatbot-whatsapp-para-oficina-mecanica | modelo de orçamento oficina mecânica | – |
+| chatbot-whatsapp-para-ecommerce | mensagem para recuperar carrinho abandonado | 140 (Brazil) |
+| chatbot-whatsapp-para-restaurantes | mensaje de bienvenida whatsapp business restaurante | “mensaje de bienvenida whatsapp business” 170 (Mexico) |
+| chatbot-whatsapp-para-inmobiliarias | funnel whatsapp para inmobiliarias | – |
+| chatbot-whatsapp-para-contadores | ia para contadores gratis | – |
+| chatbot-whatsapp-para-abogados | mejor ia para despachos de abogados | – |
+| como-vender-ropa-por-whatsapp | frases para vender ropa | 720 (Mexico) |
+| chatbot-whatsapp-per-ristoranti | messaggio di benvenuto e di assenza whatsapp business, esempi | – |
+| chatbot-whatsapp-per-hotel | messaggio di benvenuto b&b | – |
+| chatbot-whatsapp-per-avvocati | ia per avvocati quale scegliere | “ia per avvocati” 140 (Italy) |
+| chatbot-whatsapp-per-commercialisti | elenco documenti per 730 | – |
+| chatbot-whatsapp-per-amministratori-di-condominio | regolamento gruppo whatsapp condominio, avvisi ai condomini | – |
+
+Titles changed where the evidence was clear: how-to-create, auto-reply, orders, follow-up, chatgpt, real estate, retail, insurance, CA firms and como-vender-ropa. English and Portuguese posts now suggest six related posts instead of three, for more internal links. The posts that mention WhatsApp’s order tools now say they were removed, with access ending on 28 December 2026.
+
+Indexing on 28 December: 43 of the site’s 48 URLs were indexed. “Crawled – currently not indexed”: whatsapp-chatbot-for-ca-firms, chatbot-whatsapp-para-inmobiliarias, chatbot-whatsapp-para-contadores and como-vender-ropa-por-whatsapp. Never fetched: chatbot-whatsapp-per-avvocati. The homepage links to /blog but to none of the posts.
+
+Facts added: the 512-character description limit is from [Meta’s business profile reference](https://developers.facebook.com/docs/whatsapp/cloud-api/reference/business-profiles/) and covers the Platform; WhatsApp states no limit for the app. The 730 document list is a base for 2026 income: check it against the Agenzia delle Entrate’s 730/2027 instructions in spring 2027.
+
 ## Adding a post
 
 1. Add a file in `src/content/blog/` that exports a `Post` (see `types.ts`), and add it to `posts` in `src/content/blog/index.ts`. For a post in Brazilian Portuguese, Mexican Spanish or Italian, set `lang` to `"pt-BR"`, `"es-MX"` or `"it-IT"` and give it a slug in that language. For an English post written for India, set `lang: "en-IN"`. If the same industry exists in another language, add both slugs to a group in `countryVersions`.
 2. Keep `seoTitle` to 50 characters or fewer, so the title with “ | Wapzora” fits in 60, and keep `description` between 120 and 160 characters.
-3. Give every `h2` block a unique `id`. Internal links start with `/`.
+3. Give every `h2` block a unique `id`. Internal links start with `/`. Don’t put a link inside `**bold**`: marks don’t nest.
 4. Run `npm run build`. The new post, its share image, the sitemap and both llms files are generated.
 
 ## After launch

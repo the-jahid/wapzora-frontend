@@ -5,7 +5,7 @@ export const whatsappChatbotForEducation: Post = {
   title: "WhatsApp chatbot for education: answer admission questions and capture enrollments 24/7",
   seoTitle: "WhatsApp Chatbot for Education (Free, No Code)",
   description:
-    "A free WhatsApp chatbot for education answers course, fee and admission questions, captures enrollments and follows up. For schools, institutes and tutors.",
+    "A free WhatsApp chatbot for education answers fee and admission questions and captures enrollments. Plus 8 WhatsApp Business description samples to copy.",
   section: "Education",
   keywords: [
     "whatsapp chatbot for education",
@@ -15,6 +15,10 @@ export const whatsappChatbotForEducation: Post = {
     "whatsapp automation for education",
     "whatsapp chatbot for admissions",
     "whatsapp business description for education",
+    "whatsapp business description for education sample",
+    "whatsapp business education description",
+    "education chatbot",
+    "education chatbot examples",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -23,7 +27,7 @@ export const whatsappChatbotForEducation: Post = {
     { name: "Tutoring", sameAs: "https://en.wikipedia.org/wiki/Tutoring" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "A WhatsApp chatbot for education answers students' and parents' questions about courses, fees, schedules and admissions, captures enrollment requests and follows up with people who asked but didn't join. Schools, coaching institutes, language centers and course creators can set one up for free with Wapzora: upload your course details, link your WhatsApp number and go live in about a minute.",
   takeaways: [
@@ -158,6 +162,57 @@ export const whatsappChatbotForEducation: Post = {
       text: "Message only people who contacted you or agreed to hear from you, as the [WhatsApp Business Messaging Policy](https://whatsappbusiness.com/policy/) requires. Our [WhatsApp follow-up guide](/blog/whatsapp-follow-up-messages) has more on timing.",
     },
 
+    { type: "h2", id: "business-description", text: "WhatsApp Business description for education: 8 samples to copy" },
+    {
+      type: "p",
+      text: "Your description is the short text families see when they open your WhatsApp profile. Meta's documentation sets a [limit of 512 characters](https://developers.facebook.com/docs/whatsapp/cloud-api/reference/business-profiles/) for it on the WhatsApp Business Platform. That's characters, not words: about 80 words at most. Samples 1 to 7 are under 256 characters, so they stay readable on a phone. Sample 8 uses more of the space.",
+    },
+    {
+      type: "p",
+      text: "Say who you teach, what you teach, where, and what to send you. Replace the text in [brackets]:",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "1. Coaching institute",
+          text: "[Institute name] offers classroom and online coaching for [exams or subjects] in [city]. Small batches, weekly tests and doubt-clearing sessions. Message us for fees, batch timings and a demo class.",
+        },
+        {
+          label: "2. School",
+          text: "[School name], [city]. Classes from [grade] to [grade], [board or curriculum]. Admissions for [year] are open. Message us your child's age and grade for fees and a campus visit.",
+        },
+        {
+          label: "3. Language school",
+          text: "[School name] teaches [languages] to adults and children in [city] and online, from beginner to advanced. Flexible schedules. Ask us for a level test and the next start dates.",
+        },
+        {
+          label: "4. Private tutor",
+          text: "[Name], [subject] tutor for grades [range]. One-to-one and small-group lessons, at home or online. Send me the grade, the subject and your free hours for a trial lesson.",
+        },
+        {
+          label: "5. Computer or skills training",
+          text: "[Center name] trains beginners in [skills], with practical projects and a course certificate. Weekday and weekend batches in [city]. Message us for the syllabus and fees.",
+        },
+        {
+          label: "6. Preschool or daycare",
+          text: "[Preschool name] welcomes children from [age] to [age] in [area]. Open [days], [time] to [time]. Message us to ask about places, fees and a visit with your child.",
+        },
+        {
+          label: "7. Online course creator",
+          text: "Online courses in [topic] by [name]. Learn at your own pace with [videos, live classes or exercises]. Message me your goal, and I'll tell you which course fits.",
+        },
+        {
+          label: "8. Long version",
+          text: "[Institute name] has taught [subjects] in [city] since [year]. We run classroom and online batches for [grades or exams], with small groups, weekly tests and time for every student's questions. Parents get regular updates. Our office is at [address], open [days] from [time] to [time]. Message us the student's class, the subject and your preferred timing. We'll send the fee structure and the next batch date, and book a free demo class.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "To add it, open your business profile in the WhatsApp Business app, tap the edit icon, fill in the description and choose **Education** as the category. Leave out promises such as “100% results”: they're the kind of claim the rules above don't allow.",
+    },
+
     { type: "h2", id: "templates", text: "WhatsApp message templates for education" },
     {
       type: "p",
@@ -174,20 +229,6 @@ export const whatsappChatbotForEducation: Post = {
         {
           label: "Away message",
           text: "Thanks for contacting [Institute name]! Our admissions team is available [days] from [time] to [time]. Leave your question and the course you're interested in, and we'll reply as soon as we're back.",
-        },
-      ],
-    },
-    { type: "h3", text: "Business description samples" },
-    {
-      type: "templates",
-      items: [
-        {
-          label: "Business description for a coaching institute",
-          text: "[Institute name] offers classroom and online coaching for [exams or subjects] in [city]. Small batches, experienced teachers, weekly tests and doubt-clearing sessions. Message us for fees, batch timings and a demo class.",
-        },
-        {
-          label: "Business description for a language school",
-          text: "[School name] teaches [languages] to adults and children in [city] and online, from beginner to advanced levels. Flexible schedules and certificate courses. Ask us about the next start dates.",
         },
       ],
     },
@@ -298,6 +339,16 @@ export const whatsappChatbotForEducation: Post = {
       answer:
         "Yes. Upload your course outline, pricing and refund policy, and turn on **Web Search** so the agent can read your sales page. It answers buyers' questions, saves enrollment requests and can share your checkout link from the knowledge base when a buyer is ready.",
     },
+    {
+      question: "What should I write in a WhatsApp Business description for education?",
+      answer:
+        "Say who you teach, which subjects or exams, where you are and what the family should send you. For example: “[Institute name] offers coaching for [exams] in [city]. Small batches and weekly tests. Message us for fees and a demo class.”",
+    },
+    {
+      question: "How long can a WhatsApp Business description be?",
+      answer:
+        "Meta's documentation gives 512 characters for the business description on the WhatsApp Business Platform, which is about 80 words. Two or three sentences are easier to read on a phone, so aim for under 256 characters.",
+    },
   ],
   sources: [
     {
@@ -325,6 +376,18 @@ export const whatsappChatbotForEducation: Post = {
       publisher: "WhatsApp Help Center",
       url: "https://faq.whatsapp.com/647349420360876",
     },
+    {
+      title: "WhatsApp business profiles reference",
+      publisher: "Meta for Developers",
+      url: "https://developers.facebook.com/docs/whatsapp/cloud-api/reference/business-profiles/",
+    },
   ],
-  related: ["whatsapp-auto-reply", "how-to-create-a-whatsapp-chatbot", "whatsapp-follow-up-messages"],
+  related: [
+    "whatsapp-auto-reply",
+    "how-to-create-a-whatsapp-chatbot",
+    "whatsapp-follow-up-messages",
+    "whatsapp-chatbot-for-coaching-institutes",
+    "whatsapp-chatbot-for-gyms",
+    "whatsapp-chatbot-for-travel-agency",
+  ],
 };

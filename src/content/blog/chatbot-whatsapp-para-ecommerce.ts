@@ -6,7 +6,7 @@ export const chatbotWhatsappParaEcommerce: Post = {
   title: "Chatbot para ecommerce: tire dúvidas, informe o frete e recupere vendas no WhatsApp",
   seoTitle: "Chatbot para ecommerce no WhatsApp (grátis)",
   description:
-    "Um chatbot para ecommerce responde sobre produto, frete, prazo e troca no WhatsApp, anota pedidos e retoma quem quase comprou. Grátis e sem código.",
+    "Um chatbot para ecommerce responde sobre produto, frete e troca no WhatsApp e retoma vendas. Com 6 mensagens para recuperar carrinho abandonado. Grátis.",
   section: "Ecommerce",
   keywords: [
     "chatbot para ecommerce",
@@ -17,6 +17,10 @@ export const chatbotWhatsappParaEcommerce: Post = {
     "recuperação de carrinho whatsapp",
     "chatbot nuvemshop",
     "chatbot whatsapp shopify",
+    "mensagem para recuperar carrinho abandonado",
+    "recuperação de carrinho abandonado whatsapp",
+    "melhor ia para ecommerce",
+    "como usar ia para ecommerce",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -25,7 +29,7 @@ export const chatbotWhatsappParaEcommerce: Post = {
     { name: "Código de Defesa do Consumidor", sameAs: "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Defesa_do_Consumidor" },
   ],
   published: "2026-12-25",
-  updated: "2026-12-25",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para ecommerce tira as dúvidas que travam a compra (tamanho, frete, prazo, troca e pagamento), reconhece o produto pelo print, envia fotos e links, anota pedidos, responde “cadê meu pedido?” e prepara o follow-up de quem perguntou e não comprou. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe a planilha de produtos e as políticas da loja, conecta o número e começa em cerca de um minuto.",
   takeaways: [
@@ -125,6 +129,45 @@ export const chatbotWhatsappParaEcommerce: Post = {
       text: "Cole essas regras em **Follow-ups**. O Wapzora lê as conversas recentes e prepara os rascunhos, e você confere antes de enviar.",
     },
 
+    { type: "h2", id: "mensagens-carrinho", text: "Mensagem para recuperar carrinho abandonado: 6 modelos" },
+    {
+      type: "p",
+      text: "Descubra o motivo antes de dar desconto. Quem parou no frete precisa de outra resposta, diferente de quem ficou em dúvida no tamanho. Use estes modelos com quem falou com a loja ou aceitou receber mensagens:",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Dúvida, 1 hora depois",
+          text: "Oi, [nome]! Vi que você estava olhando [produto]. Ficou alguma dúvida de tamanho, prazo ou pagamento? Respondo agora.",
+        },
+        {
+          label: "Frete caro",
+          text: "[Nome], para o seu CEP o frete é R$ [valor], e a partir de R$ [valor] em compras sai grátis. Falta pouco: quer uma sugestão para completar?",
+        },
+        {
+          label: "Pagamento recusado",
+          text: "Oi, [nome]! O pagamento do seu pedido não passou. Isso acontece bastante por limite ou segurança do banco. Quer tentar por Pix? O valor fica R$ [valor].",
+        },
+        {
+          label: "Insegurança",
+          text: "[Nome], é a sua primeira compra com a gente? Você tem 7 dias para desistir depois de receber, e o rastreio chega por aqui. Quer ver avaliações de quem comprou [produto]?",
+        },
+        {
+          label: "Estoque real",
+          text: "[Nome], restam [número] unidades de [produto] no [tamanho ou cor]. Quer que eu guarde o seu até [hora]?",
+        },
+        {
+          label: "Última mensagem",
+          text: "[Nome], vou liberar o seu carrinho hoje à noite. Se ainda quiser [produto], é só responder QUERO. Se não, tudo bem, e obrigado pela visita!",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Duas mensagens bastam: a da dúvida e a última. Cupom só na segunda, e nem sempre, porque o cliente aprende rápido a abandonar o carrinho para ganhar desconto. E “restam 3 unidades” só se for verdade.",
+    },
+
     { type: "h2", id: "regras", text: "Regras do ecommerce que o robô precisa saber" },
     {
       type: "table",
@@ -194,7 +237,7 @@ export const chatbotWhatsappParaEcommerce: Post = {
     },
     {
       type: "p",
-      text: "Vale planejar isso agora: desde 15 de novembro de 2026, o WhatsApp vem [removendo as ferramentas de pedido do app WhatsApp Business](https://faq.whatsapp.com/945451233102323), inclusive a aba de pedidos.",
+      text: "Vale planejar isso agora: entre 15 de novembro e 28 de dezembro de 2026, o WhatsApp [retirou as ferramentas de pedido do app WhatsApp Business](https://faq.whatsapp.com/945451233102323), inclusive a aba de pedidos.",
     },
     {
       type: "templates",
@@ -265,7 +308,7 @@ export const chatbotWhatsappParaEcommerce: Post = {
       caption: "Formas de automatizar o WhatsApp de uma loja virtual",
       head: ["Opção", "Custo", "Implantação", "Bom para", "Atenção"],
       rows: [
-        ["Catálogo e mensagens automáticas do WhatsApp Business", "Grátis", "Minutos", "Mostrar produtos e dar as boas-vindas", "Texto fixo; as ferramentas de pedido estão saindo do app"],
+        ["Catálogo e mensagens automáticas do WhatsApp Business", "Grátis", "Minutos", "Mostrar produtos e dar as boas-vindas", "Texto fixo; as ferramentas de pedido saíram do app"],
         ["IA da Meta (“IA para Empresas”)", "Grátis por enquanto; a Meta anunciou planos pagos", "Minutos, se a sua conta tiver acesso", "Dúvidas frequentes dentro do app", "Desconecta os dispositivos conectados"],
         ["App de recuperação de carrinho na API oficial", "Mensalidade e tarifas da Meta por mensagem", "Dias", "Avisos automáticos de carrinho e de status para quem aceitou receber", "Exige consentimento e modelos aprovados"],
         ["Wapzora", "Grátis", "Cerca de um minuto", "Lojas pequenas e médias que vendem na conversa", "Não dispara a cada carrinho abandonado no site"],
@@ -318,6 +361,16 @@ export const chatbotWhatsappParaEcommerce: Post = {
       answer:
         "Responde. Sem integração, ele explica os prazos e chama uma pessoa para o caso específico. Com uma ferramenta **API Request** ligada à sua loja, ele consulta o número do pedido e informa a situação atual.",
     },
+    {
+      question: "Qual é a melhor mensagem para recuperar carrinho abandonado?",
+      answer:
+        "A que pergunta o que impediu a compra. Por exemplo: “Oi, [nome]! Vi que você estava olhando [produto]. Ficou alguma dúvida de tamanho, prazo ou pagamento?” Ela abre uma conversa, enquanto um cupom enviado de cara só reduz a sua margem.",
+    },
+    {
+      question: "Como usar IA para ecommerce?",
+      answer:
+        "Comece onde você repete trabalho: respostas sobre produto, frete e troca no WhatsApp. Depois, use IA para descrições de produto e para rascunhar o follow-up de quem não comprou. Revise preços, prazos e promessas antes de publicar.",
+    },
   ],
   sources: [
     { title: "E-commerce no Brasil 2026: dados e cenário atual", publisher: "edrone, com dados da Abiacom", url: "https://edrone.me/br/blog/dados-ecommerce-brasil/" },
@@ -330,5 +383,12 @@ export const chatbotWhatsappParaEcommerce: Post = {
     { title: "Upcoming pricing updates for Meta Business Agent, service and utility messages", publisher: "Meta for Developers", url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/" },
     { title: "WhatsApp Business Messaging Policy", publisher: "WhatsApp", url: "https://whatsappbusiness.com/policy/" },
   ],
-  related: ["chatbot-whatsapp-para-loja-de-roupas", "chatbot-whatsapp-para-varejo", "chatbot-whatsapp-para-delivery"],
+  related: [
+    "chatbot-whatsapp-para-loja-de-roupas",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-delivery",
+    "chatbot-whatsapp-para-concessionaria",
+    "chatbot-whatsapp-para-agencia-de-viagens",
+    "chatbot-whatsapp-para-provedor-de-internet",
+  ],
 };

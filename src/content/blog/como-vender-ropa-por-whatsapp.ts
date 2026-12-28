@@ -3,10 +3,10 @@ import type { Post } from "./types";
 export const comoVenderRopaPorWhatsapp: Post = {
   slug: "como-vender-ropa-por-whatsapp",
   lang: "es-MX",
-  title: "Cómo vender ropa por WhatsApp en México: frases, catálogo y un chatbot con IA gratis",
-  seoTitle: "Cómo vender ropa por WhatsApp (mensajes y chatbot)",
+  title: "Cómo vender ropa por WhatsApp en México: 40 frases, catálogo y un chatbot con IA gratis",
+  seoTitle: "Vender ropa por WhatsApp: 40 frases y mensajes",
   description:
-    "Guía para vender ropa por WhatsApp: catálogo con medidas, frases y mensajes listos para copiar, cobros seguros y un chatbot con IA gratis que toma pedidos.",
+    "40 frases para vender ropa de mujer, hombre, niños, deportiva y usada por WhatsApp, con mensajes listos, catálogo, cobros y un chatbot con IA gratis.",
   section: "Tiendas de ropa",
   keywords: [
     "cómo vender ropa por whatsapp",
@@ -17,6 +17,11 @@ export const comoVenderRopaPorWhatsapp: Post = {
     "ia para tiendas de ropa",
     "chatbot para tienda de ropa",
     "chatbot para tienda online",
+    "frases para vender ropa",
+    "frases para vender ropa de mujer",
+    "frases para vender ropa usada",
+    "frases para vender ropa de niños",
+    "frases para vender ropa deportiva",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://es.wikipedia.org/wiki/WhatsApp" },
@@ -29,7 +34,7 @@ export const comoVenderRopaPorWhatsapp: Post = {
     },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "Para vender ropa por WhatsApp necesitas cinco cosas: un catálogo con fotos, precio y medidas; respuestas rápidas; el pedido por escrito con talla, color y total; un cobro verificado, y una política de cambios clara. Un chatbot con IA contesta tallas y precios y toma el pedido por ti. Wapzora lo hace gratis y sin código en el número que ya usas, y se configura en cerca de un minuto.",
   takeaways: [
@@ -81,6 +86,82 @@ export const comoVenderRopaPorWhatsapp: Post = {
     {
       type: "p",
       text: "Usa la escasez solo cuando sea cierta. Si dices “últimas 3 piezas” y mañana hay veinte, pierdes la confianza de quien te compra y te arriesgas a una queja: la ley pide que la publicidad sea [veraz, comprobable y clara](https://mley.mx/LFPC/articulo/32/).",
+    },
+
+    { type: "h2", id: "frases-por-tipo", text: "30 frases para vender ropa de mujer, hombre, niños, deportiva y usada" },
+    {
+      type: "p",
+      text: "Las 10 frases de arriba sirven para cualquier tienda. Estas hablan de lo que le preocupa a cada comprador: cómo se ve, cuánto dura o cuánto le va a quedar a un niño que crece cada mes.",
+    },
+    { type: "h3", text: "Frases para vender ropa de mujer" },
+    {
+      type: "ul",
+      items: [
+        "“El vestido que te sirve para la oficina el viernes y para la cena el sábado.”",
+        "“Tiene bolsas. Sí, bolsas de verdad.”",
+        "“Tela que no se transparenta: te mando foto a contraluz.”",
+        "“Talla 13 y 15 con el mismo corte, no la versión triste.”",
+        "“Con tenis se ve casual; con tacón, de boda. ¿Para qué lo quieres?”",
+        "“Pantalón de tiro alto que no se baja cuando te sientas.”",
+      ],
+    },
+    { type: "h3", text: "Frases para vender ropa de hombre" },
+    {
+      type: "ul",
+      items: [
+        "“Camisa que no necesita plancha. Lista en cinco minutos.”",
+        "“Tres playeras básicas y resuelves la semana.”",
+        "“Mide 178 y pesa 80: a él le quedó la L. ¿Cuánto mides tú?”",
+        "“El pantalón de siempre, ahora con tela que estira.”",
+        "“¿Regalo para tu papá? Dime su talla de camisa y te paso tres opciones.”",
+      ],
+    },
+    { type: "h3", text: "Frases para vender ropa de niños" },
+    {
+      type: "ul",
+      items: [
+        "“Pantalón con cintura ajustable: le queda hoy y le queda en seis meses.”",
+        "“Algodón suave, sin etiquetas que piquen.”",
+        "“Aguanta recreo, lodo y lavadora.”",
+        "“Dime su edad y estatura y te digo la talla, para que no tengas que cambiarla.”",
+        "“Pijama de [personaje] en tallas 2 a 8. La 4 vuela.”",
+      ],
+    },
+    { type: "h3", text: "Frases para vender ropa deportiva" },
+    {
+      type: "ul",
+      items: [
+        "“Leggings que no se transparentan en la sentadilla. Te mando video.”",
+        "“Se seca rápido: de tu clase de las 7 a la oficina a las 9.”",
+        "“Top con soporte para correr, no solo para la foto.”",
+        "“Conjunto completo por $[precio]. Lo estrenas el lunes.”",
+        "“Bolsa lateral donde sí cabe el celular.”",
+      ],
+    },
+    { type: "h3", text: "Frases para vender ropa usada o de segunda mano" },
+    {
+      type: "ul",
+      items: [
+        "“Usado dos veces. Te mando fotos de costuras, cierre y etiqueta.”",
+        "“Pieza única: cuando se va, ya no vuelve.”",
+        "“Tiene un detalle en la manga, por eso está en $[precio]. Aquí la foto.”",
+        "“Marca [marca], original, a menos de la mitad.”",
+        "“Mide 48 cm de axila a axila. Compáralo con una prenda tuya.”",
+      ],
+    },
+    { type: "h3", text: "Frases para vender ropa de frío" },
+    {
+      type: "ul",
+      items: [
+        "“Chamarra ligera que sí calienta y cabe en la mochila.”",
+        "“Baja la temperatura el jueves. Pídela hoy y te llega el miércoles.”",
+        "“Suéter que no pica: es algodón, no lana.”",
+        "“Forro por dentro, impermeable por fuera.”",
+      ],
+    },
+    {
+      type: "p",
+      text: "Usa solo las que sean ciertas para tu prenda. Una frase concreta que se cumple vende la segunda compra; una exagerada te trae una devolución.",
     },
 
     { type: "h2", id: "mensajes", text: "Mensajes de WhatsApp para tienda de ropa, listos para copiar" },
@@ -178,7 +259,7 @@ export const comoVenderRopaPorWhatsapp: Post = {
     {
       type: "note",
       title: "WhatsApp quitó los pedidos de su app",
-      text: "WhatsApp empezó a retirar las [herramientas de pedidos de WhatsApp Business](https://faq.whatsapp.com/945451233102323) el 15 de noviembre de 2026, y los pedidos activos se pueden terminar hasta el 28 de diciembre. El catálogo y el carrito siguen. Si registrabas tus ventas ahí, pásalas a una hoja de cálculo o a una herramienta que las guarde.",
+      text: "WhatsApp empezó a retirar las [herramientas de pedidos de WhatsApp Business](https://faq.whatsapp.com/945451233102323) el 15 de noviembre de 2026, y el acceso para terminar pedidos activos acabó el 28 de diciembre de 2026. El catálogo y el carrito siguen. Si registrabas tus ventas ahí, pásalas a una hoja de cálculo o a una herramienta que las guarde.",
     },
 
     { type: "h2", id: "cobrar", text: "Cómo cobrar sin caer en fraudes" },
@@ -376,6 +457,16 @@ export const comoVenderRopaPorWhatsapp: Post = {
       question: "¿Cómo sé si una transferencia es real?",
       answer:
         "Entra a tu banca en línea o consulta el CEP en el sitio de Banxico con la fecha, la clave de rastreo, los bancos, la cuenta y el monto. Si el CEP no aparece, todavía no hay confirmación de abono. No envíes la prenda con solo una captura.",
+    },
+    {
+      question: "¿Qué frases usar para vender ropa?",
+      answer:
+        "Frases concretas que resuelvan una duda: tela, talla, uso o envío. Por ejemplo: “Tela que no se transparenta, te mando foto a contraluz” o “Dime tu talla y te digo cómo te queda.” Funcionan mejor que “hermosa blusa” o “precio increíble”, que no dicen nada de la prenda.",
+    },
+    {
+      question: "¿Cómo vender ropa usada por WhatsApp?",
+      answer:
+        "Muestra fotos reales, medidas en centímetros y cualquier defecto. Di cuántas veces se usó y por qué la vendes. Como cada pieza es única, aparta por tiempo limitado y borra del catálogo lo vendido el mismo día.",
     },
   ],
   sources: [

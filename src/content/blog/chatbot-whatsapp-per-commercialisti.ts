@@ -6,7 +6,7 @@ export const chatbotWhatsappPerCommercialisti: Post = {
   title: "Chatbot per commercialisti: un assistente IA su WhatsApp per scadenze, documenti e clienti",
   seoTitle: "Chatbot per commercialisti: IA su WhatsApp gratis",
   description:
-    "Un chatbot con IA sul WhatsApp dello studio risponde su scadenze e documenti, registra le richieste e avvisa il commercialista. Gratis e senza codice.",
+    "Un chatbot con IA per commercialisti risponde su WhatsApp su scadenze e documenti. Con l'elenco dei documenti per il 730 da mandare ai clienti. Gratis.",
   section: "Commercialisti",
   keywords: [
     "chatbot per commercialisti",
@@ -17,6 +17,10 @@ export const chatbotWhatsappPerCommercialisti: Post = {
     "commercialista whatsapp",
     "documenti 730 2027",
     "scadenze fiscali 2027",
+    "elenco documenti per 730",
+    "elenco documenti per 730 2027",
+    "migliore ia per commercialisti",
+    "software ia per commercialisti",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://it.wikipedia.org/wiki/WhatsApp" },
@@ -26,7 +30,7 @@ export const chatbotWhatsappPerCommercialisti: Post = {
     { name: "Agenzia delle entrate", sameAs: "https://it.wikipedia.org/wiki/Agenzia_delle_entrate" },
   ],
   published: "2026-12-21",
-  updated: "2026-12-21",
+  updated: "2026-12-28",
   answer:
     "Un chatbot per commercialisti è un assistente sul WhatsApp dello studio che risponde alle domande ripetute dei clienti (scadenze, documenti per il 730, orari, tariffe dei servizi standard), registra richieste e appuntamenti e avvisa il professionista quando serve. Non fa calcoli fiscali e non dà pareri. Con Wapzora, una piattaforma per creare chatbot con IA su WhatsApp, gratis e senza codice, lo studio lo configura in circa un minuto sul numero che usa già.",
   takeaways: [
@@ -263,6 +267,54 @@ export const chatbotWhatsappPerCommercialisti: Post = {
       text: "In **Follow-ups**, Wapzora prepara messaggi brevi per chi ti ha scritto di recente e rientra nelle tue regole, e tu approvi ogni bozza. Una regola utile: “Scrivi, dopo 2 giorni, a chi ha chiesto la lista documenti del 730 e non ha fissato l'appuntamento. Una frase, senza importi né dati fiscali”. Per i promemoria di scadenza, scrivi solo ai clienti che te li hanno chiesti.",
     },
 
+    { type: "h2", id: "documenti-730", text: "Elenco documenti per il 730: la lista da mandare ai clienti" },
+    {
+      type: "p",
+      text: "È la domanda più ripetuta della primavera. Prepara un solo elenco, caricalo nella base di conoscenza e il chatbot lo manda a chiunque lo chieda. Questa è una traccia per i redditi 2026: prima di usarla, aggiornala con le istruzioni del modello 730/2027 e con le novità della legge di bilancio.",
+    },
+    {
+      type: "table",
+      caption: "Documenti per il 730, per situazione del cliente",
+      head: ["Situazione", "Documenti da raccogliere"],
+      rows: [
+        [
+          "Tutti",
+          "Documento d'identità, codici fiscali di chi dichiara, coniuge e familiari a carico, dichiarazione dell'anno precedente",
+        ],
+        ["Lavoro e pensione", "Certificazione Unica, eventuali altre certificazioni di reddito"],
+        ["Casa di proprietà", "Visura o atto se ci sono variazioni, versamenti IMU, contratti di locazione registrati"],
+        [
+          "Mutuo prima casa",
+          "Contratto di mutuo, atto di acquisto, certificazione della banca con gli interessi pagati",
+        ],
+        ["Affitto da inquilino", "Contratto registrato"],
+        [
+          "Salute",
+          "Fatture, ricevute e scontrini con codice fiscale, con la prova del pagamento tracciabile dove è richiesta",
+        ],
+        ["Figli e scuola", "Ricevute di rette, mensa, università e attività sportive, con la prova del pagamento"],
+        ["Lavori in casa", "Fatture, bonifici dedicati, pratiche edilizie e comunicazioni inviate"],
+        [
+          "Previdenza e assicurazioni",
+          "Certificazioni di fondi pensione, contributi volontari, contributi per colf, polizze vita e infortuni",
+        ],
+        ["Donazioni", "Ricevute di bonifico o di carta all'ente"],
+      ],
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Messaggio di accompagnamento",
+          text: "Buongiorno [nome], ecco l'elenco dei documenti per il 730: [file]. Segni solo le righe che La riguardano e carichi tutto qui entro il [data]: [link]. Se un documento manca, ce lo dica: molti si possono recuperare. Per la Sua privacy, non invii spese mediche su WhatsApp.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Un elenco diviso per situazione funziona meglio di uno unico di tre pagine: il cliente legge quattro righe, non quaranta, e lo studio riceve meno documenti inutili.",
+    },
+
     { type: "h2", id: "opzioni", text: "WhatsApp Business, portale o chatbot: cosa conviene a uno studio" },
     {
       type: "table",
@@ -338,6 +390,16 @@ export const chatbotWhatsappPerCommercialisti: Post = {
       answer:
         "Wapzora è gratis. Le piattaforme sull'API ufficiale di WhatsApp chiedono un canone più le tariffe di Meta per messaggio, e hanno senso per studi grandi con più sedi.",
     },
+    {
+      question: "Quali documenti servono per il 730?",
+      answer:
+        "Di base servono documento d'identità, codici fiscali dei familiari, dichiarazione dell'anno precedente e Certificazione Unica. Poi si aggiungono i documenti delle spese: salute, mutuo, scuola, lavori in casa, assicurazioni e previdenza, con la prova del pagamento. L'elenco definitivo per il 2027 dipende dalle istruzioni dell'Agenzia delle Entrate.",
+    },
+    {
+      question: "Quale software con IA scegliere per uno studio commercialista?",
+      answer:
+        "Per la contabilità e i dichiarativi, le funzioni di IA del gestionale che già usi. Per bozze e sintesi, un assistente generale senza dati dei clienti. Per le domande ripetute su WhatsApp, un chatbot come Wapzora, che risponde con i documenti dello studio ed è gratis.",
+    },
   ],
   sources: [
     {
@@ -389,6 +451,11 @@ export const chatbotWhatsappPerCommercialisti: Post = {
       title: "About linked devices on the WhatsApp Business app",
       publisher: "WhatsApp Help Center",
       url: "https://faq.whatsapp.com/647349420360876",
+    },
+    {
+      title: "Quali sono i documenti necessari per la compilazione del modello 730/2026?",
+      publisher: "Informazione Fiscale",
+      url: "https://www.informazionefiscale.it/documenti-modello-730-elenco-completo",
     },
   ],
   related: ["chatbot-whatsapp-per-avvocati", "chatbot-whatsapp-per-ristoranti", "chatbot-whatsapp-per-amministratori-di-condominio"],

@@ -6,7 +6,7 @@ export const chatbotWhatsappParaAdvogados: Post = {
   title: "Chatbot para advogados no WhatsApp: IA no atendimento dentro das regras da OAB",
   seoTitle: "Chatbot para advogados: IA no WhatsApp e a OAB",
   description:
-    "O que a OAB permite num chatbot de WhatsApp para advogados, como fazer a triagem de clientes com IA e modelos de mensagem. Configure grátis, sem código.",
+    "O que a OAB permite num chatbot de WhatsApp para advogados, como fazer a triagem com IA e modelos de saudação e ausência. Configure grátis, sem código.",
   section: "Advocacia",
   keywords: [
     "chatbot para advogados",
@@ -17,6 +17,11 @@ export const chatbotWhatsappParaAdvogados: Post = {
     "chatbot oab",
     "robô de atendimento whatsapp para advogado",
     "mensagem automática whatsapp advogado",
+    "whatsapp business para advogados",
+    "melhor chatbot para advogados",
+    "crm whatsapp para advogados",
+    "mensagem de ausência whatsapp advogado",
+    "ia para advogados grátis",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -29,7 +34,7 @@ export const chatbotWhatsappParaAdvogados: Post = {
     },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para advogados faz o primeiro atendimento do escritório: responde dúvidas sobre áreas de atuação, horários, endereço e como funciona a consulta, registra os dados de quem quer marcar uma conversa e chama o advogado. A OAB admite o chatbot para facilitar a comunicação e responder às primeiras dúvidas de um potencial cliente; a orientação jurídica continua com o advogado. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, a configuração leva cerca de um minuto.",
   takeaways: [
@@ -215,6 +220,26 @@ export const chatbotWhatsappParaAdvogados: Post = {
       text: "O Wapzora se conecta pelos **Dispositivos conectados**, como o WhatsApp Web, então continua respondendo com o celular desligado. O WhatsApp desconecta os dispositivos se o celular principal ficar mais de 14 dias sem uso: abra o WhatsApp no celular pelo menos a cada duas semanas.",
     },
 
+    { type: "h2", id: "whatsapp-business", text: "WhatsApp Business para advogados: como montar o perfil" },
+    {
+      type: "p",
+      text: "Antes do chatbot, arrume o perfil. É a primeira coisa que o cliente vê, e ele precisa ser informativo e sóbrio, como pede a publicidade da advocacia.",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Nome:** o do escritório ou o seu, com “Advocacia” ou “Advogado(a)”. Sem slogan.",
+        "**Descrição:** áreas de atuação, cidade e número da OAB. Por exemplo: “[Escritório], OAB/[UF] [número]. Direito do trabalho e previdenciário em [cidade]. Atendimento com hora marcada.”",
+        "**Horário:** preencha de verdade. A mensagem de ausência do app usa esse horário.",
+        "**Etiquetas:** Novo contato, Consulta marcada, Aguardando documentos, Cliente e Encerrado. Para muitos escritórios pequenos, isso já funciona como um CRM de WhatsApp.",
+        "**O que não colocar:** preço promocional, promessa de resultado e lista de causas ganhas.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Quando as etiquetas não dão mais conta, separe as funções: o chatbot recebe e organiza o primeiro contato, e o sistema jurídico guarda processos e prazos.",
+    },
+
     { type: "h2", id: "mensagens-prontas", text: "Mensagens prontas para o WhatsApp do escritório" },
     {
       type: "p",
@@ -344,6 +369,16 @@ export const chatbotWhatsappParaAdvogados: Post = {
       answer:
         "É o recomendado. As recomendações da OAB para o uso de IA na advocacia tratam da comunicação sobre o uso da tecnologia, e o cliente confia mais quando sabe com quem está falando. Diga na saudação que o primeiro atendimento é de um assistente virtual e que o advogado responde em seguida.",
     },
+    {
+      question: "Qual é o melhor chatbot para advogados?",
+      answer:
+        "O que informa sem dar consulta, avisa que é um atendimento automático, coleta só o necessário para a triagem e passa o caso para uma pessoa. O Wapzora faz isso de graça no número do escritório. Bancas grandes, com vários setores, podem precisar de uma plataforma na API oficial.",
+    },
+    {
+      question: "Que mensagem de ausência um advogado deve usar no WhatsApp?",
+      answer:
+        "Uma que diga quando o escritório responde e o que fazer se houver prazo. Por exemplo: “Nosso atendimento é de segunda a sexta, das [hora] às [hora]. Se você recebeu uma intimação ou tem prazo nos próximos dias, escreva URGENTE e a data.”",
+    },
   ],
   sources: [
     {
@@ -397,5 +432,12 @@ export const chatbotWhatsappParaAdvogados: Post = {
       url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/",
     },
   ],
-  related: ["chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-delivery"],
+  related: [
+    "chatbot-whatsapp-para-contabilidade",
+    "chatbot-whatsapp-para-imobiliaria",
+    "chatbot-whatsapp-para-corretora-de-seguros",
+    "chatbot-whatsapp-para-delivery",
+    "chatbot-whatsapp-para-escolas",
+    "chatbot-whatsapp-para-provedor-de-internet",
+  ],
 };

@@ -271,5 +271,5 @@ export function postToMarkdown(post: Post, siteUrl: string) {
     `## ${text.sources}`,
     post.sources.map((source) => `- [${source.title}](${source.url}) (${source.publisher})`).join("\n"),
   ];
-  return absoluteLinks(parts.join("\n\n"), siteUrl);
+  return absoluteLinks(parts.join("\n\n").replaceAll("](#", `](${url}#`), siteUrl);
 }

@@ -6,7 +6,7 @@ export const chatbotWhatsappParaConcessionaria: Post = {
   title: "Chatbot para concessionária e loja de carros: responda compradores e qualifique leads no WhatsApp",
   seoTitle: "Chatbot para concessionária e loja de carros",
   description:
-    "Um chatbot para concessionária responde sobre estoque e preços no WhatsApp, anota pedidos de test drive e avaliação de usado e avisa o vendedor. Grátis.",
+    "Um chatbot para concessionária responde sobre estoque e preço no WhatsApp, anota test drive e avaliação de usado. Com mensagens de pós-venda. Grátis.",
   section: "Automotivo",
   keywords: [
     "chatbot para concessionária",
@@ -16,6 +16,9 @@ export const chatbotWhatsappParaConcessionaria: Post = {
     "whatsapp para concessionária",
     "como vender carro pelo whatsapp",
     "mensagem para cliente de concessionária",
+    "mensagem para cliente de loja de carros",
+    "mensagem pós venda carro",
+    "ia para loja de carros",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +27,7 @@ export const chatbotWhatsappParaConcessionaria: Post = {
     { name: "Código de Defesa do Consumidor", sameAs: "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Defesa_do_Consumidor" },
   ],
   published: "2026-12-17",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para concessionária e loja de carros responde na hora sobre os carros do estoque, preço, quilometragem, opcionais e horário da loja, anota pedidos de test drive e de avaliação do usado, faz as perguntas que um vendedor faria e passa o cliente pronto para a equipe. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe a planilha do estoque, conecta o número da loja e começa em cerca de um minuto.",
   takeaways: [
@@ -233,6 +236,41 @@ export const chatbotWhatsappParaConcessionaria: Post = {
       ],
     },
 
+    { type: "h2", id: "pos-venda", text: "Mensagem de pós-venda para cliente de loja de carros" },
+    {
+      type: "p",
+      text: "A venda do próximo carro começa na semana da entrega. Quem comprou e foi bem atendido volta para a revisão, indica um primo e troca de carro com você daqui a alguns anos. O roteiro é curto:",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Dia da entrega",
+          text: "Parabéns pelo carro novo, [nome]! Os documentos estão [situação], e a garantia vai até [data]. Qualquer dúvida sobre o painel ou os comandos, me chama aqui.",
+        },
+        {
+          label: "Uma semana depois",
+          text: "Oi, [nome]! Como foi a primeira semana com o [modelo]? Apareceu alguma dúvida ou barulho estranho? Prefiro saber agora.",
+        },
+        {
+          label: "Primeira revisão",
+          text: "[Nome], pelo tempo de uso, a revisão do seu [modelo] está chegando ([km] km ou [data]). Quer que eu veja um horário na oficina?",
+        },
+        {
+          label: "Um ano com o carro",
+          text: "[Nome], faz um ano que você saiu daqui com o [modelo]! Está gostando? Se um dia quiser saber quanto ele vale na troca, faço a avaliação sem compromisso.",
+        },
+        {
+          label: "Pedido de indicação",
+          text: "[Nome], fico feliz que deu tudo certo. Se alguém da família estiver procurando carro, pode passar o meu contato? Atendo com o mesmo cuidado.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Quem vende é quem deve mandar, com o próprio nome. Deixe o chatbot com as perguntas de estoque e use o tempo que sobra nestas conversas.",
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para concessionária" },
     {
       type: "table",
@@ -336,6 +374,11 @@ export const chatbotWhatsappParaConcessionaria: Post = {
       answer:
         "Não para lojas que usam IA para atender os próprios clientes. A mudança nos termos que a Meta anunciou em outubro de 2025 mira empresas de IA que oferecem assistentes de uso geral na Plataforma WhatsApp Business, e a Meta [afirmou ao TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) que empresas que usam IA no atendimento não são afetadas. No Brasil, o Cade suspendeu a aplicação desses termos e, [em março de 2026, manteve a suspensão](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) enquanto investiga o caso.",
     },
+    {
+      question: "Que mensagem mandar para um cliente que comprou um carro?",
+      answer:
+        "No dia da entrega, parabenize e confirme documentos e garantia. Uma semana depois, pergunte se apareceu alguma dúvida. Só peça indicação ou avaliação quando souber que está tudo certo.",
+    },
   ],
   sources: [
     {
@@ -384,5 +427,12 @@ export const chatbotWhatsappParaConcessionaria: Post = {
       url: "https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/",
     },
   ],
-  related: ["chatbot-whatsapp-para-oficina-mecanica", "chatbot-whatsapp-para-corretora-de-seguros", "chatbot-whatsapp-para-varejo"],
+  related: [
+    "chatbot-whatsapp-para-oficina-mecanica",
+    "chatbot-whatsapp-para-corretora-de-seguros",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-imobiliaria",
+    "chatbot-whatsapp-para-ecommerce",
+    "chatbot-whatsapp-para-provedor-de-internet",
+  ],
 };

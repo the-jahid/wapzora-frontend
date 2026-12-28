@@ -2,10 +2,10 @@ import type { Post } from "./types";
 
 export const howToTakeOrdersOnWhatsapp: Post = {
   slug: "how-to-take-orders-on-whatsapp",
-  title: "How to take orders on WhatsApp: a step-by-step system for small businesses",
-  seoTitle: "How to Take Orders on WhatsApp: Step-by-Step Guide",
+  title: "How to take orders on WhatsApp Business: a free step-by-step system",
+  seoTitle: "How to Take Orders on WhatsApp Business (Free)",
   description:
-    "Set up a simple WhatsApp ordering system: catalog, checklist, confirmation, statuses and payment, plus what changed when order tools left the Business app.",
+    "How to take orders on WhatsApp Business now that the Orders tab is gone: catalog, checklist, confirmation, tracking and payment, with free templates.",
   section: "Sales",
   keywords: [
     "how to take orders on whatsapp",
@@ -15,23 +15,48 @@ export const howToTakeOrdersOnWhatsapp: Post = {
     "whatsapp order management",
     "whatsapp ordering system for restaurants",
     "whatsapp order confirmation message",
+    "how to manage orders on whatsapp business",
+    "how to get orders on whatsapp business",
+    "whatsapp ordering system free",
+    "how to place an order on whatsapp",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
     { name: "Order management system", sameAs: "https://en.wikipedia.org/wiki/Order_management_system" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "To take orders on WhatsApp, set up the WhatsApp Business app with a catalog, collect the same details for every order (item, quantity, options, pickup or delivery, address, time and payment), confirm the full order back to the customer in one message, and track it with a status. An AI agent can collect these details and save each order for you.",
   takeaways: [
     "Customers already use WhatsApp: it has more than 3 billion monthly users.",
-    "Since November 15, 2026, WhatsApp has been removing the built-in order tools from the Business app. Catalogs and carts still work, but you confirm and track orders yourself.",
+    "WhatsApp began removing the built-in order tools from the Business app on November 15, 2026, and access for active orders ran only until December 28, 2026. Catalogs and carts still work, but you confirm and track orders yourself.",
     "Most order mistakes come from missing details. Use a fixed checklist and confirm every order in writing.",
     "Give every order a status, such as New, Confirmed, Processing, Completed or Cancelled, and keep it outside the chat.",
     "An AI agent can ask the checklist questions, confirm the order and save it while you prepare and deliver.",
   ],
   body: [
+    { type: "h2", id: "quick-steps", text: "How to take orders on WhatsApp Business in 6 steps" },
+    {
+      type: "p",
+      text: "If you only have five minutes, do this. Each step links to the details below.",
+    },
+    {
+      type: "ol",
+      items: [
+        "[Add your products to the catalog](#catalog) with a clear name, price and photo.",
+        "[Write an order checklist](#checklist): item, quantity, options, pickup or delivery, address, time and payment.",
+        "[Confirm the whole order in one message](#confirm) and wait for a YES.",
+        "[Give the order a status](#track) in a sheet or dashboard outside the chat.",
+        "[Send payment details](#payment) only after the customer confirms.",
+        "[Let an AI agent do steps 2 to 4](#automate) once orders arrive faster than you can type.",
+      ],
+    },
+    {
+      type: "p",
+      text: "This works in the free WhatsApp Business app on one phone, with no website and no ordering software.",
+    },
+
     { type: "h2", id: "why", text: "Why take orders on WhatsApp?" },
     {
       type: "p",
@@ -45,7 +70,7 @@ export const howToTakeOrdersOnWhatsapp: Post = {
     { type: "h2", id: "order-tools-change", text: "What changed in November 2026: order tools left the Business app" },
     {
       type: "p",
-      text: "WhatsApp started removing order tools from the WhatsApp Business app on November 15, 2026. According to the [WhatsApp Help Center](https://faq.whatsapp.com/945451233102323), the change removes:",
+      text: "WhatsApp started removing order tools from the WhatsApp Business app on November 15, 2026, and set December 28, 2026 as the last day for businesses finishing active orders. According to the [WhatsApp Help Center](https://faq.whatsapp.com/945451233102323), the change removes:",
     },
     {
       type: "ul",
@@ -58,7 +83,7 @@ export const howToTakeOrdersOnWhatsapp: Post = {
     },
     {
       type: "p",
-      text: "Customers can still browse your catalog and send you carts, and you can still confirm details and share updates in the chat. Businesses with accepted, active orders can use the old tools to finish them until December 28, 2026. WhatsApp recommends keeping a copy of any order information you'll need.",
+      text: "Your catalog, collections and business profile stay. Customers can still browse and send you carts, and you can still confirm details and share updates in the chat. If you used the old Orders tab, move your open orders to a tracker of your own, using the statuses in step 4.",
     },
     {
       type: "note",
@@ -87,6 +112,25 @@ export const howToTakeOrdersOnWhatsapp: Post = {
     {
       type: "p",
       text: "With carts turned on, customers can add catalog items to a cart and send the whole cart to you as one WhatsApp message. You control this with the **Add to cart** setting in your catalog settings, and changes can take up to 24 hours to apply.",
+    },
+
+    { type: "h2", id: "customer-steps", text: "How customers place an order on WhatsApp" },
+    {
+      type: "p",
+      text: "Many customers have never sent a cart. If yours ask how, paste these steps into a quick reply. They follow WhatsApp's own [instructions for carts](https://faq.whatsapp.com/5495780857144067/):",
+    },
+    {
+      type: "ol",
+      items: [
+        "Open our chat and tap the shopping icon next to our business name.",
+        "Tap the plus icon or **Add to cart** on each item you want, and set the quantity.",
+        "Tap **View cart** to check it, then tap **Place order**. The cart arrives in our chat as a message.",
+        "Wait for our confirmation. An order isn't final until the seller confirms it.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Customers don't have to use the cart. A plain “2 chicken wraps for 1 pm, pickup” is an order too, and for many shops it's how most orders arrive. That's why the checklist in the next step matters more than the catalog.",
     },
 
     { type: "h2", id: "checklist", text: "Step 2: Create an order checklist" },
@@ -263,7 +307,7 @@ export const howToTakeOrdersOnWhatsapp: Post = {
     {
       question: "Is there a free WhatsApp ordering system?",
       answer:
-        "The WhatsApp Business app is free and includes a catalog, carts, labels and quick replies, which is enough for a small number of orders. Since its built-in order tools are being removed, you'll need your own tracker, such as a spreadsheet, or a tool like Wapzora that takes and saves orders automatically.",
+        "The WhatsApp Business app is free and includes a catalog, carts, labels and quick replies, which is enough for a small number of orders. Since WhatsApp removed its built-in order tools, you'll need your own tracker, such as a spreadsheet, or a tool like Wapzora that takes and saves orders automatically.",
     },
     {
       question: "Can customers order directly from my WhatsApp catalog?",
@@ -273,7 +317,7 @@ export const howToTakeOrdersOnWhatsapp: Post = {
     {
       question: "What happened to the Orders tab in WhatsApp Business?",
       answer:
-        "WhatsApp began removing order tools from the WhatsApp Business app on November 15, 2026, including the Orders tab and built-in actions for creating orders, accepting carts and updating order status. Businesses can finish accepted, active orders with the old tools until December 28, 2026.",
+        "WhatsApp began removing order tools from the WhatsApp Business app on November 15, 2026, including the Orders tab and built-in actions for creating orders, accepting carts and updating order status. Businesses with accepted, active orders kept access until December 28, 2026. You now confirm orders and share updates in the chat.",
     },
     {
       question: "How do restaurants take orders on WhatsApp?",
@@ -289,6 +333,16 @@ export const howToTakeOrdersOnWhatsapp: Post = {
       question: "What should a WhatsApp order confirmation message include?",
       answer:
         "The items with quantities and options, pickup or delivery details, the address, the date and time, the total and how the customer will pay. End with a clear question, such as “Reply YES to confirm.”",
+    },
+    {
+      question: "How do I get more orders on WhatsApp Business?",
+      answer:
+        "Make it easy to start. Put a click-to-chat link on your Instagram, Google Business Profile and packaging, post new items to your status with the price, and reply fast, because people message several shops at once. Then follow up once with anyone who asked for a price and went quiet.",
+    },
+    {
+      question: "How do I manage orders on WhatsApp Business without the Orders tab?",
+      answer:
+        "Keep one list outside the chat with the customer, the items, the total, the delivery time and a status. A spreadsheet works for a few orders a day. Wapzora fills that list for you: its AI agent takes the order in the chat and saves it under **Orders**.",
     },
   ],
   sources: [
@@ -312,6 +366,18 @@ export const howToTakeOrdersOnWhatsapp: Post = {
       publisher: "TechCrunch",
       url: "https://techcrunch.com/2025/05/01/whatsapp-now-has-more-than-3-billion-users/",
     },
+    {
+      title: "How to place an order using cart",
+      publisher: "WhatsApp Help Center",
+      url: "https://faq.whatsapp.com/5495780857144067/",
+    },
   ],
-  related: ["whatsapp-follow-up-messages", "how-to-create-a-whatsapp-chatbot", "whatsapp-auto-reply"],
+  related: [
+    "whatsapp-follow-up-messages",
+    "how-to-create-a-whatsapp-chatbot",
+    "whatsapp-auto-reply",
+    "whatsapp-chatbot-for-restaurants",
+    "whatsapp-chatbot-for-ecommerce",
+    "whatsapp-chatbot-for-retail-stores",
+  ],
 };

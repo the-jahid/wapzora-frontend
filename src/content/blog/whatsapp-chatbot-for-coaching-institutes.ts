@@ -6,7 +6,7 @@ export const whatsappChatbotForCoachingInstitutes: Post = {
   title: "WhatsApp chatbot for coaching institutes in India: answer every admission enquiry, free",
   seoTitle: "WhatsApp Chatbot for Coaching Institutes (Free)",
   description:
-    "A free WhatsApp chatbot for coaching institutes in India answers fee and batch questions, books demo classes and follows up with parents. No code, no API.",
+    "A free WhatsApp chatbot for coaching institutes in India answers fee and batch questions and books demo classes. Plus profile descriptions to copy.",
   section: "Coaching institutes",
   keywords: [
     "whatsapp chatbot for coaching institutes",
@@ -17,6 +17,9 @@ export const whatsappChatbotForCoachingInstitutes: Post = {
     "ai chatbot for college enquiry",
     "whatsapp chatbot for tuition classes",
     "free whatsapp chatbot india",
+    "whatsapp business description for coaching classes",
+    "ai chatbot for college enquiry system",
+    "best ai chatbot for coaching",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -25,7 +28,7 @@ export const whatsappChatbotForCoachingInstitutes: Post = {
     { name: "Education in India", sameAs: "https://en.wikipedia.org/wiki/Education_in_India" },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "A WhatsApp chatbot for coaching institutes replies to parents and students about fees, batches, subjects and demo classes at any hour, saves each enquiry and calls a counsellor when needed. With Wapzora, a free, no-code AI chatbot maker for WhatsApp, you upload your fee chart and timetable, link the number parents already use, and start in about a minute. It needs no API and charges nothing per message.",
   takeaways: [
@@ -194,6 +197,41 @@ export const whatsappChatbotForCoachingInstitutes: Post = {
       ],
     },
 
+    { type: "h2", id: "business-description", text: "WhatsApp Business description for coaching classes: 5 samples" },
+    {
+      type: "p",
+      text: "Parents open your profile before they trust you with a fee payment. Write what you teach, which classes, which area and what to message. Each sample is under 256 characters, well inside the [512-character limit](https://developers.facebook.com/docs/whatsapp/cloud-api/reference/business-profiles/) Meta documents for its platform.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "JEE and NEET coaching",
+          text: "[Institute name], [area], [city]. JEE and NEET coaching for Class 11, 12 and droppers. Weekly tests and doubt classes. Message the student's class and target exam for fees and a free demo.",
+        },
+        {
+          label: "Tuition classes",
+          text: "[Class name]: Maths and Science tuition for Class [8 to 10], CBSE and [state] board, in [area]. Batches of [number]. Message the class and board to know timings and fees.",
+        },
+        {
+          label: "Government exam coaching",
+          text: "[Institute name] prepares students for [SSC, banking, railway] exams in Hindi and English. Morning and evening batches, mock tests every week. Message DEMO for the next free class.",
+        },
+        {
+          label: "Spoken English",
+          text: "[Centre name], [city]. Spoken English and interview practice for students and working people. 1-hour batches, morning and evening. Message us for a free level check.",
+        },
+        {
+          label: "Computer classes",
+          text: "[Centre name] teaches Tally, Excel, basic computer and [course] in [area]. Practical classes with a certificate. Message the course name for fees and the next batch.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Don't write “100% selection” or “Rank 1 guaranteed” here. The profile is advertising too, so the rules on misleading claims above apply. More samples for schools and tutors are in our [education guide](/blog/whatsapp-chatbot-for-education).",
+    },
+
     { type: "h2", id: "options", text: "What it costs: your options in India" },
     {
       type: "table",
@@ -251,6 +289,16 @@ export const whatsappChatbotForCoachingInstitutes: Post = {
       answer:
         "It collects the request; your team confirms the seat, checks documents and takes the fee. That keeps wrong commitments and fake payment screenshots out of the process.",
     },
+    {
+      question: "Can I use an AI chatbot for college enquiry on WhatsApp?",
+      answer:
+        "Yes. Upload the prospectus, fee structure, eligibility and last dates, and the chatbot answers enquiries from those files on your college's WhatsApp number. It can also save each applicant's name, course and marks for the admission cell. Seat allotment and fee payment should stay with your staff.",
+    },
+    {
+      question: "What is a good WhatsApp Business description for coaching classes?",
+      answer:
+        "One that names the subjects, classes, board or exam, and your area, then tells parents what to send. For example: “Maths and Science tuition for Class 8 to 10, CBSE, in [area]. Small batches. Message the class to know timings and fees.”",
+    },
   ],
   sources: [
     {
@@ -277,6 +325,11 @@ export const whatsappChatbotForCoachingInstitutes: Post = {
       title: "About linked devices on the WhatsApp Business app",
       publisher: "WhatsApp Help Center",
       url: "https://faq.whatsapp.com/647349420360876",
+    },
+    {
+      title: "WhatsApp business profiles reference",
+      publisher: "Meta for Developers",
+      url: "https://developers.facebook.com/docs/whatsapp/cloud-api/reference/business-profiles/",
     },
   ],
   related: ["whatsapp-chatbot-for-education", "whatsapp-chatbot-for-ca-firms", "whatsapp-follow-up-messages"],

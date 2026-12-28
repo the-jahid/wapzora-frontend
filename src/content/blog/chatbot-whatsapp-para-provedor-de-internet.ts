@@ -6,7 +6,7 @@ export const chatbotWhatsappParaProvedorDeInternet: Post = {
   title: "Chatbot para provedor de internet: suporte, 2ª via e novas instalações no WhatsApp",
   seoTitle: "Chatbot para provedor de internet (grátis)",
   description:
-    "Um chatbot para provedor de internet faz a triagem do “estou sem internet”, orienta a 2ª via, anota instalações e chama o suporte. Grátis e sem código.",
+    "Um chatbot para provedor de internet faz a triagem do “estou sem internet”, orienta a 2ª via e chama o suporte. Com mensagens de cobrança. Grátis.",
   section: "Provedores",
   keywords: [
     "chatbot para provedor de internet",
@@ -16,6 +16,11 @@ export const chatbotWhatsappParaProvedorDeInternet: Post = {
     "atendimento para provedor de internet",
     "mensagem de cobrança provedor de internet",
     "chatbot para isp",
+    "melhor chatbot para provedor de internet",
+    "agente de ia para provedor de internet",
+    "atendimento ao cliente provedor de internet",
+    "mensagem de cobrança whatsapp",
+    "mensagem de cobrança amigável whatsapp",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +29,7 @@ export const chatbotWhatsappParaProvedorDeInternet: Post = {
     { name: "Anatel", sameAs: "https://pt.wikipedia.org/wiki/Ag%C3%AAncia_Nacional_de_Telecomunica%C3%A7%C3%B5es" },
   ],
   published: "2026-12-25",
-  updated: "2026-12-25",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para provedor de internet responde na hora a quem está sem conexão, faz os primeiros testes com o cliente, orienta a 2ª via do boleto, informa planos e cobertura, anota pedidos de instalação e passa para o suporte o que precisa de um técnico. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe os planos e o roteiro de suporte, conecta o número do provedor e começa em cerca de um minuto.",
   takeaways: [
@@ -252,6 +257,51 @@ export const chatbotWhatsappParaProvedorDeInternet: Post = {
       ],
     },
 
+    { type: "h2", id: "cobranca-whatsapp", text: "Mensagem de cobrança pelo WhatsApp: modelos amigáveis" },
+    {
+      type: "p",
+      text: "A maioria dos atrasos é esquecimento, então a primeira mensagem não precisa soar como ameaça. E nem pode: o [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) proíbe expor o cliente ao ridículo ou constranger na cobrança (art. 42). Cobre sempre na conversa particular, nunca em grupo.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Lembrete antes do vencimento",
+          text: "Oi, [nome]! Sua fatura de internet, de R$ [valor], vence em [data]. Pix copia e cola: [código]. Se já pagou, pode ignorar esta mensagem.",
+        },
+        {
+          label: "Três dias de atraso",
+          text: "Oi, [nome]! Não identificamos o pagamento da fatura de [data], de R$ [valor]. Quer que eu mande a 2ª via atualizada? Se já pagou, me envie o comprovante.",
+        },
+        {
+          label: "Proposta de acordo",
+          text: "[Nome], sua fatura de R$ [valor] está em aberto há [número] dias. Se ficou pesado neste mês, dá para dividir em [número] vezes. Quer que o financeiro te chame?",
+        },
+        {
+          label: "Pagamento recebido",
+          text: "Pagamento recebido, [nome]. Obrigado! Sua próxima fatura vence em [data]. Se preferir outro dia de vencimento, é só pedir.",
+        },
+      ],
+    },
+    { type: "h3", text: "Avisos de manutenção" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Manutenção programada",
+          text: "[Nome], na [dia], das [hora] às [hora], vamos trocar equipamentos no seu bairro. A internet pode cair por até [tempo]. Avisamos aqui quando terminar.",
+        },
+        {
+          label: "Serviço restabelecido",
+          text: "[Nome], a internet no [bairro] voltou às [hora]. Se a sua ainda não funciona, desligue o roteador da tomada por 30 segundos e ligue de novo. Não resolveu? Responda aqui.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "O aviso em massa para uma região inteira precisa da API oficial ou do sistema do provedor. O Wapzora responde a quem escreve para você.",
+    },
+
     { type: "h2", id: "follow-up", text: "Follow-up: feche quem perguntou do plano" },
     {
       type: "p",
@@ -330,6 +380,16 @@ export const chatbotWhatsappParaProvedorDeInternet: Post = {
       answer:
         "Ele responde com o aviso a cada cliente que escreve, assim que você atualiza a informação no agente. O Wapzora não dispara mensagens em massa. Para avisar a base inteira, use os canais em que os clientes aceitaram receber comunicados.",
     },
+    {
+      question: "Como fazer uma mensagem de cobrança amigável pelo WhatsApp?",
+      answer:
+        "Diga o valor, a data e a forma de pagar, ofereça a 2ª via e deixe uma saída para quem já pagou. Por exemplo: “Oi, [nome]! Não identificamos o pagamento de [data], de R$ [valor]. Quer a 2ª via? Se já pagou, me mande o comprovante.”",
+    },
+    {
+      question: "Como melhorar o atendimento ao cliente do provedor de internet?",
+      answer:
+        "Responda na hora ao “estou sem internet” com uma triagem simples, avise sobre quedas antes que o cliente pergunte e dê prazo para cada visita técnica. O chatbot cuida da triagem e do registro. O técnico chega sabendo o endereço e o que já foi testado.",
+    },
   ],
   sources: [
     { title: "Resolução nº 765/2023: Regulamento Geral de Direitos do Consumidor de Serviços de Telecomunicações (RGC)", publisher: "Anatel", url: "https://informacoes.anatel.gov.br/legislacao/resolucoes/2023/1900-resolucao-765" },
@@ -338,6 +398,18 @@ export const chatbotWhatsappParaProvedorDeInternet: Post = {
     { title: "About using Meta Business Agent to chat with customers", publisher: "WhatsApp Help Center", url: "https://faq.whatsapp.com/291930066973116" },
     { title: "Upcoming pricing updates for Meta Business Agent, service and utility messages", publisher: "Meta for Developers", url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/" },
     { title: "WhatsApp Business Messaging Policy", publisher: "WhatsApp", url: "https://whatsappbusiness.com/policy/" },
+    {
+      title: "Lei nº 8.078/1990: Código de Defesa do Consumidor",
+      publisher: "Planalto",
+      url: "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    },
   ],
-  related: ["chatbot-whatsapp-para-oficina-mecanica", "chatbot-whatsapp-para-varejo", "chatbot-whatsapp-para-contabilidade"],
+  related: [
+    "chatbot-whatsapp-para-oficina-mecanica",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-contabilidade",
+    "chatbot-whatsapp-para-ecommerce",
+    "chatbot-whatsapp-para-advogados",
+    "chatbot-whatsapp-para-escolas",
+  ],
 };

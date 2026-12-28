@@ -6,7 +6,7 @@ export const chatbotWhatsappParaCorretoraDeSeguros: Post = {
   title: "Chatbot para corretora de seguros: atenda clientes, colete cotações e avisos de sinistro no WhatsApp",
   seoTitle: "Chatbot para corretora de seguros no WhatsApp",
   description:
-    "Um chatbot para corretora de seguros tira dúvidas de clientes, coleta dados para cotação e avisos de sinistro no WhatsApp e chama o corretor. Grátis.",
+    "Um chatbot para corretora de seguros coleta dados de cotação e aviso de sinistro no WhatsApp e chama o corretor. Com mensagens para clientes. Grátis.",
   section: "Seguros",
   keywords: [
     "chatbot para corretora de seguros",
@@ -16,6 +16,10 @@ export const chatbotWhatsappParaCorretoraDeSeguros: Post = {
     "chatbot para seguros",
     "como vender seguro pelo whatsapp",
     "mensagem para clientes de seguro",
+    "melhor ia para corretor de seguros",
+    "agente de ia para corretora de seguros",
+    "mensagem de renovação de seguro",
+    "mensagem para cliente corretor de seguros",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +28,7 @@ export const chatbotWhatsappParaCorretoraDeSeguros: Post = {
     { name: "Superintendência de Seguros Privados", sameAs: "https://pt.wikipedia.org/wiki/Superintend%C3%AAncia_de_Seguros_Privados" },
   ],
   published: "2026-12-17",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para corretora de seguros responde às dúvidas mais comuns dos clientes sobre coberturas, renovação e sinistro com base nos seus documentos, coleta os dados para a cotação, registra o primeiro aviso de sinistro com fotos e chama o corretor quando o cliente precisa de orientação. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe as condições gerais e o material das seguradoras, conecta o seu número e começa em cerca de um minuto.",
   takeaways: [
@@ -225,6 +229,41 @@ export const chatbotWhatsappParaCorretoraDeSeguros: Post = {
       ],
     },
 
+    { type: "h2", id: "renovacao", text: "Mensagem de renovação de seguro: do primeiro aviso ao último dia" },
+    {
+      type: "p",
+      text: "Renovação deixada para a última semana vira desconto ou cliente perdido. Comece um mês antes e mude o assunto a cada contato:",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "30 dias antes",
+          text: "Oi, [nome]! O seguro do seu [bem] vence em [data]. Mudou alguma coisa no último ano, como endereço, garagem ou quem dirige? Com isso eu já peço as cotações.",
+        },
+        {
+          label: "15 dias antes",
+          text: "[Nome], recebi [número] propostas para o seu seguro. A principal diferença entre elas é [franquia ou cobertura]. Posso te explicar em cinco minutos hoje ou amanhã?",
+        },
+        {
+          label: "5 dias antes",
+          text: "[Nome], seu seguro vence em [data]. Para não ficar sem cobertura, preciso do seu “sim” até [data]. Ficou alguma dúvida na proposta?",
+        },
+        {
+          label: "Último dia",
+          text: "[Nome], a sua apólice termina hoje, às [hora]. Depois disso, o [bem] fica sem cobertura. Me liga no [número] que a gente resolve agora.",
+        },
+        {
+          label: "Depois de renovar",
+          text: "Renovado, [nome]! A apólice nova vale até [data]. Guarde o número da assistência: [número]. Se precisar em qualquer hora, comece por ele.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Mande só para quem é cliente e deixe comparação de cobertura com o corretor. O chatbot pode receber as respostas (“mudei de endereço”) e registrar tudo para você cotar.",
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para corretora de seguros" },
     {
       type: "table",
@@ -328,6 +367,16 @@ export const chatbotWhatsappParaCorretoraDeSeguros: Post = {
       answer:
         "Não para corretores que usam IA para atender os próprios clientes. A mudança nos termos que a Meta anunciou em outubro de 2025 mira empresas de IA que oferecem assistentes de uso geral na Plataforma WhatsApp Business, e a Meta [afirmou ao TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) que empresas que usam IA no atendimento não são afetadas. No Brasil, o Cade suspendeu a aplicação desses termos e, [em março de 2026, manteve a suspensão](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) enquanto investiga o caso.",
     },
+    {
+      question: "Como escrever uma mensagem de renovação de seguro?",
+      answer:
+        "Diga qual bem, a data de vencimento e faça uma pergunta que ajude na cotação. Por exemplo: “Oi, [nome]! O seguro do seu [carro] vence em [data]. Mudou endereço, garagem ou quem dirige?” Comece 30 dias antes.",
+    },
+    {
+      question: "O que é um agente de IA para corretora de seguros?",
+      answer:
+        "É um assistente que conversa com o cliente e também executa tarefas: coleta os dados da cotação, registra o pedido, avisa o corretor e prepara o follow-up. A orientação sobre qual seguro contratar continua com o corretor habilitado.",
+    },
   ],
   sources: [
     {
@@ -376,5 +425,12 @@ export const chatbotWhatsappParaCorretoraDeSeguros: Post = {
       url: "https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/",
     },
   ],
-  related: ["chatbot-whatsapp-para-contabilidade", "chatbot-whatsapp-para-advogados", "chatbot-whatsapp-para-concessionaria"],
+  related: [
+    "chatbot-whatsapp-para-contabilidade",
+    "chatbot-whatsapp-para-advogados",
+    "chatbot-whatsapp-para-concessionaria",
+    "chatbot-whatsapp-para-imobiliaria",
+    "chatbot-whatsapp-para-oficina-mecanica",
+    "chatbot-whatsapp-para-agencia-de-viagens",
+  ],
 };

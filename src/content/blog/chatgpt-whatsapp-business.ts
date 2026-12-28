@@ -2,10 +2,10 @@ import type { Post } from "./types";
 
 export const chatgptWhatsappBusiness: Post = {
   slug: "chatgpt-whatsapp-business",
-  title: "Can you connect ChatGPT to WhatsApp Business? What works in 2026",
-  seoTitle: "Can You Connect ChatGPT to WhatsApp Business?",
+  title: "How to connect ChatGPT to WhatsApp Business: what works now",
+  seoTitle: "Connect ChatGPT to WhatsApp Business: What Works",
   description:
-    "ChatGPT left WhatsApp in most countries on January 15, 2026. Here's what changed, what Meta's rules allow and how to add ChatGPT-style AI to WhatsApp Business.",
+    "Can you connect ChatGPT to WhatsApp Business? What happened to the ChatGPT WhatsApp number, what Meta's rules allow, and 4 ways to get AI replies.",
   section: "AI",
   keywords: [
     "connect chatgpt to whatsapp business",
@@ -15,13 +15,17 @@ export const chatgptWhatsappBusiness: Post = {
     "chatgpt on whatsapp",
     "how to connect chatgpt to whatsapp for free",
     "ai chatbot for whatsapp business",
+    "chatgpt whatsapp business number",
+    "chatgpt whatsapp business link",
+    "chatgpt on whatsapp not working",
+    "connect chatgpt to whatsapp",
   ],
   about: [
     { name: "ChatGPT", sameAs: "https://en.wikipedia.org/wiki/ChatGPT" },
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "Not directly. There's no ChatGPT setting in WhatsApp Business, and ChatGPT itself left WhatsApp in most countries on January 15, 2026, after a WhatsApp policy and terms change. Even where it's back, it chats on OpenAI's number, not yours. To give your customers ChatGPT-style answers, use an AI agent built for business chats, such as Meta Business Agent, an API provider or Wapzora.",
   takeaways: [
@@ -44,6 +48,43 @@ export const chatgptWhatsappBusiness: Post = {
     {
       type: "p",
       text: "Either way, 1-800-ChatGPT is a personal assistant on OpenAI's number. It has never answered customers on a business's own WhatsApp number.",
+    },
+
+    { type: "h2", id: "number-link", text: "Is there a ChatGPT number or link for WhatsApp Business?" },
+    {
+      type: "p",
+      text: "No. Searches for a “ChatGPT WhatsApp Business link” or “number” usually mix up two different things: chatting with ChatGPT yourself, and having AI answer your customers.",
+    },
+    {
+      type: "table",
+      caption: "What people search for, and what exists",
+      head: ["What you're looking for", "Does it exist?", "What to do"],
+      rows: [
+        [
+          "A number to chat with ChatGPT on WhatsApp",
+          "Only for numbers in the EEA and Türkiye: OpenAI's own 1-800-ChatGPT (+1 800 242 8478)",
+          "Elsewhere, use the ChatGPT app or website",
+        ],
+        [
+          "A link that adds ChatGPT to WhatsApp Business",
+          "No, OpenAI doesn't offer one",
+          "Use one of the four options below",
+        ],
+        [
+          "A ChatGPT download for WhatsApp Business",
+          "No",
+          "Avoid unofficial APK files: they put your account and your chats at risk",
+        ],
+        [
+          "AI replies to customers on your own number",
+          "Yes, through business AI tools",
+          "Compare Meta Business Agent, an API provider and Wapzora",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: "If ChatGPT stopped answering you on WhatsApp, nothing is wrong with your phone. The service ended for most countries on January 15, 2026.",
     },
 
     { type: "h2", id: "rules", text: "Is AI still allowed on WhatsApp Business?" },
@@ -195,6 +236,16 @@ export const chatgptWhatsappBusiness: Post = {
       answer:
         "It can if it doesn't have the facts. Give it a knowledge base, tell it to answer only from that information and to say when it doesn't know. Wapzora instructs agents to say when information is missing, and you can set rules that alert your team.",
     },
+    {
+      question: "Why is ChatGPT not working on WhatsApp?",
+      answer:
+        "OpenAI switched it off for most countries on January 15, 2026, after WhatsApp changed its terms. It works again only for WhatsApp numbers from the European Economic Area and Türkiye, with usage limits.",
+    },
+    {
+      question: "Can I connect ChatGPT or Claude to my WhatsApp?",
+      answer:
+        "Not with a setting in either app. A developer can connect a language model's API to the WhatsApp Cloud API, following Meta's terms. Without code, use a tool that already puts a language model on your business number, such as Wapzora, and paste your prompt into its system prompt.",
+    },
   ],
   sources: [
     {
@@ -228,5 +279,12 @@ export const chatgptWhatsappBusiness: Post = {
       url: "https://whatsappbusiness.com/policy/",
     },
   ],
-  related: ["how-to-create-a-whatsapp-chatbot", "whatsapp-auto-reply", "whatsapp-follow-up-messages"],
+  related: [
+    "how-to-create-a-whatsapp-chatbot",
+    "whatsapp-auto-reply",
+    "whatsapp-follow-up-messages",
+    "whatsapp-chatbot-for-ecommerce",
+    "whatsapp-chatbot-for-insurance-agents",
+    "whatsapp-chatbot-for-hotels",
+  ],
 };

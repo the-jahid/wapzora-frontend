@@ -2,10 +2,10 @@ import type { Post } from "./types";
 
 export const whatsappAutoReply: Post = {
   slug: "whatsapp-auto-reply",
-  title: "How to set up auto reply on WhatsApp Business (+25 message samples)",
-  seoTitle: "WhatsApp Auto Reply: Setup + 25 Message Samples",
+  title: "WhatsApp auto reply: how to set an auto message for your business (+25 samples)",
+  seoTitle: "WhatsApp Auto Message & Auto Reply: 25 Samples",
   description:
-    "Set up WhatsApp auto replies in the free Business app, step by step: greeting messages, away messages and quick replies. Plus 25 copy-ready samples.",
+    "How to set an auto message on WhatsApp in the free Business app: greeting messages, away messages and quick replies, plus 25 auto reply samples to copy.",
   section: "Automation",
   keywords: [
     "whatsapp auto reply",
@@ -15,13 +15,17 @@ export const whatsappAutoReply: Post = {
     "whatsapp away message",
     "whatsapp greeting message",
     "whatsapp ai auto reply",
+    "auto message whatsapp",
+    "auto message in whatsapp",
+    "whatsapp auto message sample",
+    "how to set auto message on whatsapp business",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
     { name: "Autoresponder", sameAs: "https://en.wikipedia.org/wiki/Autoresponder" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "To set up auto reply on WhatsApp, use the free WhatsApp Business app. Open the **Tools** tab, tap **Away message** or **Greeting message**, turn on the switch, write your message, choose who receives it and tap **Save**. The regular WhatsApp app doesn't have built-in auto replies. To answer customers' actual questions automatically, connect an AI agent.",
   takeaways: [
@@ -67,6 +71,43 @@ export const whatsappAutoReply: Post = {
           "Needs your business information and rules",
         ],
       ],
+    },
+
+    { type: "h2", id: "auto-message", text: "How to set an auto message on WhatsApp" },
+    {
+      type: "p",
+      text: "An auto message is any text WhatsApp sends for you. Which tool you need depends on when you want it to go out, so start from the moment, not the menu:",
+    },
+    {
+      type: "table",
+      caption: "Which WhatsApp auto message to use",
+      head: ["When you want to reply", "Use", "Example"],
+      rows: [
+        [
+          "Someone writes for the first time",
+          "Greeting message",
+          "“Hi, thanks for messaging [Business name]! What are you looking for today?”",
+        ],
+        [
+          "You're closed, busy or on holiday",
+          "Away message",
+          "“We're closed until [time] tomorrow. Leave your question and we'll reply then.”",
+        ],
+        [
+          "The same question comes up all day",
+          "Quick reply, sent with /",
+          "“We deliver to [areas] for [fee]. Orders before [time] arrive the same day.”",
+        ],
+        [
+          "You want every question answered, day and night",
+          "AI auto reply",
+          "Answers from your own prices, stock and policies",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: "All four need the WhatsApp Business app or a tool linked to your number. The regular WhatsApp app has no built-in auto message. The next sections show the steps for each one, and the [25 samples](#message-samples) further down are ready to copy.",
     },
 
     { type: "h2", id: "greeting-message", text: "How to set up a greeting message on WhatsApp Business" },
@@ -356,6 +397,16 @@ export const whatsappAutoReply: Post = {
       answer:
         "No. WhatsApp disconnects linked devices when you turn on Meta Business Agent, and Wapzora connects as a linked device. Choose one AI agent for each number.",
     },
+    {
+      question: "What's the difference between an auto message and an auto reply on WhatsApp?",
+      answer:
+        "People use both names for the same thing: a message WhatsApp sends without you typing it. In the WhatsApp Business app, the features are called greeting message and away message. Both are triggered by a customer's message, so they're replies rather than messages you send to a list.",
+    },
+    {
+      question: "What is a good auto reply message for WhatsApp Business?",
+      answer:
+        "A good one says who you are, when a person will reply and what the customer should send in the meantime. For example: “Thanks for messaging [Business name]! We reply from [time] to [time]. Tell us which product you need and your area, and we'll answer as soon as we're back.”",
+    },
   ],
   sources: [
     {
@@ -389,5 +440,12 @@ export const whatsappAutoReply: Post = {
       url: "https://blog.hubspot.com/service/live-chat-consumer-behavior",
     },
   ],
-  related: ["how-to-create-a-whatsapp-chatbot", "whatsapp-follow-up-messages", "how-to-take-orders-on-whatsapp"],
+  related: [
+    "how-to-create-a-whatsapp-chatbot",
+    "whatsapp-follow-up-messages",
+    "how-to-take-orders-on-whatsapp",
+    "chatgpt-whatsapp-business",
+    "whatsapp-chatbot-for-hotels",
+    "whatsapp-chatbot-for-education",
+  ],
 };

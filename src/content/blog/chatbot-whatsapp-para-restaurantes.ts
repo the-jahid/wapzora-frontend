@@ -6,7 +6,7 @@ export const chatbotWhatsappParaRestaurantes: Post = {
   title: "Chatbot para restaurantes: recibe pedidos por WhatsApp con IA, gratis y sin comisión",
   seoTitle: "Chatbot para restaurantes en WhatsApp (gratis)",
   description:
-    "Un chatbot para restaurantes contesta tu WhatsApp, manda el menú, toma pedidos a domicilio y para llevar, y avisa a cocina. Gratis y sin comisión.",
+    "Un chatbot para restaurantes contesta tu WhatsApp, manda el menú y toma pedidos. Con mensajes de bienvenida para WhatsApp Business. Gratis, sin comisión.",
   section: "Restaurantes",
   keywords: [
     "chatbot para restaurantes",
@@ -17,6 +17,10 @@ export const chatbotWhatsappParaRestaurantes: Post = {
     "whatsapp para restaurantes gratis",
     "cómo recibir pedidos por whatsapp",
     "mensaje de bienvenida para whatsapp restaurante",
+    "mensaje de bienvenida whatsapp business restaurante",
+    "mejor ia para restaurantes",
+    "agente ia para restaurantes",
+    "recibir pedidos por whatsapp gratis",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://es.wikipedia.org/wiki/WhatsApp" },
@@ -29,7 +33,7 @@ export const chatbotWhatsappParaRestaurantes: Post = {
     },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "Un chatbot para restaurantes es un asistente que contesta el WhatsApp de tu negocio: manda el menú, responde sobre horarios, zonas de entrega y formas de pago, toma pedidos a domicilio y para llevar, y avisa a cocina. Con Wapzora, un creador de chatbots con IA para WhatsApp, gratis y sin código, subes tu menú, conectas el número que ya usas y empiezas en cerca de un minuto, sin pagar comisión por pedido.",
   takeaways: [
@@ -84,7 +88,7 @@ export const chatbotWhatsappParaRestaurantes: Post = {
     {
       type: "note",
       title: "¿Llevabas tus pedidos dentro de WhatsApp Business?",
-      text: "WhatsApp empezó a [retirar las herramientas de pedidos de la app](https://faq.whatsapp.com/945451233102323) el 15 de noviembre de 2026, y los pedidos activos solo se pueden terminar hasta el 28 de diciembre de 2026. El catálogo y el carrito siguen funcionando. Si usabas esa función, necesitas otro lugar para registrar tus pedidos.",
+      text: "WhatsApp empezó a [retirar las herramientas de pedidos de la app](https://faq.whatsapp.com/945451233102323) el 15 de noviembre de 2026, y el acceso para terminar pedidos activos acabó el 28 de diciembre de 2026. El catálogo y el carrito siguen funcionando. Si usabas esa función, necesitas otro lugar para registrar tus pedidos.",
     },
 
     { type: "h2", id: "que-hace", text: "Qué puede hacer el chatbot de tu restaurante" },
@@ -242,6 +246,45 @@ export const chatbotWhatsappParaRestaurantes: Post = {
       ],
     },
 
+    { type: "h2", id: "bienvenida", text: "Mensaje de bienvenida de WhatsApp Business para restaurante: ejemplos" },
+    {
+      type: "p",
+      text: "Un buen mensaje de bienvenida ahorra dos preguntas: qué hay y hasta qué hora. Elige el que se parezca a tu negocio y pégalo en **Herramientas** > **Mensaje de bienvenida** de WhatsApp Business:",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Taquería",
+          text: "¡Qué tal! Aquí [taquería]. Hoy tenemos [pastor, suadero, bistec] de [hora] a [hora]. Dime cuántos y de qué, y si pasas o te los mandamos a [colonias].",
+        },
+        {
+          label: "Fonda o comida corrida",
+          text: "¡Buen día! El menú de hoy: [sopa], [guisados] y agua de [sabor], por $[precio]. Apartamos hasta las [hora]. ¿Cuántas comidas y a qué hora pasas?",
+        },
+        {
+          label: "Pizzería",
+          text: "¡Hola! En [pizzería] entregamos hasta las [hora], en unos [minutos] minutos. Dime tamaño, sabor y colonia, o pídeme el menú.",
+        },
+        {
+          label: "Cocina económica con envíos a oficinas",
+          text: "¡Hola! Llevamos comida a oficinas en [zona]. Pide antes de las [hora] y llega a la 1:30. Mándame nombres, platillos y dirección en un solo mensaje.",
+        },
+        {
+          label: "Restaurante con reservaciones",
+          text: "Bienvenido a [restaurante]. ¿Quieres reservar, ver la carta o pedir para llevar? Para una mesa, dime día, hora y cuántas personas son.",
+        },
+        {
+          label: "Dark kitchen",
+          text: "¡Hola! [Marca] solo trabaja a domicilio, de [hora] a [hora]. Pide directo por aquí, sin app. ¿Te mando el menú?",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Cambia el mensaje cuando cambie el menú. Si te cansa hacerlo cada mañana, sube el menú del día al chatbot, y él contesta con lo que hay.",
+    },
+
     { type: "h2", id: "seguimiento", text: "Recupera a quien pidió el menú y no ordenó" },
     {
       type: "p",
@@ -351,6 +394,11 @@ export const chatbotWhatsappParaRestaurantes: Post = {
       question: "¿Me pueden bloquear el número por usar un chatbot?",
       answer:
         "WhatsApp puede limitar o bloquear cualquier número que reciba muchos reportes o mande mensajes masivos, con bot o sin él. Contesta a quien te escribe, pide permiso antes de mandar promociones y ofrece siempre hablar con una persona. Wapzora se conecta por **Dispositivos vinculados** y no es parte de la plataforma oficial de Meta; para campañas masivas usa la API oficial.",
+    },
+    {
+      question: "¿Qué mensaje de bienvenida poner en WhatsApp Business para un restaurante?",
+      answer:
+        "Uno que diga qué vendes hoy, hasta qué hora y qué debe mandar el cliente. Por ejemplo: “¡Hola! En [restaurante] entregamos hasta las [hora]. Dime qué se te antoja y tu colonia, o pídeme el menú.”",
     },
   ],
   sources: [

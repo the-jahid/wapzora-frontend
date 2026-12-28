@@ -6,7 +6,7 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
   title: "Chatbot para loja de roupas: como vender pelo WhatsApp com IA, de graça",
   seoTitle: "Chatbot para loja de roupas: venda pelo WhatsApp",
   description:
-    "Um chatbot para loja de roupas responde sobre tamanhos, estoque, frete e trocas e anota pedidos no WhatsApp. Veja como vender com IA, grátis e sem código.",
+    "Um chatbot para loja de roupas responde sobre tamanho, estoque, frete e troca e anota pedidos no WhatsApp. Com mensagens prontas para clientes. Grátis.",
   section: "Moda",
   keywords: [
     "chatbot para loja de roupas",
@@ -16,6 +16,11 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
     "mensagem automática para loja de roupas",
     "ia para loja de roupas",
     "chatbot para vendas no whatsapp",
+    "mensagem para clientes de loja de roupas",
+    "mensagem de bom dia para clientes de loja de roupas",
+    "mensagem de agradecimento para clientes de loja de roupas",
+    "como vender roupas usadas pelo whatsapp",
+    "como usar ia para loja de roupas",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -25,7 +30,7 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
     { name: "Pix", sameAs: "https://pt.wikipedia.org/wiki/Pix" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para loja de roupas responde na hora sobre peças, tamanhos, cores, preços, frete e trocas, sugere combinações do seu catálogo, anota o pedido na conversa e passa para a equipe o que precisa de atenção. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe o catálogo e a tabela de medidas, conecta o número da loja e começa em cerca de um minuto.",
   takeaways: [
@@ -256,6 +261,54 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
       ],
     },
 
+    { type: "h2", id: "mensagens-clientes", text: "Mensagem para clientes de loja de roupas: 8 modelos para o dia a dia" },
+    {
+      type: "p",
+      text: "Estas mensagens são para quem já compra de você e aceitou receber novidades. Mande uma por um ou no status, e troque o texto entre [colchetes].",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Bom dia com novidade",
+          text: "Bom dia, [nome]! Chegou [peça] em [cores], do [tamanho] ao [tamanho], por R$ [valor]. Separei uma no seu tamanho até as [hora]. Quer ver no corpo?",
+        },
+        {
+          label: "Agradecimento",
+          text: "Que bom que você levou, [nome]! Se a peça não servir, me chama até [data] que a gente troca. Manda foto quando usar!",
+        },
+        {
+          label: "Aniversário",
+          text: "Feliz aniversário, [nome]! Para comemorar, você tem [benefício] em qualquer peça até [data]. É só dizer que é aniversariante.",
+        },
+        {
+          label: "Peça que combina",
+          text: "[Nome], lembra da [peça] que você levou? Chegou uma [peça nova] que combina muito com ela. Quer que eu mande uma foto das duas juntas?",
+        },
+        {
+          label: "Voltou ao estoque",
+          text: "[Nome], a [peça] que você queria no [tamanho] voltou. São [número] unidades. Quer que eu guarde a sua?",
+        },
+        {
+          label: "Coleção nova",
+          text: "[Nome], a coleção de [estação] chegou hoje. Me diz o seu estilo (básico, romântico ou mais ousado) e eu te mando só as três peças que são a sua cara.",
+        },
+        {
+          label: "Fim de estação",
+          text: "[Nome], as peças de [estação] estão com [desconto]% até [data]. No seu tamanho ainda temos [lista curta]. Qual eu separo?",
+        },
+        {
+          label: "Cliente que sumiu",
+          text: "Oi, [nome]! Faz tempo que você não passa por aqui. Mudou de tamanho ou de estilo? Me conta, que eu procuro algo para você.",
+        },
+      ],
+    },
+    { type: "h3", text: "Como vender roupas usadas pelo WhatsApp" },
+    {
+      type: "p",
+      text: "Brechó e desapego têm uma regra própria: cada peça é única. Mostre as medidas em centímetros, não só o número da etiqueta, fotografe qualquer defeito e diga quando foi usada. Na base do chatbot, use uma linha por peça com um código, e apague a linha assim que vender. Sem isso, ele oferece o que já saiu.",
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para loja de roupas" },
     {
       type: "table",
@@ -267,7 +320,7 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
           "Grátis",
           "Minutos",
           "Mostrar peças, saudação, ausência e respostas rápidas",
-          "Só texto fixo; as ferramentas de pedido estão saindo do app",
+          "Só texto fixo; as ferramentas de pedido saíram do app",
         ],
         [
           "IA da Meta no WhatsApp Business (“IA para Empresas”)",
@@ -355,6 +408,16 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
       answer:
         "Não para lojas que usam IA para atender os próprios clientes. A mudança nos termos que a Meta anunciou em outubro de 2025 mira empresas de IA que oferecem assistentes de uso geral na Plataforma WhatsApp Business, e a Meta [afirmou ao TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) que empresas que usam IA no atendimento não são afetadas. No Brasil, o Cade suspendeu a aplicação desses termos e, [em março de 2026, manteve a suspensão](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) enquanto investiga o caso.",
     },
+    {
+      question: "Que mensagem mandar para clientes de loja de roupas?",
+      answer:
+        "Uma que fale de uma peça concreta, no tamanho da pessoa, com preço e uma pergunta. Por exemplo: “Bom dia, [nome]! Chegou o vestido midi em verde, no seu tamanho, por R$ [valor]. Quer que eu separe?” Escreva só para quem aceitou receber.",
+    },
+    {
+      question: "Como usar IA para loja de roupas?",
+      answer:
+        "Comece pelo atendimento: a IA responde sobre tamanho, preço, frete e troca com base na sua lista de peças e anota os pedidos. Depois, use para escrever legendas e retomar quem perguntou e não comprou. Fotos de provador e promessa de caimento ficam com você.",
+    },
   ],
   sources: [
     {
@@ -418,5 +481,12 @@ export const chatbotWhatsappParaLojaDeRoupas: Post = {
       url: "https://faq.whatsapp.com/647349420360876",
     },
   ],
-  related: ["chatbot-whatsapp-para-ecommerce", "chatbot-whatsapp-para-delivery", "chatbot-whatsapp-para-contabilidade"],
+  related: [
+    "chatbot-whatsapp-para-ecommerce",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-delivery",
+    "chatbot-whatsapp-para-contabilidade",
+    "chatbot-whatsapp-para-academia",
+    "chatbot-whatsapp-para-imobiliaria",
+  ],
 };

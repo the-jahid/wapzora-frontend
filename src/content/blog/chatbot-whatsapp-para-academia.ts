@@ -6,7 +6,7 @@ export const chatbotWhatsappParaAcademia: Post = {
   title: "Chatbot para academia: transforme mensagens no WhatsApp em matrículas",
   seoTitle: "Chatbot para academia no WhatsApp (grátis)",
   description:
-    "Um chatbot para academia responde sobre planos, preços e horários de aula no WhatsApp, agenda aula experimental e faz follow-up com quem sumiu. Grátis.",
+    "Um chatbot para academia responde sobre planos e horários no WhatsApp e agenda aula experimental. Com mensagens para alunos ausentes e novos. Grátis.",
   section: "Academias",
   keywords: [
     "chatbot para academia",
@@ -16,6 +16,11 @@ export const chatbotWhatsappParaAcademia: Post = {
     "mensagem para alunos de academia",
     "como atrair alunos para academia",
     "chatbot para academia grátis",
+    "mensagem para alunos de academia ausentes",
+    "mensagem para ex alunos de academia",
+    "mensagem de boas vindas para alunos de academia",
+    "mensagem de aniversário para alunos de academia",
+    "ia para atendimento academia",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +29,7 @@ export const chatbotWhatsappParaAcademia: Post = {
     { name: "Educação física", sameAs: "https://pt.wikipedia.org/wiki/Educa%C3%A7%C3%A3o_f%C3%ADsica" },
   ],
   published: "2026-12-17",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para academia responde na hora sobre planos, preços, horários de aula e funcionamento, anota pedidos de aula experimental e de matrícula, envia a grade de aulas e passa lesões, cancelamentos e reclamações para a equipe. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe a tabela de planos e a grade, conecta o número da academia e começa em cerca de um minuto.",
   takeaways: [
@@ -226,6 +231,78 @@ export const chatbotWhatsappParaAcademia: Post = {
       ],
     },
 
+    { type: "h2", id: "mensagens-alunos", text: "Mensagem para alunos de academia: ausentes, ex-alunos e datas especiais" },
+    {
+      type: "p",
+      text: "O aluno quase nunca avisa que vai sair. Ele falta uma semana, depois duas, e some. Uma mensagem curta e sem cobrança, ainda na segunda semana, traz mais gente de volta do que uma promoção três meses depois.",
+    },
+    { type: "h3", text: "Alunos ausentes ou faltantes" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Uma semana sem treinar",
+          text: "Oi, [nome]! Sentimos sua falta nesta semana. Tudo bem por aí? Se o horário apertou, a aula de [modalidade] das [hora] costuma ser mais tranquila.",
+        },
+        {
+          label: "Duas semanas",
+          text: "[Nome], voltar é a parte mais difícil, a gente sabe. Que tal um treino leve de 30 minutos com o [professor] na [dia]? Só para retomar o ritmo.",
+        },
+        {
+          label: "Um mês ou mais",
+          text: "Oi, [nome]! Faz um mês que você não aparece. Aconteceu alguma coisa com a gente que podemos melhorar? Pode falar com sinceridade.",
+        },
+        {
+          label: "Voltando de lesão",
+          text: "[Nome], como está a recuperação? Quando o médico liberar, o [professor] adapta os primeiros treinos. Sem pressa.",
+        },
+      ],
+    },
+    { type: "h3", text: "Ex-alunos" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Novidade para ex-aluno",
+          text: "Oi, [nome]! Aqui é o [nome], da [academia]. Desde que você saiu, chegaram [novidade]. Quer vir treinar um dia por nossa conta e ver como ficou?",
+        },
+        {
+          label: "Retorno sem burocracia",
+          text: "[Nome], se pensar em voltar, seu cadastro continua aqui. É só escolher o plano e o dia. Não tem taxa de matrícula até [data].",
+        },
+      ],
+    },
+    { type: "h3", text: "Boas-vindas, aniversário e fim de ano" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Boas-vindas",
+          text: "Bem-vindo à [academia], [nome]! Seu primeiro treino é [dia], às [hora], com o [professor]. Traga toalha, água e roupa leve. Chegue 10 minutos antes para conhecer o espaço.",
+        },
+        {
+          label: "Aniversário",
+          text: "Parabéns, [nome]! Hoje o treino é opcional, o bolo não. A equipe da [academia] deseja um ano com muita saúde. Traga um amigo para treinar com você até [data].",
+        },
+        {
+          label: "Motivação",
+          text: "[Nome], você treinou [número] vezes neste mês. Mês passado foram [número]. Continue assim!",
+        },
+        {
+          label: "Natal",
+          text: "Feliz Natal, [nome]! Fechamos em [datas] e abrimos em horário reduzido em [datas]. Aproveite a família. A gente se vê no treino!",
+        },
+        {
+          label: "Ano-novo",
+          text: "Feliz ano novo, [nome]! Em janeiro a academia enche: se quiser horário mais vazio, venha entre [hora] e [hora]. Vamos revisar o seu objetivo para [ano]?",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "Mande no nome de um professor que o aluno conhece, uma pessoa por vez, e nunca misture ausência com cobrança. O Wapzora lê as conversas do WhatsApp, não a catraca. Quem faltou, seu sistema de gestão é que informa.",
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para academia" },
     {
       type: "table",
@@ -325,6 +402,16 @@ export const chatbotWhatsappParaAcademia: Post = {
       answer:
         "Não para academias que usam IA para atender os próprios alunos. A mudança nos termos que a Meta anunciou em outubro de 2025 mira empresas de IA que oferecem assistentes de uso geral na Plataforma WhatsApp Business, e a Meta [afirmou ao TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) que empresas que usam IA no atendimento não são afetadas. No Brasil, o Cade suspendeu a aplicação desses termos e, [em março de 2026, manteve a suspensão](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) enquanto investiga o caso.",
     },
+    {
+      question: "Qual mensagem mandar para alunos ausentes da academia?",
+      answer:
+        "Diga que sentiu falta, pergunte se está tudo bem e ofereça um passo fácil, como um horário mais tranquilo. Por exemplo: “Oi, [nome]! Sentimos sua falta nesta semana. Tudo bem? Se o horário apertou, posso sugerir outro.” Não fale de mensalidade na mesma mensagem.",
+    },
+    {
+      question: "Como trazer ex-alunos de volta para a academia?",
+      answer:
+        "Escreva com uma novidade real, convide para um dia de treino grátis e facilite o retorno, sem novo cadastro nem fidelidade surpresa. Uma mensagem basta. Se a pessoa não responder, pare.",
+    },
   ],
   sources: [
     {
@@ -378,5 +465,12 @@ export const chatbotWhatsappParaAcademia: Post = {
       url: "https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/",
     },
   ],
-  related: ["chatbot-whatsapp-para-escolas", "chatbot-whatsapp-para-varejo", "chatbot-whatsapp-para-hotel"],
+  related: [
+    "chatbot-whatsapp-para-escolas",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-hotel",
+    "chatbot-whatsapp-para-loja-de-roupas",
+    "chatbot-whatsapp-para-corretora-de-seguros",
+    "chatbot-whatsapp-para-agencia-de-viagens",
+  ],
 };

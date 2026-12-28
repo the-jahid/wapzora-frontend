@@ -5,7 +5,7 @@ export const whatsappChatbotForHotels: Post = {
   title: "WhatsApp chatbot for hotels: answer guests and take booking requests 24/7",
   seoTitle: "WhatsApp Chatbot for Hotels (Free AI, No Code)",
   description:
-    "A free WhatsApp chatbot for hotels answers guest questions, saves booking and room service requests and alerts your front desk. No-code setup and templates.",
+    "A free WhatsApp chatbot for hotels answers guests, saves booking requests and alerts your front desk. Includes hotel welcome message samples and prompts.",
   section: "Hotels",
   keywords: [
     "whatsapp chatbot for hotels",
@@ -16,6 +16,10 @@ export const whatsappChatbotForHotels: Post = {
     "whatsapp ai agent for hotels",
     "hotel whatsapp message templates",
     "free hotel chatbot",
+    "hotel welcome message",
+    "hotel welcome message sample",
+    "hotel greeting message for whatsapp",
+    "hotel chatbot example",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +28,7 @@ export const whatsappChatbotForHotels: Post = {
     { name: "Hospitality industry", sameAs: "https://en.wikipedia.org/wiki/Hospitality_industry" },
   ],
   published: "2026-12-17",
-  updated: "2026-12-17",
+  updated: "2026-12-28",
   answer:
     "A WhatsApp chatbot for hotels answers guests' questions about rooms, rates, check-in, parking and breakfast within seconds, saves booking requests and room service orders, and passes anything unusual to your front desk. The quickest way to start is a free, no-code tool like Wapzora: upload your hotel's details, link the WhatsApp number guests already message and turn on booking requests. Setup takes about a minute.",
   takeaways: [
@@ -251,6 +255,45 @@ export const whatsappChatbotForHotels: Post = {
       ],
     },
 
+    { type: "h2", id: "welcome-messages", text: "Hotel welcome message samples for WhatsApp" },
+    {
+      type: "p",
+      text: "A welcome message is read at the door, with a suitcase in one hand. Put the three things the guest needs first (how to get in, the Wi-Fi and who to call) and save the restaurant tips for later.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Welcome on check-in",
+          text: "Welcome to [Hotel name], [Name]! You're in room [number]. Wi-Fi: [network], password [password]. Breakfast is from [time] to [time] on [floor]. Need anything? Just reply here.",
+        },
+        {
+          label: "Self check-in",
+          text: "Hi [Name], your room is ready. The entrance code is [code], and your room is [number] on floor [floor]. Parking is [details]. If the door doesn't open, call [phone] at any hour.",
+        },
+        {
+          label: "Late arrival",
+          text: "Hi [Name], we know you're landing late. Reception is open until [time]. After that, use [entry instructions]. We've left [item] in your room. Safe travels!",
+        },
+        {
+          label: "Returning guest",
+          text: "Welcome back, [Name]! It's great to have you with us again. We've put you in [room type] like last time. Is there anything you'd like changed?",
+        },
+        {
+          label: "Family or group",
+          text: "Welcome to [Hotel name]! Your [number] rooms are next to each other on floor [floor]. We have cots and extra towels: tell me what you need and for which room.",
+        },
+        {
+          label: "The morning after",
+          text: "Good morning, [Name]! Did you sleep well? If something in the room isn't right, tell me now and we'll sort it out today.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      text: "The last one is worth sending to everyone. A problem you hear about on the first morning can be fixed; one you read about in a review can't. Send door codes and Wi-Fi passwords only to the guest's private chat, and don't put them in the chatbot's knowledge base.",
+    },
+
     { type: "h2", id: "compare", text: "Hotel WhatsApp chatbot options compared" },
     {
       type: "table",
@@ -358,6 +401,11 @@ export const whatsappChatbotForHotels: Post = {
       answer:
         "No. Wapzora links to your existing WhatsApp or WhatsApp Business number through **Linked devices**, the way WhatsApp Web does. You need the WhatsApp Business Platform (API) for approved message templates and for messaging large opted-in lists of past guests.",
     },
+    {
+      question: "What is a good hotel welcome message?",
+      answer:
+        "Short and practical: the guest's name, the room number, the Wi-Fi, breakfast times and how to reach you. For example: “Welcome to [Hotel name], [Name]! You're in room [number]. Wi-Fi: [network], password [password]. Breakfast is from [time]. Need anything? Just reply here.”",
+    },
   ],
   sources: [
     {
@@ -391,5 +439,12 @@ export const whatsappChatbotForHotels: Post = {
       url: "https://techcrunch.com/2025/05/01/whatsapp-now-has-more-than-3-billion-users/",
     },
   ],
-  related: ["whatsapp-chatbot-for-travel-agency", "whatsapp-chatbot-for-restaurants", "whatsapp-auto-reply"],
+  related: [
+    "whatsapp-chatbot-for-travel-agency",
+    "whatsapp-chatbot-for-restaurants",
+    "whatsapp-auto-reply",
+    "whatsapp-follow-up-messages",
+    "how-to-create-a-whatsapp-chatbot",
+    "whatsapp-chatbot-for-gyms",
+  ],
 };

@@ -6,7 +6,7 @@ export const chatbotWhatsappParaDelivery: Post = {
   title: "Chatbot para delivery no WhatsApp: receba pedidos com IA, sem comissão e de graça",
   seoTitle: "Chatbot para delivery no WhatsApp (grátis, com IA)",
   description:
-    "Um chatbot de WhatsApp para delivery tira dúvidas do cardápio, anota pedidos e avisa a cozinha, sem comissão. Veja como configurar grátis e sem código.",
+    "Um chatbot de WhatsApp para delivery tira dúvidas do cardápio, anota pedidos e avisa a cozinha, sem comissão. Veja também como imprimir os pedidos. Grátis.",
   section: "Delivery",
   keywords: [
     "chatbot para delivery",
@@ -17,6 +17,12 @@ export const chatbotWhatsappParaDelivery: Post = {
     "pedidos pelo whatsapp",
     "chatbot delivery whatsapp grátis",
     "mensagem de saudação para delivery",
+    "whatsapp para delivery",
+    "imprimir pedidos do whatsapp",
+    "receber pedidos pelo whatsapp grátis",
+    "como automatizar pedidos pelo whatsapp",
+    "mensagem de saudação para pizzaria",
+    "mensagem de agradecimento para cliente delivery",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -26,13 +32,13 @@ export const chatbotWhatsappParaDelivery: Post = {
     { name: "Delivery de comida" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para delivery responde ao cliente na hora sobre cardápio, preços, taxa de entrega e horário de funcionamento, anota o pedido completo na conversa e avisa a cozinha. O jeito mais rápido de começar é com uma ferramenta grátis e sem código como o Wapzora: suba o cardápio, conecte o número que seus clientes já chamam e ative o recebimento de pedidos. A configuração leva cerca de um minuto.",
   takeaways: [
     "O WhatsApp já responde por 26% do faturamento com delivery de bares e restaurantes, segundo pesquisa da Abrasel. Os aplicativos de entrega ficam com 54%.",
     "Pedido feito no seu WhatsApp não paga comissão. No iFood, a comissão é de 12% no Plano Básico e de 23% no Plano Entrega, fora as taxas.",
-    "Desde 15 de novembro de 2026, o WhatsApp está retirando as ferramentas de pedidos do app WhatsApp Business. Você precisa de outro jeito de confirmar e acompanhar cada pedido.",
+    "Em 2026, o WhatsApp retirou as ferramentas de pedidos do app WhatsApp Business. Você precisa de outro jeito de confirmar e acompanhar cada pedido.",
     "Não deixe o robô confirmar pagamento por comprovante de Pix nem garantir que um prato é seguro para quem tem alergia: essas respostas são da equipe.",
     "O Wapzora é um criador de chatbots com IA para WhatsApp, grátis e sem código: suba o cardápio, conecte seu número e ative o **Take Order** para salvar cada pedido num painel.",
   ],
@@ -120,7 +126,7 @@ export const chatbotWhatsappParaDelivery: Post = {
     { type: "h2", id: "mudancas-2026", text: "O que mudou para o delivery no WhatsApp em 2026" },
     {
       type: "p",
-      text: "Em 15 de novembro de 2026, o WhatsApp começou a retirar as ferramentas de pedidos do app WhatsApp Business. A aba de pedidos e as ações para aceitar carrinhos e atualizar o status de um pedido estão saindo do app. Os clientes ainda podem ver o catálogo e enviar carrinhos, e as empresas podem concluir pedidos em andamento com as ferramentas antigas até 28 de dezembro de 2026, segundo a [Central de Ajuda do WhatsApp](https://faq.whatsapp.com/945451233102323).",
+      text: "Em 15 de novembro de 2026, o WhatsApp começou a retirar as ferramentas de pedidos do app WhatsApp Business. A aba de pedidos e as ações para aceitar carrinhos e atualizar o status de um pedido saíram do app, e o acesso para concluir pedidos em andamento terminou em 28 de dezembro de 2026. Os clientes ainda podem ver o catálogo e enviar carrinhos, segundo a [Central de Ajuda do WhatsApp](https://faq.whatsapp.com/945451233102323).",
     },
     {
       type: "p",
@@ -266,6 +272,56 @@ export const chatbotWhatsappParaDelivery: Post = {
       ],
     },
 
+    { type: "h2", id: "imprimir-pedidos", text: "Como imprimir pedidos do WhatsApp" },
+    {
+      type: "p",
+      text: "O WhatsApp não tem um botão para imprimir pedidos. Quem quer o papel na cozinha tem três caminhos, do mais simples ao mais completo:",
+    },
+    {
+      type: "table",
+      caption: "Formas de imprimir pedidos do WhatsApp",
+      head: ["Caminho", "Como funciona", "Para quem serve"],
+      rows: [
+        [
+          "WhatsApp Web + documento",
+          "Copie a mensagem de confirmação do pedido, cole num documento e imprima",
+          "Até uns dez pedidos por dia",
+        ],
+        [
+          "Painel de pedidos",
+          "O chatbot salva cada pedido em **Orders** (pedidos). Abra no computador e imprima a página pelo navegador",
+          "Quem já usa o Wapzora e quer tudo no mesmo formato",
+        ],
+        [
+          "Sistema de delivery com impressora térmica",
+          "O pedido vai do sistema direto para a impressora da cozinha",
+          "Volume alto; costuma ter mensalidade",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: "Antes de comprar impressora, teste uma tela. Um tablet na cozinha com o painel aberto resolve o mesmo problema sem papel, e o pedido corrigido aparece corrigido para todo mundo.",
+    },
+    { type: "h3", text: "Mensagem de saudação para pizzaria e agradecimento" },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Saudação para pizzaria",
+          text: "Boa noite! Aqui é da [nome da pizzaria]. Hoje entregamos até [hora], com tempo médio de [minutos] minutos. Me diga o sabor, o tamanho e o seu bairro, ou peça o cardápio.",
+        },
+        {
+          label: "Agradecimento depois da entrega",
+          text: "Obrigado pelo pedido, [nome]! Chegou tudo certo e quentinho? Se faltou alguma coisa, me avise agora que a gente resolve.",
+        },
+        {
+          label: "Agradecimento ao cliente fiel",
+          text: "[Nome], este foi o seu [número]º pedido com a gente. Obrigado! Na próxima, [brinde ou benefício] é por nossa conta.",
+        },
+      ],
+    },
+
     { type: "h2", id: "comparativo", text: "Comparativo: opções de chatbot para delivery" },
     {
       type: "table",
@@ -277,7 +333,7 @@ export const chatbotWhatsappParaDelivery: Post = {
           "Grátis",
           "Minutos",
           "Saudação, ausência, respostas rápidas e catálogo",
-          "Só texto fixo; as ferramentas de pedido estão saindo do app",
+          "Só texto fixo; as ferramentas de pedido saíram do app",
         ],
         [
           "IA da Meta no WhatsApp Business (“IA para Empresas”)",
@@ -365,6 +421,16 @@ export const chatbotWhatsappParaDelivery: Post = {
       answer:
         "Não para empresas que usam IA para atender os próprios clientes. A mudança nos termos que a Meta anunciou em outubro de 2025 mira empresas de IA que oferecem assistentes de uso geral na Plataforma WhatsApp Business, e a Meta [afirmou ao TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) que empresas que usam IA no atendimento não são afetadas. No Brasil, o Cade suspendeu a aplicação desses termos e, [em março de 2026, manteve a suspensão](https://www.cnnbrasil.com.br/economia/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/) enquanto investiga o caso.",
     },
+    {
+      question: "Tem como imprimir pedidos do WhatsApp?",
+      answer:
+        "Não por um botão do próprio WhatsApp. Você pode copiar a confirmação do pedido no WhatsApp Web e imprimir, imprimir o painel de pedidos de um chatbot como o Wapzora pelo navegador, ou usar um sistema de delivery ligado a uma impressora térmica.",
+    },
+    {
+      question: "Como automatizar pedidos pelo WhatsApp?",
+      answer:
+        "Suba o cardápio e as taxas de entrega num chatbot com IA, escreva o que ele precisa perguntar (itens, endereço, pagamento) e ligue o registro de pedidos. Ele atende, confirma o total e avisa a cozinha. No Wapzora, isso é grátis e não precisa de código.",
+    },
   ],
   sources: [
     {
@@ -428,5 +494,12 @@ export const chatbotWhatsappParaDelivery: Post = {
       url: "https://faq.whatsapp.com/647349420360876",
     },
   ],
-  related: ["chatbot-whatsapp-para-loja-de-roupas", "chatbot-whatsapp-para-imobiliaria", "chatbot-whatsapp-para-contabilidade"],
+  related: [
+    "chatbot-whatsapp-para-loja-de-roupas",
+    "chatbot-whatsapp-para-varejo",
+    "chatbot-whatsapp-para-ecommerce",
+    "chatbot-whatsapp-para-hotel",
+    "chatbot-whatsapp-para-imobiliaria",
+    "chatbot-whatsapp-para-contabilidade",
+  ],
 };

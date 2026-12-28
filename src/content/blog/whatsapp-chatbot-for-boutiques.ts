@@ -6,7 +6,7 @@ export const whatsappChatbotForBoutiques: Post = {
   title: "WhatsApp chatbot for boutiques and saree shops in India: reply to “price?” and take orders, free",
   seoTitle: "WhatsApp Chatbot for Boutiques and Saree Shops",
   description:
-    "A free WhatsApp chatbot for boutiques, saree shops and clothing sellers in India: answers price, size and stock, reads screenshots, takes orders. No code.",
+    "A free WhatsApp chatbot for boutiques and saree shops in India answers price, size and stock and takes orders. Plus description and group name ideas.",
   section: "Boutiques and clothing",
   keywords: [
     "whatsapp chatbot for boutiques",
@@ -17,6 +17,9 @@ export const whatsappChatbotForBoutiques: Post = {
     "how to sell clothes on whatsapp",
     "ai chatbot for fashion",
     "free whatsapp chatbot india",
+    "whatsapp business description for clothing business",
+    "whatsapp group name for saree business",
+    "whatsapp description for clothing business sample",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -25,7 +28,7 @@ export const whatsappChatbotForBoutiques: Post = {
     { name: "Sari", sameAs: "https://en.wikipedia.org/wiki/Sari" },
   ],
   published: "2026-12-20",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   answer:
     "A WhatsApp chatbot for boutiques answers “price?”, “size M hai?” and “is this available?” the moment a customer asks, even from a screenshot of your status. It shares photos, takes the order with size and address, and alerts you. Wapzora is a free, no-code AI chatbot maker for WhatsApp: upload your stock list, link the number your customers already have, and start in about a minute.",
   takeaways: [
@@ -164,7 +167,7 @@ export const whatsappChatbotForBoutiques: Post = {
         ["Fake UPI screenshots", "Check the credit in your own bank or UPI app before you pack"],
         ["GST rate", "Sarees 5%. Stitched garments usually 5% up to ₹2,500 a piece and 18% above"],
         ["GST registration", "Needed above ₹40 lakh turnover in most states, and at any turnover if you send goods to another state"],
-        ["Order records", "WhatsApp is removing order tools from its Business app; active orders can be finished until 28 December 2026"],
+        ["Order records", "WhatsApp removed order tools from its Business app; access for active orders ended on 28 December 2026"],
         ["Exchanges", "Write the days, condition and who pays courier. Send it before payment"],
       ],
     },
@@ -198,6 +201,55 @@ export const whatsappChatbotForBoutiques: Post = {
           text: "Follow up once, after 2 days, with customers who asked about a piece and didn't buy. Mention the code, size and whether it's still in stock. No discounts. Skip anyone who bought, complained or asked us to stop.",
         },
       ],
+    },
+
+    { type: "h2", id: "profile", text: "WhatsApp description and group names for a clothing business" },
+    {
+      type: "p",
+      text: "Buyers who find you through a forwarded photo know nothing about you. Your profile has to say what you sell, where you ship and how to order.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Saree shop",
+          text: "[Shop name], [city]. [Banarasi, Kanjivaram, cotton] sarees from ₹[price]. We ship across India. Send a screenshot to know price and stock. Video call available [time] to [time].",
+        },
+        {
+          label: "Boutique with stitching",
+          text: "[Boutique name]: designer blouses, lehengas and kurtis, ready-made and custom stitched in [area]. Orders take [number] days. Send your design and the date you need it.",
+        },
+        {
+          label: "Kids' wear",
+          text: "[Shop name]: kids' clothes for 0 to [age] years. Send your child's age and height for the right size. COD in [areas], UPI everywhere. Exchange within [number] days.",
+        },
+        {
+          label: "Reseller or home business",
+          text: "Daily new kurtis, sarees and dress materials from ₹[price]. Single pieces available. Message the photo to order. Dispatch in [number] days with tracking.",
+        },
+      ],
+    },
+    { type: "h3", text: "WhatsApp group name ideas for a saree or clothing business" },
+    {
+      type: "p",
+      text: "Use your shop name plus what members get, so people remember why they joined:",
+    },
+    {
+      type: "ul",
+      items: [
+        "[Shop name] New Arrivals",
+        "[Shop name] Saree Collection",
+        "Daily Sarees by [Your name]",
+        "[City] Boutique Updates",
+        "[Shop name] Festive Edit",
+        "[Shop name] VIP Customers",
+        "Handloom Lovers of [City]",
+        "[Shop name] Under ₹999",
+      ],
+    },
+    {
+      type: "p",
+      text: "Add only people who said yes, and let only admins post. In groups, the chatbot replies only when someone tags your number, so price questions are better answered in a private chat.",
     },
 
     { type: "h2", id: "options", text: "Which option suits your shop?" },
@@ -252,6 +304,16 @@ export const whatsappChatbotForBoutiques: Post = {
       question: "Can it reply in WhatsApp groups?",
       answer:
         "Yes, group by group. Replies in groups are off until you turn them on, and then it answers only when someone tags your number. Take the address and payment in a private chat.",
+    },
+    {
+      question: "What should I write in a WhatsApp Business description for a clothing business?",
+      answer:
+        "What you sell, the starting price, where you ship and how to order. For example: “[Shop name], [city]. Cotton and silk sarees from ₹[price]. We ship across India. Send a screenshot to know price and stock.”",
+    },
+    {
+      question: "What is a good WhatsApp group name for a saree business?",
+      answer:
+        "Combine your shop name with the benefit, such as “[Shop name] New Arrivals” or “Daily Sarees by [Your name]”. Keep it short, because long names get cut off in the chat list.",
     },
   ],
   sources: [

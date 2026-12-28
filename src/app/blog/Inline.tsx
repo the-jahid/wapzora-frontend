@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { inlineMarks, smart } from "@/content/blog";
 
-/** Renders a post's inline marks: **bold** and [label](url). */
+/** Renders a post's inline marks: **bold** and [label](url). Links to "#id" stay on the page. */
 export function Inline({ text }: { text: string }) {
   const parts: ReactNode[] = [];
   let last = 0;
@@ -17,6 +17,12 @@ export function Inline({ text }: { text: string }) {
         <Link key={start} href={href}>
           {smart(label)}
         </Link>,
+      );
+    } else if (href.startsWith("#")) {
+      parts.push(
+        <a key={start} href={href}>
+          {smart(label)}
+        </a>,
       );
     } else {
       parts.push(

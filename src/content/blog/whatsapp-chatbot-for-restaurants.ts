@@ -5,7 +5,7 @@ export const whatsappChatbotForRestaurants: Post = {
   title: "WhatsApp chatbot for restaurants: take orders and answer guests automatically",
   seoTitle: "WhatsApp Chatbot for Restaurants (Free AI Setup)",
   description:
-    "A free WhatsApp chatbot for restaurants answers menu questions, takes orders and alerts your kitchen. Set it up without code, with prompts and templates.",
+    "A free WhatsApp chatbot for restaurants answers menu questions, takes orders and alerts your kitchen. See chatbot examples, prompts and setup without code.",
   section: "Restaurants",
   keywords: [
     "whatsapp chatbot for restaurants",
@@ -16,6 +16,10 @@ export const whatsappChatbotForRestaurants: Post = {
     "whatsapp business for restaurants",
     "restaurant whatsapp greeting message",
     "free whatsapp chatbot for restaurants",
+    "restaurant chatbot",
+    "restaurant chatbot examples",
+    "whatsapp business description for restaurant",
+    "whatsapp ordering system for restaurants",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://en.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +28,7 @@ export const whatsappChatbotForRestaurants: Post = {
     { name: "Online food ordering", sameAs: "https://en.wikipedia.org/wiki/Online_food_ordering" },
   ],
   published: "2026-12-16",
-  updated: "2026-12-16",
+  updated: "2026-12-28",
   answer:
     "A WhatsApp chatbot for restaurants answers guests' questions about the menu, prices, opening hours and delivery, takes orders in the chat and sends each order to your team. The quickest way to start is a free, no-code tool like Wapzora: upload your menu, link the WhatsApp number guests already message and turn on order taking. Setup takes about a minute.",
   takeaways: [
@@ -83,7 +87,7 @@ export const whatsappChatbotForRestaurants: Post = {
     { type: "h2", id: "order-tools", text: "What changed for restaurants on WhatsApp in 2026?" },
     {
       type: "p",
-      text: "WhatsApp began removing order tools from the WhatsApp Business app on November 15, 2026. The **Orders** tab and the built-in actions for accepting carts and updating an order's status are going away. Guests can still browse your catalog and send carts, and businesses can finish active orders with the old tools until December 28, 2026, according to the [WhatsApp Help Center](https://faq.whatsapp.com/945451233102323).",
+      text: "WhatsApp began removing order tools from the WhatsApp Business app on November 15, 2026. The **Orders** tab and the built-in actions for accepting carts and updating an order's status are gone from the app, and access for active orders ended on December 28, 2026. Guests can still browse your catalog and send carts, according to the [WhatsApp Help Center](https://faq.whatsapp.com/945451233102323).",
     },
     {
       type: "p",
@@ -193,6 +197,66 @@ export const whatsappChatbotForRestaurants: Post = {
       text: "Our [WhatsApp follow-up guide](/blog/whatsapp-follow-up-messages) has more rules and timing advice.",
     },
 
+    { type: "h2", id: "examples", text: "Restaurant chatbot examples: 5 everyday situations" },
+    {
+      type: "p",
+      text: "These examples show what a restaurant chatbot should say when it has your menu, hours and delivery zones, and where it should stop and call you.",
+    },
+    {
+      type: "table",
+      caption: "Restaurant chatbot examples on WhatsApp",
+      head: ["The guest writes", "The chatbot replies", "What happens next"],
+      rows: [
+        [
+          "“do u have anything veggie”",
+          "“Yes! The mushroom risotto and the falafel bowl are vegetarian. Would you like to order one, or see the full menu?”",
+          "It sends the menu PDF if asked",
+        ],
+        [
+          "A voice note: “Two margheritas for 8 pm, I'll pick up”",
+          "“Two margherita pizzas for pickup at 8 pm, total [amount]. What name is the order under? Reply YES to confirm.”",
+          "The order is saved and the kitchen gets an alert",
+        ],
+        [
+          "“Are you open on Monday?”",
+          "“We're closed on Mondays. We open again on Tuesday at 12. Can I note an order for then?”",
+          "No staff time needed",
+        ],
+        [
+          "“My son has a nut allergy”",
+          "“Thanks for telling me. I'll ask the kitchen to answer you personally before you order.”",
+          "The chat goes to a person",
+        ],
+        [
+          "“The food arrived cold”",
+          "“I'm sorry about that. I'm calling the manager into this chat now.”",
+          "The chat goes to a person",
+        ],
+      ],
+    },
+    { type: "h3", text: "WhatsApp Business description for a restaurant: samples" },
+    {
+      type: "p",
+      text: "Guests see your description when they open your profile, often before they read the menu. Say what you cook, where you are and how to order. All three samples are under 256 characters.",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Restaurant",
+          text: "[Restaurant name]: [cuisine] in [area]. Dine in, pickup and delivery, [days] from [time] to [time]. Message us to see today's menu, order or ask for a table.",
+        },
+        {
+          label: "Takeaway or cloud kitchen",
+          text: "[Kitchen name] cooks [dishes] for delivery in [areas]. Order here on WhatsApp from [time] to [time] and pay by [methods]. No app needed.",
+        },
+        {
+          label: "Café or bakery",
+          text: "[Café name]: fresh [items] every day from [time]. Order cakes [number] days ahead. Send us the date, the number of people and any allergies.",
+        },
+      ],
+    },
+
     { type: "h2", id: "templates", text: "WhatsApp message templates for restaurants" },
     {
       type: "p",
@@ -243,7 +307,7 @@ export const whatsappChatbotForRestaurants: Post = {
           "Free",
           "Minutes",
           "Greeting and away messages, quick replies, a catalog",
-          "Fixed text only; order tools are leaving the app",
+          "Fixed text only; order tools have left the app",
         ],
         [
           "Meta Business Agent",
@@ -335,6 +399,16 @@ export const whatsappChatbotForRestaurants: Post = {
       answer:
         "No. Wapzora links to your existing WhatsApp or WhatsApp Business number through **Linked devices**, the way WhatsApp Web does. You need the WhatsApp Business Platform (API) for approved message templates and for messaging large opted-in lists.",
     },
+    {
+      question: "What does a restaurant chatbot do?",
+      answer:
+        "It answers questions about the menu, prices, hours and delivery areas, takes orders and table requests, repeats them back for confirmation and alerts the kitchen. Good ones also understand voice notes and pass allergy questions and complaints to a person.",
+    },
+    {
+      question: "What should I write in a WhatsApp Business description for a restaurant?",
+      answer:
+        "Your cuisine, your area, your hours and how to order, in two or three short sentences. For example: “Family pizzeria in [area]. Dine in, pickup and delivery from [time] to [time]. Message us to see the menu or order.”",
+    },
   ],
   sources: [
     {
@@ -368,5 +442,12 @@ export const whatsappChatbotForRestaurants: Post = {
       url: "https://techcrunch.com/2025/05/01/whatsapp-now-has-more-than-3-billion-users/",
     },
   ],
-  related: ["how-to-take-orders-on-whatsapp", "whatsapp-chatbot-for-ecommerce", "whatsapp-follow-up-messages"],
+  related: [
+    "how-to-take-orders-on-whatsapp",
+    "whatsapp-chatbot-for-ecommerce",
+    "whatsapp-follow-up-messages",
+    "whatsapp-chatbot-for-hotels",
+    "whatsapp-ordering-for-restaurants-india",
+    "whatsapp-auto-reply",
+  ],
 };

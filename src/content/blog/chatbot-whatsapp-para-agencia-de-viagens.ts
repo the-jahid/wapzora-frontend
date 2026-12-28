@@ -6,7 +6,7 @@ export const chatbotWhatsappParaAgenciaDeViagens: Post = {
   title: "Chatbot para agência de viagens: receba pedidos de cotação completos no WhatsApp",
   seoTitle: "Chatbot para agência de viagens (grátis)",
   description:
-    "Um chatbot para agência de viagens responde sobre pacotes no WhatsApp, coleta datas, viajantes e orçamento e entrega a cotação pronta ao consultor. Grátis.",
+    "Um chatbot para agência de viagens responde sobre pacotes no WhatsApp e coleta datas, viajantes e orçamento. Com mensagens para clientes. Grátis.",
   section: "Agências de viagens",
   keywords: [
     "chatbot para agência de viagens",
@@ -16,6 +16,9 @@ export const chatbotWhatsappParaAgenciaDeViagens: Post = {
     "whatsapp para agência de viagens",
     "atendimento agência de viagens",
     "chatbot turismo",
+    "qual ia usar para agência de viagens",
+    "mensagem para cliente agência de viagens",
+    "atendimento ao cliente agência de viagens",
   ],
   about: [
     { name: "WhatsApp", sameAs: "https://pt.wikipedia.org/wiki/WhatsApp" },
@@ -24,7 +27,7 @@ export const chatbotWhatsappParaAgenciaDeViagens: Post = {
     { name: "Turismo no Brasil", sameAs: "https://pt.wikipedia.org/wiki/Turismo_no_Brasil" },
   ],
   published: "2026-12-25",
-  updated: "2026-12-25",
+  updated: "2026-12-28",
   answer:
     "Um chatbot de WhatsApp para agência de viagens responde sobre destinos, pacotes, o que está incluso e formas de pagamento, envia roteiros, pergunta datas, cidade de saída, viajantes e orçamento e entrega o pedido de cotação completo para o consultor. Preço final, disponibilidade e reserva continuam com uma pessoa. Com o Wapzora, um criador de chatbots com IA para WhatsApp grátis e sem código, você sobe os pacotes, conecta o número da agência e começa em cerca de um minuto.",
   takeaways: [
@@ -234,6 +237,46 @@ export const chatbotWhatsappParaAgenciaDeViagens: Post = {
       ],
     },
 
+    { type: "h2", id: "mensagens-viagem", text: "Mensagem para cliente de agência de viagens, da compra à volta" },
+    {
+      type: "p",
+      text: "O cliente paga meses antes e fica no silêncio até o embarque. É aí que nasce o “será que está tudo certo?”. Cinco mensagens curtas resolvem:",
+    },
+    {
+      type: "templates",
+      items: [
+        {
+          label: "Compra confirmada",
+          text: "Viagem confirmada, [nome]! [Destino], de [data] a [data], para [número] pessoas. Os vouchers estão neste PDF. Salve este número: é por aqui que a gente te acompanha.",
+        },
+        {
+          label: "60 dias antes",
+          text: "[Nome], faltam dois meses para [destino]! Confira a validade dos documentos de todos. Se algum estiver vencendo, me avise agora, que ainda dá tempo.",
+        },
+        {
+          label: "Uma semana antes",
+          text: "[Nome], falta uma semana! Previsão de [temperatura] em [destino]. Leve [itens]. A bagagem incluída é [regra]. Alguma dúvida antes de fechar a mala?",
+        },
+        {
+          label: "Durante a viagem",
+          text: "Oi, [nome]! Chegaram bem? O contato de emergência no destino é [número]. Se algo sair do combinado, me escreva que eu ajudo daqui.",
+        },
+        {
+          label: "Um ano depois",
+          text: "[Nome], há um ano vocês estavam em [destino]. Já pensaram na próxima? Me diga o mês e o clima que querem, e eu trago duas ideias.",
+        },
+      ],
+    },
+    { type: "h3", text: "Qual IA usar em cada parte da agência" },
+    {
+      type: "ul",
+      items: [
+        "**Atender no WhatsApp:** um chatbot com a sua base de pacotes, como o Wapzora.",
+        "**Montar roteiros e textos:** um assistente geral, como ChatGPT, Claude ou Gemini. Confira horários, preços e endereços antes de enviar.",
+        "**Reservar e emitir:** o sistema da operadora ou da consolidadora. IA de conversa não substitui essa etapa.",
+      ],
+    },
+
     { type: "h2", id: "comparativo", text: "Qual é a melhor IA para agência de viagens?" },
     {
       type: "p",
@@ -297,6 +340,11 @@ export const chatbotWhatsappParaAgenciaDeViagens: Post = {
       answer:
         "Sim. O agente responde no idioma em que o cliente escreve, o que ajuda agências de receptivo que atendem turistas estrangeiros. Escreva as fichas dos passeios em português, e ele adapta a resposta.",
     },
+    {
+      question: "Qual IA usar para agência de viagens?",
+      answer:
+        "Use uma para cada tarefa: um chatbot com os seus pacotes para atender no WhatsApp, um assistente geral para rascunhar roteiros e legendas, e o sistema da operadora para reservar. O Wapzora cobre o atendimento, de graça e no número que a agência já usa.",
+    },
   ],
   sources: [
     { title: "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025", publisher: "Agência Gov, com dados do IBGE", url: "https://agenciagov.ebc.com.br/noticias/202612/moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025" },
@@ -310,5 +358,12 @@ export const chatbotWhatsappParaAgenciaDeViagens: Post = {
     { title: "Upcoming pricing updates for Meta Business Agent, service and utility messages", publisher: "Meta for Developers", url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/" },
     { title: "WhatsApp Business Messaging Policy", publisher: "WhatsApp", url: "https://whatsappbusiness.com/policy/" },
   ],
-  related: ["chatbot-whatsapp-para-hotel", "chatbot-whatsapp-para-corretora-de-seguros", "chatbot-whatsapp-para-escolas"],
+  related: [
+    "chatbot-whatsapp-para-hotel",
+    "chatbot-whatsapp-para-corretora-de-seguros",
+    "chatbot-whatsapp-para-escolas",
+    "chatbot-whatsapp-para-academia",
+    "chatbot-whatsapp-para-imobiliaria",
+    "chatbot-whatsapp-para-ecommerce",
+  ],
 };
