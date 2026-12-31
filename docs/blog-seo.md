@@ -79,6 +79,20 @@ Research date: 28 December 2026. Google’s US autocomplete (`hl=en`, `gl=us`) a
 
 “WhatsApp chatbot for [industry]” stays below SEOData’s threshold, as before. Accountants (“ai for accountants” 170) are next in line; recruitment stays out for the reason above. At the owner’s request, these posts say Wapzora is fully free with no limits and don’t discuss the risk of WhatsApp restricting a number. They don’t claim there’s no such risk either: keep it that way. “No limits” rests on the server migration `20261215000000_remove_limits`, which removed the caps on replies and agents. File sizes are still capped (10 MB a file), so the posts name what is unlimited: replies, chats, agents and numbers.
 
+### Buying guides
+
+Research date: 31 December 2026. Five posts for readers who are choosing a tool, from Google’s US and Indian autocomplete and SEOData’s volumes. At the owner’s request they don’t follow the playbook structure: each is built around one decision, with prices, limits and who should choose something else. They disclose that Wapzora is our product and that it isn’t part of Meta’s API.
+
+| Post | Primary keyword | Evidence |
+| --- | --- | --- |
+| [/blog/best-free-whatsapp-chatbot](../src/content/blog/best-free-whatsapp-chatbot.ts) | best free whatsapp chatbot | Autocomplete: best free chatbot for whatsapp business, is whatsapp chatbot free; “whatsapp chat bot free” 720 a month (India) |
+| [/blog/whatsapp-chatbot-cost](../src/content/blog/whatsapp-chatbot-cost.ts) | whatsapp chatbot cost | Autocomplete: how much does a whatsapp chatbot cost, whatsapp service message cost; “whatsapp api pricing” 4,400 (India), 320 (US) |
+| [/blog/whatsapp-business-app-vs-api](../src/content/blog/whatsapp-business-app-vs-api.ts) | whatsapp business app vs api | Autocomplete: difference between whatsapp business app and whatsapp business api; “whatsapp business api” 14,800 (US and India) |
+| [/blog/whatsapp-business-ai-agent](../src/content/blog/whatsapp-business-ai-agent.ts) | whatsapp business ai agent | Autocomplete: turn off, not showing, free, turn on; no volume reported |
+| [/blog/wati-alternatives](../src/content/blog/wati-alternatives.ts) | wati alternatives | 390 (India), 30 (US); “wati pricing” 1,900 (India) |
+
+Recheck the competitors’ prices each quarter, and Meta’s rates when `whatsappRates.json` is refreshed: the cost post’s tables are typed by hand. Meta’s menu labels in the AI agent post come from the WhatsApp Help Center.
+
 ## Brazilian guides, in Portuguese
 
 Research date: 16 December 2026. Brazil searches for WhatsApp chatbots far more than the US: [SEOData](https://www.seodata.dev/keyword/chatbot-whatsapp) gives “chatbot whatsapp” 9,900 monthly searches in Brazil against 320 in the US. Five playbooks in Brazilian Portuguese target the sectors that Google’s Brazilian autocomplete (`hl=pt-BR`, `gl=br`) kept naming for “chatbot whatsapp para”, “automação de whatsapp para”, “robô de atendimento whatsapp” and “ia para whatsapp”.

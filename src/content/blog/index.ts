@@ -1,3 +1,4 @@
+import { bestFreeWhatsappChatbot } from "./best-free-whatsapp-chatbot";
 import { chatbotWhatsappParaAbogados } from "./chatbot-whatsapp-para-abogados";
 import { chatbotWhatsappParaAcademia } from "./chatbot-whatsapp-para-academia";
 import { chatbotWhatsappParaAdvogados } from "./chatbot-whatsapp-para-advogados";
@@ -31,7 +32,11 @@ import { comoVenderRopaPorWhatsapp } from "./como-vender-ropa-por-whatsapp";
 import { comoVenderTortasPorWhatsapp } from "./como-vender-tortas-por-whatsapp";
 import { howToCreateAWhatsappChatbot } from "./how-to-create-a-whatsapp-chatbot";
 import { howToTakeOrdersOnWhatsapp } from "./how-to-take-orders-on-whatsapp";
+import { watiAlternatives } from "./wati-alternatives";
 import { whatsappAutoReply } from "./whatsapp-auto-reply";
+import { whatsappBusinessAiAgent } from "./whatsapp-business-ai-agent";
+import { whatsappBusinessAppVsApi } from "./whatsapp-business-app-vs-api";
+import { whatsappChatbotCost } from "./whatsapp-chatbot-cost";
 import { whatsappChatbotForContractors } from "./whatsapp-chatbot-for-contractors";
 import { whatsappChatbotForEcommerce } from "./whatsapp-chatbot-for-ecommerce";
 import { whatsappChatbotForBoutiques } from "./whatsapp-chatbot-for-boutiques";
@@ -66,6 +71,12 @@ export const posts: Post[] = [
   howToTakeOrdersOnWhatsapp,
   whatsappFollowUpMessages,
   chatgptWhatsappBusiness,
+  // Buying guides: for readers choosing a tool, with prices to recheck.
+  bestFreeWhatsappChatbot,
+  whatsappChatbotCost,
+  whatsappBusinessAppVsApi,
+  whatsappBusinessAiAgent,
+  watiAlternatives,
   // Industry playbooks: one per industry, each targeting "whatsapp chatbot for <industry>".
   whatsappChatbotForRestaurants,
   whatsappChatbotForRealEstate,
