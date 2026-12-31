@@ -19,7 +19,7 @@ Ten public tools at `/tools`, added on 28 December 2026. They bring in searches 
 
 - `src/content/tools/` holds each page's copy, FAQs, sources and dates. `/tools`, the sitemap and `/llms.txt` read the same list.
 - `src/components/free-tools/` holds the tools themselves.
-- `src/app/tools/` holds the page layout, one small `page.tsx` per tool and the share images.
+- `src/app/(site)/tools/` holds the page layout, one small `page.tsx` per tool and the share images.
 
 To add a tool, write its content file, add it to `src/content/tools/index.ts`, give it an icon in `ToolCard.tsx` and create its `page.tsx`. Update `updated` whenever a page changes.
 

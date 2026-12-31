@@ -5,15 +5,15 @@ import { Check, Clock3, MessagesSquare, ShoppingBag, Sparkles } from "lucide-rea
 import { getPost, isoDate, plainText, postPath, smart, type Post } from "@/content/blog";
 import { getTool, toolPath, type Tool } from "@/content/tools";
 import { siteConfig } from "@/lib/site";
-import { BlogHeader } from "../blog/BlogHeader";
-import { Inline } from "../blog/Inline";
-import { PostBody } from "../blog/PostBody";
-import blog from "../blog/blog.module.css";
-import { PageIntro, TilesArt } from "../PageIntro";
-import { SiteCta } from "../SiteCta";
-import { SiteFooter } from "../SiteFooter";
-import intro from "../page-intro.module.css";
-import { organization, organizationRef, website, websiteRef } from "../structured-data";
+import { BlogHeader } from "../../blog/BlogHeader";
+import { Inline } from "../../blog/Inline";
+import { PostBody } from "../../blog/PostBody";
+import blog from "../../blog/blog.module.css";
+import { PageIntro, TilesArt } from "../../PageIntro";
+import { SiteCta } from "../../SiteCta";
+import { SiteFooter } from "../../SiteFooter";
+import intro from "../../page-intro.module.css";
+import { organization, organizationRef, website, websiteRef } from "../../structured-data";
 import { ToolCard, toolIcons } from "./ToolCard";
 import styles from "./tools.module.css";
 

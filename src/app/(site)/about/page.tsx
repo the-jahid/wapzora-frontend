@@ -4,15 +4,15 @@ import { BrandMark } from "@/components/brand/BrandMark";
 import { SUPPORT_WHATSAPP_URL } from "@/components/nav/supportWhatsApp";
 import type { Block } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
-import { BlogHeader } from "../blog/BlogHeader";
-import { PostBody } from "../blog/PostBody";
-import { PageIntro, TilesArt } from "../PageIntro";
-import { SiteCta } from "../SiteCta";
-import intro from "../page-intro.module.css";
-import styles from "../blog/blog.module.css";
-import { landingUpdated, whatIsWapzora } from "../landing-content";
-import { SiteFooter } from "../SiteFooter";
-import { aboutUrl, organization, organizationRef, website, websiteRef } from "../structured-data";
+import { BlogHeader } from "../../blog/BlogHeader";
+import { PostBody } from "../../blog/PostBody";
+import { PageIntro, TilesArt } from "../../PageIntro";
+import { SiteCta } from "../../SiteCta";
+import intro from "../../page-intro.module.css";
+import styles from "../../blog/blog.module.css";
+import { landingUpdated, whatIsWapzora } from "../../landing-content";
+import { SiteFooter } from "../../SiteFooter";
+import { aboutUrl, organization, organizationRef, website, websiteRef } from "../../structured-data";
 
 const { name, url } = siteConfig;
 const title = "What Is Wapzora? The Free WhatsApp AI Chatbot Maker";
@@ -73,6 +73,7 @@ const body: Block[] = [
       ["Who it's for", "Small businesses that sell to customers or support them on WhatsApp"],
       ["Price", "Free"],
       ["Coding", "None"],
+      ["Meta API key", "Not needed"],
       ["WhatsApp number", "The WhatsApp or WhatsApp Business number you already use"],
       ["Reply language", "The language of the customer's latest message, unless you choose one"],
       ["Website", "wapzora.com"],
@@ -92,7 +93,7 @@ const body: Block[] = [
   { type: "h2", id: "how-it-connects", text: "How does Wapzora connect to WhatsApp?" },
   {
     type: "p",
-    text: "Through **Linked devices**, the same WhatsApp feature that WhatsApp Web uses. You scan a QR code or enter a pairing code, then assign the number to your agent. There's no API application and no new number, and you keep using WhatsApp on your phone. Open WhatsApp on that phone at least every two weeks, because WhatsApp logs out linked devices after 14 days without use.",
+    text: "Through **Linked devices**, the same WhatsApp feature that WhatsApp Web uses. You scan a QR code or enter a pairing code, then assign the number to your agent. There's no Meta API key, no API application and no new number, and you keep using WhatsApp on your phone. Open WhatsApp on that phone at least every two weeks, because WhatsApp logs out linked devices after 14 days without use.",
   },
   {
     type: "p",

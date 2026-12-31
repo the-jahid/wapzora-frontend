@@ -57,7 +57,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = plainText(post.description);
   const image = { url: cover, width: 1200, height: 630, alt: plainText(post.title) };
   return {
-    title,
+    // The layout beside this page can't add the site name: a title template skips its own folder.
+    title: `${title} | ${name}`,
     description,
     alternates: { canonical: page, languages: Object.fromEntries(versions) },
     authors: [{ name: text.author(name), url }],

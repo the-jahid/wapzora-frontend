@@ -1,5 +1,5 @@
 import { tools, type ToolGroup } from "@/content/tools";
-import { coverImage } from "../../../coverImage";
+import { coverImage } from "../../../../coverImage";
 
 // Each tool's share image, generated at build time and served at
 // /tools/<slug>/cover.png.

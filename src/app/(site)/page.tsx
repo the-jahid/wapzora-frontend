@@ -4,13 +4,13 @@ import { ArrowUpRight, Bot, BookOpen, Clock3, MessagesSquare, Plus, ShoppingBag,
 import { BrandMark } from "@/components/brand/BrandMark";
 import { SALES_WHATSAPP_URL, WhatsAppGlyph } from "@/components/nav/supportWhatsApp";
 import { siteConfig } from "@/lib/site";
-import { LandingHero } from "./LandingHero";
-import { BusinessExamples, TimeCalculator } from "./LandingTools";
-import { landingDescription, landingTitle, questions, whatIsWapzora } from "./landing-content";
-import { SiteFooter } from "./SiteFooter";
-import { organization, organizationRef, website, websiteRef } from "./structured-data";
-import styles from "./landing.module.css";
-import paper from "./paper.module.css";
+import { LandingHero } from "../LandingHero";
+import { BusinessExamples, TimeCalculator } from "../LandingTools";
+import { landingDescription, landingTitle, questions, whatIsWapzora } from "../landing-content";
+import { SiteFooter } from "../SiteFooter";
+import { organization, organizationRef, website, websiteRef } from "../structured-data";
+import styles from "../landing.module.css";
+import paper from "../paper.module.css";
 
 const { name, url } = siteConfig;
 const shareImage = {

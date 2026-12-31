@@ -6,10 +6,10 @@ export const landingDescription =
 // Organization markup all use it, so search engines and AI tools read the same
 // answer everywhere.
 export const whatIsWapzora =
-  "Wapzora is a free, no-code AI chatbot maker for WhatsApp. It links to the WhatsApp number your business already uses and answers customers from your own catalog, prices and policies. It also takes orders in the chat, drafts follow-ups and alerts your team when a customer needs a person.";
+  "Wapzora is a free, no-code AI chatbot maker for WhatsApp. It links to the WhatsApp number your business already uses with a QR code, no Meta API key needed, and answers customers from your own catalog, prices and policies. It also takes orders in the chat, drafts follow-ups and alerts your team when a customer needs a person.";
 
 /** When the homepage or /about copy last changed, for the sitemap (YYYY-MM-DD). */
-export const landingUpdated = "2026-12-28";
+export const landingUpdated = "2026-12-31";
 
 export const questions = [
   {
@@ -23,6 +23,12 @@ export const questions = [
     question: "Can I use a chatbot with my existing WhatsApp number?",
     answer:
       "Yes. Open Phone Numbers in Wapzora, then use Linked Devices in WhatsApp to scan the QR code or enter a pairing code. Assign that number to your agent in Chat Agents.",
+  },
+  {
+    id: "meta-api-key",
+    question: "Do I need a Meta API key or the WhatsApp Business API?",
+    answer:
+      "No. Wapzora connects through Linked Devices, the same WhatsApp feature WhatsApp Web uses, so there is no Meta API key, developer account or business verification to set up. It isn’t part of Meta’s official API and isn’t made for bulk campaigns. For those, choose a platform built on the WhatsApp Business API.",
   },
   {
     id: "free-whatsapp-chatbot",

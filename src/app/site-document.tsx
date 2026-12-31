@@ -42,14 +42,15 @@ export const viewport = {
   ],
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+/**
+ * The <html> of every page. There are two root layouts, because only the one inside
+ * blog/[slug] can see which post it wraps: (site) is English, and a post uses the
+ * language it is written in. Links between the two load the page in full.
+ */
+export function SiteDocument({ children, lang = "en" }: Readonly<{ children: React.ReactNode; lang?: string }>) {
   return (
     <html
-      lang="en"
+      lang={lang}
       className={`${geistSans.variable} ${geistMono.variable} ${manrope.variable} h-full antialiased`}
       suppressHydrationWarning
     >

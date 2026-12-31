@@ -18,13 +18,13 @@ import {
   type Post,
 } from "@/content/blog";
 import { siteConfig } from "@/lib/site";
-import { SiteFooter } from "../SiteFooter";
-import { organization, organizationRef, website, websiteRef } from "../structured-data";
-import { BlogHeader } from "./BlogHeader";
-import { BlogArt, PageIntro } from "../PageIntro";
-import intro from "../page-intro.module.css";
-import paper from "../paper.module.css";
-import styles from "./blog.module.css";
+import { SiteFooter } from "../../SiteFooter";
+import { organization, organizationRef, website, websiteRef } from "../../structured-data";
+import { BlogHeader } from "../../blog/BlogHeader";
+import { BlogArt, PageIntro } from "../../PageIntro";
+import intro from "../../page-intro.module.css";
+import paper from "../../paper.module.css";
+import styles from "../../blog/blog.module.css";
 
 const { name, url } = siteConfig;
 const blogUrl = new URL("/blog", url).href;

@@ -1,7 +1,7 @@
 import type { Block } from "@/content/blog/types";
 
 // Each free tool's page copy. The interactive part lives in
-// src/components/free-tools; src/app/tools/<slug>/page.tsx joins the two.
+// src/components/free-tools; src/app/(site)/tools/<slug>/page.tsx joins the two.
 // Text uses the blog's inline marks: **bold** and [label](url).
 
 export type ToolGroup = "Messages" | "Sales" | "Links" | "Insights";

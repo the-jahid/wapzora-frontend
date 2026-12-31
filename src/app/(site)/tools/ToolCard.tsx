@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import { smart } from "@/content/blog";
 import { toolPath, type Tool } from "@/content/tools";
-import paper from "../paper.module.css";
+import paper from "../../paper.module.css";
 import styles from "./tools.module.css";
 
 export const toolIcons: Record<string, LucideIcon> = {
